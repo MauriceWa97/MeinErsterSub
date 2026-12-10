@@ -54,3 +54,18 @@ test('Führerschein: kompletter Testdurchlauf mit Erklärungen und Auswertung', 
   }
   await expect(page.getByRole('heading', { level: 1 })).toContainText(/Bestanden|Knapp daneben/)
 })
+
+test('Simulator v1.1: Anfängersätze und Korrektur', async ({ page }) => {
+  await oeffne(page, '/simulator')
+  const sag = async (t: string) => { await page.getByLabel('Eigene Antwort').fill(t); await page.getByLabel('Eigene Antwort').press('Enter') }
+  await sag('Einen Sub bitte')
+  await sag('15 cm')
+  await sag('Ich weiß nicht')
+  await expect(page.getByText(/Kein Problem, dafür bin ich da/)).toBeVisible()
+  await sag('Italian bitte')
+  await sag('Ich möchte doch lieber ein anderes Brot')
+  // Sam fragt erneut nach dem Brot: die Brot-Antwortknöpfe sind wieder da
+  await expect(page.getByRole('button', { name: /Honey Oat/ }).first()).toBeVisible()
+  await sag('blablub')
+  await expect(page.getByRole('button', { name: /Honey Oat/ }).first()).toBeVisible()
+})
