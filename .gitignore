@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-lokal
+release
+test-results
+playwright-report
+*.tsbuildinfo
+.DS_Store
+berichte/
+sortimentsbericht-*.json

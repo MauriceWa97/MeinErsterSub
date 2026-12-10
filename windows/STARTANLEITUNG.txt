@@ -1,0 +1,36 @@
+MEIN ERSTER SUB – inoffizieller Subway-Bestelltrainer
+=====================================================
+
+So startest du die App unter Windows
+------------------------------------
+1. Den ZIP-Ordner komplett entpacken (Rechtsklick > "Alle extrahieren").
+2. Doppelklick auf "Mein-erster-Sub-starten.bat".
+   -> Die App öffnet sich in deinem Standardbrowser (empfohlen: Microsoft Edge oder Google Chrome).
+3. Fertig. Es wird nichts installiert und keine Internetverbindung benötigt.
+
+Alternativ kannst du auch direkt "app\Mein-erster-Sub.html" doppelklicken.
+
+Falls Windows eine Warnung zeigt ("Der Computer wurde durch Windows geschützt"):
+  "Weitere Informationen" > "Trotzdem ausführen". Die .bat-Datei öffnet nur die HTML-Datei
+  im Browser – du kannst sie mit einem Texteditor ansehen.
+
+Deine Daten
+-----------
+Profile, Favoriten und Bestellhistorie werden nur im Browser auf diesem PC gespeichert.
+Tipp: Immer denselben Browser verwenden, sonst sind die Daten "weg" (sie liegen dann im
+anderen Browser). Löschen geht in der App unter "Datenschutz".
+
+Für die Datenpflege (nur Admin)
+-------------------------------
+- "Verwaltung-starten.bat": App mit Verwaltungsbereich (Produkte, Preise, Nährwerte,
+  Allergene, Import/Export). Änderungen gelten nur auf diesem PC, bis sie exportiert und
+  veröffentlicht werden (siehe ADMIN-ANLEITUNG.md im Projekt).
+  Hinweis: In Edge/Chrome teilen sich App und Verwaltung die lokalen Daten. In Firefox ist
+  das bei per Doppelklick geöffneten Dateien nicht der Fall.
+- "Sortiment-pruefen.bat": prüft die öffentlichen Subway-Menüseiten auf Änderungen
+  (benötigt das kostenlose Node.js). Den Bericht danach in der Verwaltung importieren.
+
+Wichtig
+-------
+Inoffizieller Bestelltrainer – keine Verbindung zu Subway. Preise sind Richtwerte.
+Allergenangaben ohne Gewähr; Kreuzkontaminationen sind möglich. Im Zweifel vor Ort fragen.

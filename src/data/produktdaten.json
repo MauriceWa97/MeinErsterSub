@@ -1,0 +1,7933 @@
+{
+ "version": 1,
+ "stand": "2026-12-10",
+ "name": "Subway Deutschland – recherchiert am 10.12.2026",
+ "artikel": [
+  {
+   "passtZu": [
+    "haupt-chicken-teriyaki",
+    "haupt-italian-bmt",
+    "haupt-tuna"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein weiches Baguette oder ein helles Brötchen",
+   "konsistenz": "Weich und fluffig, getoastet außen knusprig",
+   "geschmack": "Mild, leicht hefig, neutral",
+   "id": "brot-italian",
+   "name": "Italian (Weißbrot)",
+   "kategorie": "brot",
+   "beschreibung": "Das klassische helle Sub-Brot – der sichere Allrounder für den ersten Besuch.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 70,
+    "kcal": 190,
+    "fett": 2.1,
+    "gesFett": 0,
+    "kh": 36,
+    "zucker": 4.2,
+    "eiweiss": 7,
+    "salz": 0.6
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#E9B872",
+    "farbe2": "#F6DDB0"
+   },
+   "hinweis": "Vegan-Status ist in der offiziellen Allergenliste nicht ausgewiesen."
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-teriyaki",
+    "haupt-rotisserie"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Sesam-Burgerbrötchen in lang",
+   "konsistenz": "Weich, Kruste mit leichtem Biss",
+   "geschmack": "Mild mit nussiger Sesamnote",
+   "id": "brot-sesam",
+   "name": "Sesam (Weißbrot mit Sesam)",
+   "kategorie": "brot",
+   "beschreibung": "Helles Brot mit Sesamkruste – bringt ein nussiges Aroma mit.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 75,
+    "kcal": 187,
+    "fett": 4,
+    "gesFett": 1,
+    "kh": 29,
+    "zucker": 1,
+    "eiweiss": 8,
+    "salz": 1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "sesam",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Gerste"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#E3AE66",
+    "farbe2": "#FFF3D6"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-teriyaki",
+    "haupt-italian-bmt",
+    "haupt-philly"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Erinnert an Pizzabrot mit Käse überbacken",
+   "konsistenz": "Weich, Käsekruste wird getoastet schön kross",
+   "geschmack": "Würzig-käsig mit Oregano",
+   "id": "brot-cheese-oregano",
+   "name": "Cheese Oregano (Weißbrot mit Käse & Oregano)",
+   "kategorie": "brot",
+   "beschreibung": "Helles Brot mit Käse-Kräuter-Kruste. Für viele Stammgäste der Favorit.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 81,
+    "kcal": 195,
+    "fett": 3.9,
+    "gesFett": 1.6,
+    "kh": 30,
+    "zucker": 1,
+    "eiweiss": 9.3,
+    "salz": 0.7
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#E0A75C",
+    "farbe2": "#F4C542"
+   },
+   "hinweis": "Enthält Käse (Milch); ob tierisches Lab verwendet wird, ist nicht angegeben."
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-teriyaki",
+    "haupt-tuna",
+    "haupt-rotisserie"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Haferflocken-Brötchen vom Bäcker",
+   "konsistenz": "Saftig, Haferflocken-Kruste",
+   "geschmack": "Leicht süßlich, kernig",
+   "id": "brot-honey-oat",
+   "name": "Honey Oat (Vollkornbrot mit Honig & Haferflocken)",
+   "kategorie": "brot",
+   "beschreibung": "Dunkleres Brot mit Haferflocken-Kruste und einem Hauch Honig.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 96,
+    "kcal": 235,
+    "fett": 2.6,
+    "gesFett": 0.5,
+    "kh": 41,
+    "zucker": 9,
+    "eiweiss": 9.5,
+    "salz": 0.5
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Gerste, Hafer"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#C98B4A",
+    "farbe2": "#EBD9B4"
+   },
+   "hinweis": "Enthält Honig – daher nicht vegan."
+  },
+  {
+   "passtZu": [
+    "haupt-ham",
+    "haupt-veggie-delite",
+    "haupt-rotisserie"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Mehrkornbrötchen",
+   "konsistenz": "Fester, körnig",
+   "geschmack": "Herzhaft-kernig, leicht malzig",
+   "id": "brot-vollkorn",
+   "name": "Vollkornbrot (mit Saatenmischung)",
+   "kategorie": "brot",
+   "beschreibung": "Weizenvollkornbrot mit Saaten – die kernige, kalorienärmste Brotwahl.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 76,
+    "kcal": 157,
+    "fett": 0.8,
+    "gesFett": 0.2,
+    "kh": 27,
+    "zucker": 1.4,
+    "eiweiss": 7.5,
+    "salz": 1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Gerste"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#A86F3D",
+    "farbe2": "#D9B68A"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Burrito- oder Dürüm-Fladen",
+   "konsistenz": "Weich und biegsam",
+   "geschmack": "Neutral",
+   "id": "brot-wrap",
+   "name": "Weizenwrap (Tortilla)",
+   "kategorie": "brot",
+   "beschreibung": "Weiche Weizen-Tortilla – wird beim Wrap statt Brot verwendet.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 95,
+    "kcal": 276,
+    "fett": 5.7,
+    "gesFett": 0.8,
+    "kh": 48,
+    "zucker": 2.6,
+    "eiweiss": 6.7,
+    "salz": 1.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "wrap",
+    "farbe": "#F1D9A6",
+    "farbe2": "#E2BD7A"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie glutenfreie Brötchen aus dem Supermarkt",
+   "konsistenz": "Etwas fester und krümeliger",
+   "geschmack": "Mild",
+   "id": "brot-glutenfrei",
+   "name": "Glutenfreies Brot",
+   "kategorie": "brot",
+   "beschreibung": "Glutenfreie Alternative. Wird separat verpackt angeboten – aber nicht jede Filiale hat es.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 110,
+    "kcal": 294,
+    "fett": 6.6,
+    "gesFett": 0.6,
+    "kh": 53,
+    "zucker": 1.2,
+    "eiweiss": 3.3,
+    "salz": 1.0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#D9B37A",
+    "farbe2": "#F3E4C3"
+   },
+   "hinweis": "Laut Allergenliste ohne Hauptallergene. Kreuzkontamination in der Filiale ist trotzdem möglich – für Zöliakie keine Garantie. Nur ein Größe (ca. 15 cm) üblich."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Erinnert an Füllung vom Weihnachtsbraten",
+   "konsistenz": "Weich mit krümeliger Kruste",
+   "geschmack": "Würzig nach Zwiebel und Kräutern",
+   "id": "brot-zwiebel-salbei",
+   "name": "Zwiebel-Salbei-Brot (Sage & Onion)",
+   "kategorie": "brot",
+   "beschreibung": "Saisonales Festtagsbrot mit Zwiebel- und Salbei-Kruste.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 80,
+    "kcal": 218,
+    "fett": 2.4,
+    "gesFett": 0.4,
+    "kh": 42,
+    "zucker": 4.0,
+    "eiweiss": 7.1,
+    "salz": 0.7
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "brot",
+    "farbe": "#D9A35E",
+    "farbe2": "#7FA05A"
+   }
+  },
+  {
+   "passtZu": [
+    "sauce-sweet-onion",
+    "brot-honey-oat",
+    "brot-cheese-oregano",
+    "kaese-scheibenkaese"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Hähnchen aus der Asia-Pfanne mit Teriyaki-Soße",
+   "konsistenz": "Zarte, saftige Streifen",
+   "geschmack": "Süßlich-würzig, leicht nach Sojasoße",
+   "gruppe": "Hähnchen",
+   "id": "haupt-chicken-teriyaki",
+   "name": "Chicken Teriyaki",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Hähnchenbrustfiletstreifen in süß-würziger Teriyaki-Marinade. Der Klassiker für Einsteiger.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 74,
+    "kcal": 81,
+    "fett": 1.3,
+    "gesFett": 0.4,
+    "kh": 4.0,
+    "zucker": 3.0,
+    "eiweiss": 13,
+    "salz": 0.7
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 227,
+     "kcal": 270,
+     "fett": 3.3,
+     "gesFett": 1.4,
+     "kh": 38,
+     "zucker": 10,
+     "eiweiss": 22,
+     "salz": 1.3
+    },
+    "wrap": {
+     "portionG": 250,
+     "kcal": 372,
+     "fett": 7.1,
+     "gesFett": 1.2,
+     "kh": 54,
+     "zucker": 7.5,
+     "eiweiss": 20,
+     "salz": 1.9
+    },
+    "salat": {
+     "portionG": 293,
+     "kcal": 118,
+     "fett": 1.6,
+     "gesFett": 0.5,
+     "kh": 10,
+     "zucker": 7.7,
+     "eiweiss": 15,
+     "salz": 0.73
+    },
+    "potato": {
+     "portionG": 412,
+     "kcal": 577,
+     "fett": 24,
+     "gesFett": 11,
+     "kh": 56,
+     "zucker": 6.0,
+     "eiweiss": 32,
+     "salz": 1.6
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "sesam",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.9
+    },
+    "sub30": {
+     "wert": 15.7
+    },
+    "wrap": {
+     "wert": 7.9
+    },
+    "salat": {
+     "wert": 10.4
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "streifen",
+    "farbe": "#B5652B",
+    "farbe2": "#7A3B12"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ]
+  },
+  {
+   "passtZu": [
+    "sauce-sweet-onion",
+    "kaese-vegan-slices",
+    "sauce-garlic-herb"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Teriyaki-Hähnchen – nur ohne Huhn",
+   "konsistenz": "Zart, etwas fester als Hähnchen",
+   "geschmack": "Süßlich-würzig",
+   "gruppe": "Vegan",
+   "id": "haupt-pb-chicken-teriyaki",
+   "name": "Plant-based Chicken Teriyaki",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Vegane Soja-Streifen in veganer Teriyaki-Marinade – schmeckt erstaunlich nah am Original.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 74,
+    "kcal": 100,
+    "fett": 2.3,
+    "gesFett": 0.5,
+    "kh": 8.1,
+    "zucker": 2.4,
+    "eiweiss": 10,
+    "salz": 1.6
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 227,
+     "kcal": 289,
+     "fett": 4.3,
+     "gesFett": 1.5,
+     "kh": 42,
+     "zucker": 9.4,
+     "eiweiss": 19,
+     "salz": 2.2
+    },
+    "wrap": {
+     "portionG": 250,
+     "kcal": 391,
+     "fett": 8.1,
+     "gesFett": 1.3,
+     "kh": 58,
+     "zucker": 6.9,
+     "eiweiss": 17,
+     "salz": 2.8
+    },
+    "salat": {
+     "portionG": 293,
+     "kcal": 137,
+     "fett": 2.6,
+     "gesFett": 0.6,
+     "kh": 14,
+     "zucker": 7.1,
+     "eiweiss": 12,
+     "salz": 1.6
+    },
+    "potato": {
+     "portionG": 412,
+     "kcal": 575,
+     "fett": 25,
+     "gesFett": 11,
+     "kh": 60,
+     "zucker": 5.0,
+     "eiweiss": 25,
+     "salz": 2.3
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "sesam",
+     "soja"
+    ],
+    "spuren": [
+     "sellerie",
+     "senf"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "preise": {
+    "sub15": {
+     "wert": 7.9
+    },
+    "sub30": {
+     "wert": 15.7
+    },
+    "wrap": {
+     "wert": 7.9
+    },
+    "salat": {
+     "wert": 10.4
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "streifen",
+    "farbe": "#A86A3A",
+    "farbe2": "#6E3F1C"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Vegan laut Rezeptur; nicht geeignet bei Milch- oder Eierallergie (Kreuzkontamination)."
+  },
+  {
+   "passtZu": [
+    "sauce-chipotle",
+    "topping-guacamole",
+    "gemuese-paprika",
+    "gemuese-mais"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Wie Fajita-Hähnchen beim Mexikaner",
+   "konsistenz": "Zarte Streifen",
+   "geschmack": "Würzig, leicht paprikalastig, kaum scharf",
+   "gruppe": "Hähnchen",
+   "id": "haupt-chicken-fajita",
+   "name": "Chicken Fajita",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Hähnchenbrustfiletstreifen mit mexikanischer Würzmischung.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 56,
+    "kcal": 61,
+    "fett": 0.5,
+    "gesFett": 0.2,
+    "kh": 1.8,
+    "zucker": 0.9,
+    "eiweiss": 12,
+    "salz": 1.1
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 209,
+     "kcal": 250,
+     "fett": 2.6,
+     "gesFett": 1.2,
+     "kh": 36,
+     "zucker": 8,
+     "eiweiss": 21,
+     "salz": 1.8
+    },
+    "wrap": {
+     "portionG": 232,
+     "kcal": 352,
+     "fett": 6.4,
+     "gesFett": 1.0,
+     "kh": 52,
+     "zucker": 5.5,
+     "eiweiss": 20,
+     "salz": 2.4
+    },
+    "salat": {
+     "portionG": 275,
+     "kcal": 98,
+     "fett": 0.9,
+     "gesFett": 0.3,
+     "kh": 7.9,
+     "zucker": 5.7,
+     "eiweiss": 14,
+     "salz": 1.2
+    },
+    "potato": {
+     "portionG": 394,
+     "kcal": 547,
+     "fett": 24,
+     "gesFett": 11,
+     "kh": 54,
+     "zucker": 4.6,
+     "eiweiss": 27,
+     "salz": 1.8
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.9
+    },
+    "sub30": {
+     "wert": 13.7
+    },
+    "wrap": {
+     "wert": 7.9
+    },
+    "salat": {
+     "wert": 10.4
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "streifen",
+    "farbe": "#C0602F",
+    "farbe2": "#8C3A16"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ]
+  },
+  {
+   "passtZu": [
+    "sauce-garlic-herb",
+    "sauce-honey-mustard",
+    "sauce-caesar",
+    "extra-bacon"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie gezupftes Brathähnchen",
+   "konsistenz": "Zart, gezupft",
+   "geschmack": "Mild, natürlich nach Hähnchen",
+   "gruppe": "Hähnchen",
+   "id": "haupt-rotisserie",
+   "name": "Rotisserie-Style Chicken / Pulled Chicken Breast",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Zarte, gezupfte Hähnchenbruststücke – pur und vielseitig.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 56,
+    "kcal": 71,
+    "fett": 2.0,
+    "gesFett": 0.3,
+    "kh": 0.1,
+    "zucker": 0.1,
+    "eiweiss": 12,
+    "salz": 0.5
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 209,
+     "kcal": 260,
+     "fett": 4,
+     "gesFett": 1.2,
+     "kh": 34,
+     "zucker": 7.1,
+     "eiweiss": 21,
+     "salz": 1.1
+    },
+    "wrap": {
+     "portionG": 232,
+     "kcal": 362,
+     "fett": 7.8,
+     "gesFett": 1.1,
+     "kh": 50,
+     "zucker": 4.6,
+     "eiweiss": 20,
+     "salz": 1.7
+    },
+    "salat": {
+     "portionG": 290,
+     "kcal": 109,
+     "fett": 2.2,
+     "gesFett": 0.4,
+     "kh": 6.4,
+     "zucker": 5,
+     "eiweiss": 15,
+     "salz": 0.5
+    },
+    "potato": {
+     "portionG": 394,
+     "kcal": 546,
+     "fett": 25,
+     "gesFett": 11,
+     "kh": 52,
+     "zucker": 2.7,
+     "eiweiss": 27,
+     "salz": 1.2
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.2
+    },
+    "sub30": {
+     "wert": 13.9
+    },
+    "wrap": {
+     "wert": 8.2
+    },
+    "salat": {
+     "wert": 10.2
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "stuecke",
+    "farbe": "#E3B27A",
+    "farbe2": "#B9834A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Auf der Speisekarte meist „Rotisserie-Style Chicken“, auf der Nährwertliste auch „Pulled Chicken Breast“."
+  },
+  {
+   "passtZu": [
+    "sauce-joghurt",
+    "sauce-garlic-herb",
+    "sauce-sweet-onion",
+    "gemuese-zwiebeln"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Wie Tandoori-Hähnchen beim Inder",
+   "konsistenz": "Zarte Streifen",
+   "geschmack": "Würzig-aromatisch nach Curry und Paprika, mild-scharf",
+   "gruppe": "Hähnchen",
+   "id": "haupt-chicken-tandoori",
+   "name": "Chicken Tandoori",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Hähnchenbruststreifen, mariniert mit indischen Gewürzen.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 71,
+    "kcal": 89,
+    "fett": 1.4,
+    "gesFett": 0.4,
+    "kh": 1.8,
+    "zucker": 0.9,
+    "eiweiss": 18,
+    "salz": 0.6
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 199,
+     "kcal": 388,
+     "fett": 14,
+     "gesFett": 5.9,
+     "kh": 39,
+     "zucker": 10,
+     "eiweiss": 26,
+     "salz": 2.3
+    },
+    "wrap": {
+     "portionG": 258,
+     "kcal": 472,
+     "fett": 17,
+     "gesFett": 3.7,
+     "kh": 55,
+     "zucker": 7.3,
+     "eiweiss": 23,
+     "salz": 2.6
+    },
+    "salat": {
+     "portionG": 315,
+     "kcal": 285,
+     "fett": 19,
+     "gesFett": 3.5,
+     "kh": 12,
+     "zucker": 8,
+     "eiweiss": 18,
+     "salz": 1.6
+    },
+    "potato": {
+     "portionG": 394,
+     "kcal": 547,
+     "fett": 24,
+     "gesFett": 11,
+     "kh": 55,
+     "zucker": 4.5,
+     "eiweiss": 28,
+     "salz": 1.6
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Gerste"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.6
+    },
+    "sub30": {
+     "wert": 13.9
+    },
+    "wrap": {
+     "wert": 8.6
+    },
+    "salat": {
+     "wert": 10.8
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "streifen",
+    "farbe": "#C44E2B",
+    "farbe2": "#E07B39"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Die offizielle Sub-Referenz entspricht der Signature-Variante „Tasty Tandoori“ (mit doppelt Käse)."
+  },
+  {
+   "passtZu": [
+    "sauce-chipotle",
+    "kaese-cheddar",
+    "gemuese-jalapenos"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Chicken Nuggets mit Nacho-Kruste",
+   "konsistenz": "Außen knusprig, innen zart",
+   "geschmack": "Herzhaft, leicht käsig-würzig",
+   "gruppe": "Hähnchen",
+   "id": "haupt-nacho-chicken",
+   "name": "Nacho Chicken",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Knusprige Hähnchen-Bites in Nacho-Panade.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 18,
+    "kcal": 45,
+    "fett": 2.1,
+    "gesFett": 0.3,
+    "kh": 3.5,
+    "zucker": 0.2,
+    "eiweiss": 2.6,
+    "salz": 0.2
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 233,
+     "kcal": 415,
+     "fett": 17,
+     "gesFett": 4.3,
+     "kh": 47,
+     "zucker": 8.4,
+     "eiweiss": 19,
+     "salz": 1.9
+    },
+    "wrap": {
+     "portionG": 256,
+     "kcal": 530,
+     "fett": 22,
+     "gesFett": 4.3,
+     "kh": 62,
+     "zucker": 6.2,
+     "eiweiss": 18,
+     "salz": 2.5
+    },
+    "salat": {
+     "portionG": 313,
+     "kcal": 337,
+     "fett": 23,
+     "gesFett": 4.1,
+     "kh": 20,
+     "zucker": 7.2,
+     "eiweiss": 13,
+     "salz": 1.5
+    },
+    "potato": {
+     "portionG": 392,
+     "kcal": 610,
+     "fett": 29,
+     "gesFett": 11,
+     "kh": 62,
+     "zucker": 3.1,
+     "eiweiss": 23,
+     "salz": 1.4
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [
+     "milch",
+     "soja"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.5,
+     "hinweis": "Eigene Schätzung – Quellenpreis wirkte wie Aktionspreis"
+    },
+    "sub30": {
+     "wert": 13.5,
+     "hinweis": "Eigene Schätzung – Quellenpreis wirkte wie Aktionspreis"
+    },
+    "wrap": {
+     "wert": 7.5,
+     "hinweis": "Eigene Schätzung – Quellenpreis wirkte wie Aktionspreis"
+    },
+    "salat": {
+     "wert": 10.4,
+     "hinweis": "Eigene Schätzung – Quellenpreis wirkte wie Aktionspreis"
+    },
+    "potato": {
+     "wert": 7.49,
+     "hinweis": "Eigene Schätzung – Quellenpreis wirkte wie Aktionspreis"
+    }
+   },
+   "bild": {
+    "motiv": "bites",
+    "farbe": "#D98B2B",
+    "farbe2": "#A85C14"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Einzelwert gilt für ein Bite (18 g). Die Anzahl der Bites pro Sub ist offiziell nicht angegeben – daher nur Referenzwerte nutzbar.",
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "sauce-doener",
+    "gemuese-jalapenos"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 1,
+   "vergleich": "Wie ein Döner im Sub-Format",
+   "konsistenz": "Saftig, dünn geschnitten",
+   "geschmack": "Würzig wie Döner, mit Knoblauch-Joghurt-Note",
+   "gruppe": "Hähnchen",
+   "id": "haupt-doelicious",
+   "name": "Dölicious Chicken",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Doppelte Portion Döner-Style Chicken – Subways Antwort auf den Döner. Kommt mit festem Belag.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {},
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "sellerie"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "sub30": {
+     "wert": 15.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "wrap": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "salat": {
+     "wert": 10.9,
+     "hinweis": "Eigene Schätzung"
+    }
+   },
+   "bild": {
+    "motiv": "doener",
+    "farbe": "#B86A35",
+    "farbe2": "#E8C39A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat"
+   ],
+   "hinweis": "Laut Speisekarte mit Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Döner Sauce. In der Nährwertliste 11/2026 nicht mehr enthalten – Verfügbarkeit bitte vor Ort prüfen.",
+   "standardBelag": {
+    "gemuese": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gewuerzgurken",
+     "gemuese-zwiebeln",
+     "gemuese-jalapenos"
+    ],
+    "saucen": [
+     "sauce-doener"
+    ]
+   },
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "sauce-garlic-herb"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 1,
+   "vergleich": "Wie ein veganer Döner",
+   "konsistenz": "Saftig",
+   "geschmack": "Würzig wie Döner",
+   "gruppe": "Vegan",
+   "id": "haupt-pb-doelicious",
+   "name": "Plant-based Dölicious Chicken",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Doppelte Portion pflanzliches Döner-Style Chicken mit Garlic & Herb Sauce.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {},
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "soja",
+     "sellerie"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preise": {
+    "sub15": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "sub30": {
+     "wert": 15.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "wrap": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "salat": {
+     "wert": 10.9,
+     "hinweis": "Eigene Schätzung"
+    }
+   },
+   "bild": {
+    "motiv": "doener",
+    "farbe": "#A9733F",
+    "farbe2": "#E8C39A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat"
+   ],
+   "hinweis": "Speisekarte kennzeichnet es mit (V). Ob die Zutat vegan ist, ist in der Allergenliste nicht ausdrücklich angegeben. In der Nährwertliste 11/2026 nicht enthalten.",
+   "standardBelag": {
+    "gemuese": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gewuerzgurken",
+     "gemuese-zwiebeln",
+     "gemuese-jalapenos"
+    ],
+    "saucen": [
+     "sauce-garlic-herb"
+    ]
+   },
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Hähnchen-Käse-Toast",
+   "konsistenz": "Zart und schmelzend",
+   "geschmack": "Herzhaft, käsig",
+   "gruppe": "Hähnchen",
+   "id": "haupt-cheesy-gouda",
+   "name": "Cheesy Gouda Chicken",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Neu in der Nährwertliste: Hähnchen mit einer großen Portion Gouda.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {
+    "sub15": {
+     "portionG": 292,
+     "kcal": 460,
+     "fett": 16,
+     "gesFett": 8.3,
+     "kh": 50,
+     "zucker": 10,
+     "eiweiss": 30,
+     "salz": 1.9
+    },
+    "wrap": {
+     "portionG": 307,
+     "kcal": 518,
+     "fett": 19,
+     "gesFett": 8.7,
+     "kh": 55,
+     "zucker": 8.5,
+     "eiweiss": 30,
+     "salz": 2.2
+    },
+    "salat": {
+     "portionG": 381,
+     "kcal": 284,
+     "fett": 14,
+     "gesFett": 8.1,
+     "kh": 15,
+     "zucker": 12,
+     "eiweiss": 24,
+     "salz": 1.6
+    },
+    "potato": {
+     "portionG": 518,
+     "kcal": 618,
+     "fett": 26,
+     "gesFett": 16,
+     "kh": 59,
+     "zucker": 8.1,
+     "eiweiss": 35,
+     "salz": 3.3
+    }
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": []
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "sub30": {
+     "wert": 15.5,
+     "hinweis": "Eigene Schätzung"
+    },
+    "wrap": {
+     "wert": 8.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "salat": {
+     "wert": 10.9,
+     "hinweis": "Eigene Schätzung"
+    },
+    "potato": {
+     "wert": 7.49,
+     "hinweis": "Eigene Schätzung"
+    }
+   },
+   "bild": {
+    "motiv": "stuecke",
+    "farbe": "#E8B678",
+    "farbe2": "#F2C94C"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Nur in der Nährwertliste 11/2026 gefunden, nicht auf der Online-Speisekarte und nicht in der Allergenliste. Allergene daher unbekannt.",
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "gemuese-gurken",
+    "gemuese-mais",
+    "gemuese-zwiebeln",
+    "brot-honey-oat"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Thunfischsalat auf dem Brötchen",
+   "konsistenz": "Cremig-weich",
+   "geschmack": "Mild, cremig, leicht salzig",
+   "gruppe": "Fisch",
+   "id": "haupt-tuna",
+   "name": "Tuna",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Thunfischcreme mit Lite Mayonnaise – cremig und beliebt.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 3,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 74,
+    "kcal": 145,
+    "fett": 10,
+    "gesFett": 0.9,
+    "kh": 2.5,
+    "zucker": 1.0,
+    "eiweiss": 12,
+    "salz": 0.9
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 227,
+     "kcal": 334,
+     "fett": 12,
+     "gesFett": 1.8,
+     "kh": 37,
+     "zucker": 8,
+     "eiweiss": 20,
+     "salz": 1.6
+    },
+    "wrap": {
+     "portionG": 250,
+     "kcal": 436,
+     "fett": 16,
+     "gesFett": 1.6,
+     "kh": 53,
+     "zucker": 5.5,
+     "eiweiss": 19,
+     "salz": 2.1
+    },
+    "salat": {
+     "portionG": 293,
+     "kcal": 182,
+     "fett": 10,
+     "gesFett": 1,
+     "kh": 8.5,
+     "zucker": 5.7,
+     "eiweiss": 14,
+     "salz": 1.0
+    },
+    "potato": {
+     "portionG": 412,
+     "kcal": 620,
+     "fett": 33,
+     "gesFett": 11,
+     "kh": 54,
+     "zucker": 3.6,
+     "eiweiss": 27,
+     "salz": 1.6
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "eier",
+     "fisch",
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.8
+    },
+    "sub30": {
+     "wert": 12.6
+    },
+    "wrap": {
+     "wert": 7.8
+    },
+    "salat": {
+     "wert": 9.8
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "creme",
+    "farbe": "#E9DCC0",
+    "farbe2": "#C9B48A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Die Mayonnaise ist bereits in der Thunfischcreme enthalten."
+  },
+  {
+   "passtZu": [
+    "kaese-scheibenkaese",
+    "gemuese-oliven",
+    "gemuese-jalapenos",
+    "sauce-chipotle"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Wie ein italienisches Salami-Schinken-Panino",
+   "konsistenz": "Dünne Scheiben",
+   "geschmack": "Herzhaft-würzig, leicht pfeffrig",
+   "gruppe": "Schwein",
+   "id": "haupt-italian-bmt",
+   "name": "Italian B.M.T.®",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Salami, Peperoni-Salami und Kochschinken – die würzige Wurst-Kombi.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {
+    "sub15": {
+     "portionG": 217,
+     "kcal": 369,
+     "fett": 16,
+     "gesFett": 6.4,
+     "kh": 36,
+     "zucker": 7.6,
+     "eiweiss": 21,
+     "salz": 2.3
+    },
+    "wrap": {
+     "portionG": 236,
+     "kcal": 454,
+     "fett": 18,
+     "gesFett": 5.6,
+     "kh": 52,
+     "zucker": 5.1,
+     "eiweiss": 19,
+     "salz": 2.7
+    },
+    "salat": {
+     "portionG": 279,
+     "kcal": 200,
+     "fett": 13,
+     "gesFett": 5,
+     "kh": 7.5,
+     "zucker": 5.3,
+     "eiweiss": 14,
+     "salz": 1.6
+    },
+    "potato": {
+     "portionG": 402,
+     "kcal": 654,
+     "fett": 36,
+     "gesFett": 16,
+     "kh": 53,
+     "zucker": 3.2,
+     "eiweiss": 27,
+     "salz": 2.4
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.8
+    },
+    "sub30": {
+     "wert": 14.9
+    },
+    "wrap": {
+     "wert": 7.8
+    },
+    "salat": {
+     "wert": 9.8
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#B8333A",
+    "farbe2": "#E89AA0"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Wie viele Scheiben je Wurstsorte in einem B.M.T. stecken, ist offiziell nicht angegeben.",
+   "bestandteile": [
+    "zutat-salami",
+    "zutat-peperoni",
+    "zutat-ham"
+   ],
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "sauce-bbq",
+    "gemuese-zwiebeln",
+    "topping-roestzwiebeln",
+    "kaese-cheddar"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein McRib-artiges Rippchen-Patty",
+   "konsistenz": "Saftig, fest",
+   "geschmack": "Rauchig, süßlich, herzhaft",
+   "gruppe": "Schwein",
+   "id": "haupt-bbq-rib",
+   "name": "BBQ Rib",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Geformtes, gewürztes Schweinefleisch-Patty in rauchiger BBQ-Soße.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 3
+   },
+   "naehrwerte": {
+    "portionG": 72,
+    "kcal": 209,
+    "fett": 17,
+    "gesFett": 6.5,
+    "kh": 1.4,
+    "zucker": 0.7,
+    "eiweiss": 12,
+    "salz": 1.0
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 217,
+     "kcal": 474,
+     "fett": 26,
+     "gesFett": 11,
+     "kh": 38,
+     "zucker": 7.8,
+     "eiweiss": 23,
+     "salz": 2.4
+    },
+    "wrap": {
+     "portionG": 240,
+     "kcal": 576,
+     "fett": 30,
+     "gesFett": 10,
+     "kh": 53,
+     "zucker": 5.3,
+     "eiweiss": 21,
+     "salz": 3.0
+    },
+    "salat": {
+     "portionG": 234,
+     "kcal": 271,
+     "fett": 20,
+     "gesFett": 7.7,
+     "kh": 7.2,
+     "zucker": 4.1,
+     "eiweiss": 14,
+     "salz": 1.5
+    },
+    "potato": {
+     "portionG": 445,
+     "kcal": 756,
+     "fett": 41,
+     "gesFett": 18,
+     "kh": 66,
+     "zucker": 26,
+     "eiweiss": 16,
+     "salz": 1.8
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 7.9,
+     "hinweis": "Eigene Schätzung – Quellen widersprüchlich"
+    },
+    "sub30": {
+     "wert": 13.9,
+     "hinweis": "Eigene Schätzung – Quellen widersprüchlich"
+    },
+    "wrap": {
+     "wert": 7.9,
+     "hinweis": "Eigene Schätzung – Quellen widersprüchlich"
+    },
+    "salat": {
+     "wert": 9.9,
+     "hinweis": "Eigene Schätzung – Quellen widersprüchlich"
+    },
+    "potato": {
+     "wert": 7.49,
+     "hinweis": "Eigene Schätzung – Quellen widersprüchlich"
+    }
+   },
+   "bild": {
+    "motiv": "patty",
+    "farbe": "#7A2E1C",
+    "farbe2": "#A9471F"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ]
+  },
+  {
+   "passtZu": [
+    "kaese-scheibenkaese",
+    "kaese-cheddar",
+    "sauce-chipotle",
+    "brot-italian"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Philly-Cheesesteak",
+   "konsistenz": "Zarte, saftige Streifen",
+   "geschmack": "Herzhaft, kräftig nach Rind",
+   "gruppe": "Rind",
+   "id": "haupt-philly",
+   "name": "Philly Beef & Cheese",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Zarte Rindfleischstreifen mit grüner Paprika und Zwiebeln – ideal getoastet mit Käse.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 71,
+    "kcal": 86,
+    "fett": 1.4,
+    "gesFett": 0.4,
+    "kh": 8.0,
+    "zucker": 3.9,
+    "eiweiss": 11,
+    "salz": 0.7
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 221,
+     "kcal": 304,
+     "fett": 7.2,
+     "gesFett": 3.8,
+     "kh": 39,
+     "zucker": 9.7,
+     "eiweiss": 20,
+     "salz": 1.7
+    },
+    "wrap": {
+     "portionG": 244,
+     "kcal": 406,
+     "fett": 11,
+     "gesFett": 3.7,
+     "kh": 55,
+     "zucker": 7.2,
+     "eiweiss": 19,
+     "salz": 2.2
+    },
+    "salat": {
+     "portionG": 287,
+     "kcal": 152,
+     "fett": 5.4,
+     "gesFett": 3,
+     "kh": 11,
+     "zucker": 7.4,
+     "eiweiss": 14,
+     "salz": 1.1
+    },
+    "potato": {
+     "portionG": 394,
+     "kcal": 547,
+     "fett": 24,
+     "gesFett": 11,
+     "kh": 56,
+     "zucker": 4.9,
+     "eiweiss": 25,
+     "salz": 1.4
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Gerste"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.7
+    },
+    "sub30": {
+     "wert": 14.2
+    },
+    "wrap": {
+     "wert": 8.7
+    },
+    "salat": {
+     "wert": 9.9
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "streifen",
+    "farbe": "#6B3A24",
+    "farbe2": "#4E7A3A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ]
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "neu",
+   "schaerfe": 1,
+   "vergleich": "Wie Chili con Carne",
+   "konsistenz": "Stückig, saftig",
+   "geschmack": "Würzig-tomatig, mild-scharf",
+   "gruppe": "Rind",
+   "id": "haupt-beef-chili",
+   "name": "Beef Chili",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Neu: würziges Rinder-Chili – serviert mit Brot, Käse, Gemüse und Soße.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {
+    "sub15": {
+     "portionG": 241,
+     "kcal": 354,
+     "fett": 8,
+     "gesFett": 3,
+     "kh": 48,
+     "zucker": 8.6,
+     "eiweiss": 22,
+     "salz": 4.6
+    },
+    "wrap": {
+     "portionG": 266,
+     "kcal": 439,
+     "fett": 12,
+     "gesFett": 3.7,
+     "kh": 60,
+     "zucker": 7,
+     "eiweiss": 21,
+     "salz": 6.4
+    },
+    "salat": {
+     "portionG": 249,
+     "kcal": 175,
+     "fett": 6,
+     "gesFett": 3,
+     "kh": 14,
+     "zucker": 5.8,
+     "eiweiss": 16,
+     "salz": 3.6
+    },
+    "potato": {
+     "portionG": 485,
+     "kcal": 538,
+     "fett": 19,
+     "gesFett": 10,
+     "kh": 63,
+     "zucker": 5.8,
+     "eiweiss": 27,
+     "salz": 2.9
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 8.5,
+     "hinweis": "Eigene Schätzung (neues Produkt)"
+    },
+    "sub30": {
+     "wert": 14.5,
+     "hinweis": "Eigene Schätzung (neues Produkt)"
+    },
+    "wrap": {
+     "wert": 8.5,
+     "hinweis": "Eigene Schätzung (neues Produkt)"
+    },
+    "salat": {
+     "wert": 10.4,
+     "hinweis": "Eigene Schätzung (neues Produkt)"
+    },
+    "potato": {
+     "wert": 7.49,
+     "hinweis": "Eigene Schätzung (neues Produkt)"
+    }
+   },
+   "bild": {
+    "motiv": "chili",
+    "farbe": "#8E2F1F",
+    "farbe2": "#C2562E"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Neues Produkt (11/2026). In der Allergenliste ohne Hauptallergene aufgeführt. Salz-Referenzwerte laut PDF teils auffällig – siehe Datenlücken.",
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "kaese-scheibenkaese",
+    "gemuese-oliven",
+    "gemuese-gewuerzgurken"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Salami-Brötchen",
+   "konsistenz": "Dünne Scheiben",
+   "geschmack": "Würzig, salzig",
+   "gruppe": "Schwein",
+   "id": "haupt-salami",
+   "name": "Salami",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Feine Salamischeiben – würzig und unkompliziert.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 18,
+    "kcal": 73,
+    "fett": 6.3,
+    "gesFett": 2.3,
+    "kh": 0.6,
+    "zucker": 0,
+    "eiweiss": 3.6,
+    "salz": 0.7
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 169,
+     "kcal": 254,
+     "fett": 7.6,
+     "gesFett": 3.3,
+     "kh": 35,
+     "zucker": 7.1,
+     "eiweiss": 12,
+     "salz": 1.2
+    },
+    "wrap": {
+     "portionG": 192,
+     "kcal": 355,
+     "fett": 11,
+     "gesFett": 3.1,
+     "kh": 50,
+     "zucker": 4.6,
+     "eiweiss": 11,
+     "salz": 1.8
+    },
+    "salat": {
+     "portionG": 235,
+     "kcal": 101,
+     "fett": 5.9,
+     "gesFett": 2.4,
+     "kh": 6.4,
+     "zucker": 4.8,
+     "eiweiss": 5.3,
+     "salz": 0.6
+    },
+    "potato": {
+     "portionG": 356,
+     "kcal": 547,
+     "fett": 29,
+     "gesFett": 13,
+     "kh": 52,
+     "zucker": 2.7,
+     "eiweiss": 19,
+     "salz": 1.4
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 6.4
+    },
+    "sub30": {
+     "wert": 11.2
+    },
+    "wrap": {
+     "wert": 6.4
+    },
+    "salat": {
+     "wert": 8.4
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#B23A3A",
+    "farbe2": "#F0A8A8"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Einzelwert für eine Portion à 18 g – wie viele Portionen in einem Sub stecken, ist nicht angegeben.",
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "kaese-scheibenkaese",
+    "sauce-honey-mustard",
+    "gemuese-gurken"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein Schinkenbrötchen",
+   "konsistenz": "Zarte Scheiben",
+   "geschmack": "Mild, leicht salzig",
+   "gruppe": "Schwein",
+   "id": "haupt-ham",
+   "name": "Ham (Kochschinken)",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Klassischer Kochschinken – mild und leicht.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 28,
+    "kcal": 34,
+    "fett": 1,
+    "gesFett": 0.3,
+    "kh": 0.7,
+    "zucker": 0.4,
+    "eiweiss": 5.4,
+    "salz": 0.5
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 195,
+     "kcal": 240,
+     "fett": 3.6,
+     "gesFett": 1.4,
+     "kh": 35,
+     "zucker": 7.6,
+     "eiweiss": 17,
+     "salz": 1.2
+    },
+    "wrap": {
+     "portionG": 218,
+     "kcal": 342,
+     "fett": 7.4,
+     "gesFett": 1.3,
+     "kh": 51,
+     "zucker": 5.1,
+     "eiweiss": 16,
+     "salz": 1.7
+    },
+    "salat": {
+     "portionG": 261,
+     "kcal": 88,
+     "fett": 1.9,
+     "gesFett": 0.6,
+     "kh": 7.1,
+     "zucker": 5.3,
+     "eiweiss": 10,
+     "salz": 0.6
+    },
+    "potato": {
+     "portionG": 380,
+     "kcal": 526,
+     "fett": 24,
+     "gesFett": 11,
+     "kh": 53,
+     "zucker": 3.2,
+     "eiweiss": 23,
+     "salz": 1.2
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preise": {
+    "sub15": {
+     "wert": 6.5
+    },
+    "sub30": {
+     "wert": 11.2
+    },
+    "wrap": {
+     "wert": 6.5
+    },
+    "salat": {
+     "wert": 8.9
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#E59AA0",
+    "farbe2": "#F7C9CC"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Aus Fleischstücken zusammengefügt (laut Allergenliste). Einzelwert für 28 g – Menge pro Sub nicht angegeben.",
+   "einzelwertUnbekannt": true
+  },
+  {
+   "passtZu": [
+    "sauce-garlic-herb",
+    "sauce-sweet-onion",
+    "kaese-vegan-slices",
+    "topping-guacamole"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 2,
+   "vergleich": "Wie ein würziger Gemüse-Bratling",
+   "konsistenz": "Außen kross, innen weich",
+   "geschmack": "Würzig, leicht scharf",
+   "gruppe": "Vegan",
+   "id": "haupt-spicy-vegan-patty",
+   "name": "Spicy Vegan Patty",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Würziges Gemüse-Patty aus natürlichen Zutaten – die vegane Würzbombe.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 2,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 85,
+    "kcal": 169,
+    "fett": 8.8,
+    "gesFett": 0.8,
+    "kh": 10.2,
+    "zucker": 1.6,
+    "eiweiss": 11,
+    "salz": 1.1
+   },
+   "referenz": {
+    "sub15": {
+     "portionG": 238,
+     "kcal": 301,
+     "fett": 9.6,
+     "gesFett": 1.9,
+     "kh": 44,
+     "zucker": 9.2,
+     "eiweiss": 21,
+     "salz": 1.7
+    },
+    "wrap": {
+     "portionG": 261,
+     "kcal": 403,
+     "fett": 13,
+     "gesFett": 1.7,
+     "kh": 60,
+     "zucker": 6.7,
+     "eiweiss": 20,
+     "salz": 2.2
+    },
+    "salat": {
+     "portionG": 304,
+     "kcal": 149,
+     "fett": 7.8,
+     "gesFett": 1.1,
+     "kh": 16,
+     "zucker": 6.9,
+     "eiweiss": 15,
+     "salz": 1.1
+    },
+    "potato": {
+     "portionG": 423,
+     "kcal": 587,
+     "fett": 30,
+     "gesFett": 11,
+     "kh": 61,
+     "zucker": 4.8,
+     "eiweiss": 28,
+     "salz": 1.7
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja",
+     "sellerie"
+    ],
+    "spuren": [
+     "senf"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "preise": {
+    "sub15": {
+     "wert": 7.7
+    },
+    "sub30": {
+     "wert": 12.9
+    },
+    "wrap": {
+     "wert": 7.7
+    },
+    "salat": {
+     "wert": 9.7
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "patty",
+    "farbe": "#8A5A2B",
+    "farbe2": "#5E8C3A"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Vegan laut Rezeptur; nicht geeignet bei Milch- oder Eierallergie (Kreuzkontamination)."
+  },
+  {
+   "passtZu": [
+    "kaese-frischkaese",
+    "topping-guacamole",
+    "sauce-sweet-onion"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein großer Salat im Brot",
+   "konsistenz": "Knackig",
+   "geschmack": "Frisch, je nach Belag",
+   "gruppe": "Vegetarisch",
+   "id": "haupt-veggie-delite",
+   "name": "Veggie Delite®",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Ohne Fleisch: nur Brot, Käse nach Wahl und so viel Gemüse, wie du willst.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "referenz": {
+    "sub15": {
+     "portionG": 165,
+     "kcal": 231,
+     "fett": 5.5,
+     "gesFett": 3.1,
+     "kh": 35,
+     "zucker": 7.4,
+     "eiweiss": 11,
+     "salz": 0.9
+    },
+    "wrap": {
+     "portionG": 188,
+     "kcal": 333,
+     "fett": 9.3,
+     "gesFett": 3,
+     "kh": 51,
+     "zucker": 4.9,
+     "eiweiss": 9.7,
+     "salz": 1.5
+    },
+    "salat": {
+     "portionG": 231,
+     "kcal": 79,
+     "fett": 3.8,
+     "gesFett": 2.3,
+     "kh": 6.5,
+     "zucker": 5.1,
+     "eiweiss": 4.5,
+     "salz": 0.3
+    },
+    "potato": {
+     "portionG": 419,
+     "kcal": 490,
+     "fett": 23,
+     "gesFett": 10,
+     "kh": 54,
+     "zucker": 4.6,
+     "eiweiss": 16,
+     "salz": 0.7
+    }
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "preise": {
+    "sub15": {
+     "wert": 6.39
+    },
+    "sub30": {
+     "wert": 11.1
+    },
+    "wrap": {
+     "wert": 6.3
+    },
+    "salat": {
+     "wert": 7.8
+    },
+    "potato": {
+     "wert": 7.49
+    }
+   },
+   "bild": {
+    "motiv": "leer",
+    "farbe": "#7CB342",
+    "farbe2": "#AED581"
+   },
+   "produktarten": [
+    "sub",
+    "wrap",
+    "salat",
+    "potato"
+   ],
+   "hinweis": "Keine Hauptzutat – vegetarisch/vegan hängt von Brot, Käse und Soßen ab. Die offizielle Referenz enthält Käse."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Scheiben",
+   "geschmack": "Würzig",
+   "gruppe": "Bestandteil",
+   "id": "zutat-salami",
+   "name": "Salami (Portion)",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Portion Salami (Bestandteil).",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 18,
+    "kcal": 73,
+    "fett": 6.3,
+    "gesFett": 2.3,
+    "kh": 0.6,
+    "zucker": 0,
+    "eiweiss": 3.6,
+    "salz": 0.7
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#B23A3A",
+    "farbe2": "#F0A8A8"
+   },
+   "produktarten": []
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Scheiben",
+   "geschmack": "Würzig-pikant",
+   "gruppe": "Bestandteil",
+   "id": "zutat-peperoni",
+   "name": "Peperoni-Salami (Portion)",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Portion Peperoni-Salami (Bestandteil).",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 18,
+    "kcal": 73,
+    "fett": 6.3,
+    "gesFett": 2.2,
+    "kh": 0.6,
+    "zucker": 0,
+    "eiweiss": 3.6,
+    "salz": 0.7
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#C2402E",
+    "farbe2": "#F0A08A"
+   },
+   "produktarten": []
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Scheiben",
+   "geschmack": "Mild",
+   "gruppe": "Bestandteil",
+   "id": "zutat-ham",
+   "name": "Kochschinken (Portion)",
+   "kategorie": "hauptzutat",
+   "beschreibung": "Portion Kochschinken (Bestandteil).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 28,
+    "kcal": 34,
+    "fett": 1,
+    "gesFett": 0.3,
+    "kh": 0.7,
+    "zucker": 0.4,
+    "eiweiss": 5.4,
+    "salz": 0.5
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "scheiben",
+    "farbe": "#E59AA0",
+    "farbe2": "#F7C9CC"
+   },
+   "produktarten": []
+  },
+  {
+   "passtZu": [
+    "haupt-philly",
+    "haupt-italian-bmt",
+    "haupt-chicken-teriyaki"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Burger-Käsescheiben",
+   "konsistenz": "Weich, getoastet schmelzend",
+   "geschmack": "Mild, sahnig",
+   "id": "kaese-scheibenkaese",
+   "name": "Scheibenkäse",
+   "kategorie": "kaese",
+   "beschreibung": "Die Standard-Käsescheiben (Schmelzkäse-Art). Schmilzt beim Toasten perfekt.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 12,
+    "kcal": 42,
+    "fett": 3.5,
+    "gesFett": 2.2,
+    "kh": 0.4,
+    "zucker": 0.4,
+    "eiweiss": 2.3,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "kaese-dreiecke",
+    "farbe": "#F6C344",
+    "farbe2": "#E8A818"
+   },
+   "hinweis": "Ob mikrobielles oder tierisches Lab verwendet wird, ist nicht angegeben."
+  },
+  {
+   "passtZu": [
+    "haupt-bbq-rib",
+    "haupt-philly",
+    "haupt-nacho-chicken"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie der Käse auf Nachos",
+   "konsistenz": "Fest, schmilzt getoastet",
+   "geschmack": "Kräftig, leicht nussig",
+   "id": "kaese-cheddar",
+   "name": "Cheddar",
+   "kategorie": "kaese",
+   "beschreibung": "Kräftiger orangefarbener Cheddar.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 11,
+    "kcal": 46,
+    "fett": 3.8,
+    "gesFett": 2.3,
+    "kh": 0.0,
+    "zucker": 0.0,
+    "eiweiss": 2.8,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "kaese-dreiecke",
+    "farbe": "#F29B30",
+    "farbe2": "#D9771A"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-italian-bmt",
+    "haupt-chicken-fajita"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Pizzakäse",
+   "konsistenz": "Gerieben, getoastet fadenziehend",
+   "geschmack": "Mild bis nussig",
+   "id": "kaese-mozzarella-emmental",
+   "name": "Mozzarella-Emmental-Mix (gerieben)",
+   "kategorie": "kaese",
+   "beschreibung": "Geriebene Käsemischung – verteilt sich gleichmäßig und zieht getoastet Fäden.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 45,
+    "fett": 3.4,
+    "gesFett": 2.2,
+    "kh": 0.6,
+    "zucker": 0.1,
+    "eiweiss": 3.2,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "kaese-gerieben",
+    "farbe": "#FBE7A1",
+    "farbe2": "#F2D06B"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-rotisserie",
+    "haupt-veggie-delite",
+    "haupt-tuna"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Frischkäse auf dem Bagel",
+   "konsistenz": "Cremig, streichzart",
+   "geschmack": "Mild, leicht säuerlich",
+   "id": "kaese-frischkaese",
+   "name": "Frischkäse",
+   "kategorie": "kaese",
+   "beschreibung": "Cremiger Frischkäse – wird gestrichen statt gelegt.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 3,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 28,
+    "fett": 2.2,
+    "gesFett": 1.5,
+    "kh": 0.5,
+    "zucker": 0.5,
+    "eiweiss": 1.2,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "kaese-creme",
+    "farbe": "#FFFDF4",
+    "farbe2": "#EDE6D0"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-spicy-vegan-patty",
+    "haupt-pb-chicken-teriyaki"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie veganer Scheibenkäse aus dem Supermarkt",
+   "konsistenz": "Weich, schmilzt etwas",
+   "geschmack": "Mild",
+   "id": "kaese-vegan-slices",
+   "name": "Vegan Slices",
+   "kategorie": "kaese",
+   "beschreibung": "Pflanzliche Käse-Alternative für vegane Subs.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 10,
+    "kcal": 30,
+    "fett": 2.4,
+    "gesFett": 2.1,
+    "kh": 1.9,
+    "zucker": 0.0,
+    "eiweiss": 0.0,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "kaese-dreiecke",
+    "farbe": "#FFF0B3",
+    "farbe2": "#F0D97A"
+   },
+   "hinweis": "Vegan laut Rezeptur; nicht geeignet bei Milchallergie (Kreuzkontamination möglich)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie junger Gouda vom Käsebrot",
+   "konsistenz": "Weich, schmelzend",
+   "geschmack": "Mild-nussig",
+   "id": "kaese-gouda",
+   "name": "Gouda",
+   "kategorie": "kaese",
+   "beschreibung": "Gouda – bei Baked Potato und einigen neuen Produkten im Einsatz.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 30,
+    "kcal": 103,
+    "fett": 8.4,
+    "gesFett": 5.4,
+    "kh": 0.0,
+    "zucker": 0.0,
+    "eiweiss": 6.9,
+    "salz": 0.5
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "kaese-dreiecke",
+    "farbe": "#F7D25C",
+    "farbe2": "#E0B030"
+   },
+   "hinweis": "Portion laut Nährwertliste 30 g. Nicht überall als freie Käsewahl angeboten."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Eisbergsalat",
+   "konsistenz": "Knackig",
+   "geschmack": "Frisch, neutral",
+   "id": "gemuese-salat",
+   "name": "Salat",
+   "kategorie": "gemuese",
+   "beschreibung": "Knackige Salatstreifen – fast immer mit dabei.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 1.5,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.2,
+    "zucker": 0.2,
+    "eiweiss": 0.2,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "salat",
+    "farbe": "#7CC243",
+    "farbe2": "#5A9E2F"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Tomaten auf dem Burger",
+   "konsistenz": "Saftig",
+   "geschmack": "Fruchtig, leicht säuerlich",
+   "id": "gemuese-tomaten",
+   "name": "Tomaten",
+   "kategorie": "gemuese",
+   "beschreibung": "Frische Tomatenscheiben.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 30,
+    "kcal": 5.4,
+    "fett": 0.1,
+    "gesFett": 0,
+    "kh": 0.8,
+    "zucker": 0.8,
+    "eiweiss": 0.3,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "tomate",
+    "farbe": "#E53935",
+    "farbe2": "#FF8A80"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Gurke im Salat",
+   "konsistenz": "Knackig",
+   "geschmack": "Frisch, wässrig-mild",
+   "id": "gemuese-gurken",
+   "name": "Gurken",
+   "kategorie": "gemuese",
+   "beschreibung": "Frische Salatgurken-Scheiben.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 18,
+    "kcal": 2.7,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.6,
+    "zucker": 0.3,
+    "eiweiss": 0.1,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "gurke",
+    "farbe": "#7CB342",
+    "farbe2": "#DCEDC8"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Paprika-Sticks",
+   "konsistenz": "Knackig",
+   "geschmack": "Mild-süßlich",
+   "id": "gemuese-paprika",
+   "name": "Paprika",
+   "kategorie": "gemuese",
+   "beschreibung": "Paprikastreifen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 12,
+    "kcal": 3.0,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.5,
+    "zucker": 0.3,
+    "eiweiss": 0.1,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "paprika",
+    "farbe": "#E53935",
+    "farbe2": "#43A047"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Zwiebeln auf dem Döner",
+   "konsistenz": "Knackig",
+   "geschmack": "Würzig-scharf, leicht süß",
+   "id": "gemuese-zwiebeln",
+   "name": "Rote Zwiebeln",
+   "kategorie": "gemuese",
+   "beschreibung": "Rote Zwiebelringe.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 7,
+    "kcal": 2.5,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.6,
+    "zucker": 0.4,
+    "eiweiss": 0.1,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "zwiebel",
+    "farbe": "#9C3D7A",
+    "farbe2": "#E1BEE7"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Rucola auf der Pizza",
+   "konsistenz": "Zart",
+   "geschmack": "Nussig-pfeffrig",
+   "id": "gemuese-rucola",
+   "name": "Rucola",
+   "kategorie": "gemuese",
+   "beschreibung": "Würziger Rucola-Salat.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 7,
+    "kcal": 2.0,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.1,
+    "zucker": 0,
+    "eiweiss": 0.2,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "rucola",
+    "farbe": "#4E8C2E",
+    "farbe2": "#7CB342"
+   },
+   "hinweis": "Laut Nährwertliste im Sortiment, nicht in jeder Filiale an der Theke."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 3,
+   "vergleich": "Wie die grünen Ringe auf Nachos",
+   "konsistenz": "Knackig",
+   "geschmack": "Scharf und säuerlich",
+   "id": "gemuese-jalapenos",
+   "name": "Jalapeños",
+   "kategorie": "gemuese",
+   "beschreibung": "Eingelegte grüne Chili-Scheiben.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 3,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 7,
+    "kcal": 0.8,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.1,
+    "zucker": 0.1,
+    "eiweiss": 0.0,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "sulfite"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "jalapeno",
+    "farbe": "#558B2F",
+    "farbe2": "#9CCC65"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Oliven auf der Pizza",
+   "konsistenz": "Weich",
+   "geschmack": "Salzig-herb",
+   "id": "gemuese-oliven",
+   "name": "Oliven",
+   "kategorie": "gemuese",
+   "beschreibung": "Schwarze Olivenscheiben.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 3,
+    "kcal": 2.9,
+    "fett": 0.3,
+    "gesFett": 0,
+    "kh": 0.0,
+    "zucker": 0.0,
+    "eiweiss": 0.0,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "olive",
+    "farbe": "#2E2E2E",
+    "farbe2": "#555555"
+   },
+   "hinweis": "Laut Allergenliste können vereinzelt Olivenkerne zurückbleiben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie die Gurke im Burger",
+   "konsistenz": "Knackig",
+   "geschmack": "Säuerlich-würzig",
+   "id": "gemuese-gewuerzgurken",
+   "name": "Gewürzgurken",
+   "kategorie": "gemuese",
+   "beschreibung": "Saure Gurkenscheiben.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 7.5,
+    "kcal": 0.7,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0.1,
+    "zucker": 0.0,
+    "eiweiss": 0.0,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "gewuerzgurke",
+    "farbe": "#689F38",
+    "farbe2": "#AED581"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Mais aus der Dose",
+   "konsistenz": "Knackig-weich",
+   "geschmack": "Süßlich",
+   "id": "gemuese-mais",
+   "name": "Mais",
+   "kategorie": "gemuese",
+   "beschreibung": "Süße Maiskörner.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 7,
+    "kcal": 5.6,
+    "fett": 0.1,
+    "gesFett": 0,
+    "kh": 0.8,
+    "zucker": 0.4,
+    "eiweiss": 0.2,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "mais",
+    "farbe": "#FDD835",
+    "farbe2": "#FBC02D"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Karottensalat",
+   "konsistenz": "Knackig",
+   "geschmack": "Süßlich-frisch",
+   "id": "gemuese-karotten",
+   "name": "Karotten",
+   "kategorie": "gemuese",
+   "beschreibung": "Geraspelte Karotten.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "karotte",
+    "farbe": "#FB8C00",
+    "farbe2": "#FFB74D"
+   },
+   "hinweis": "Nur in der Allergenliste genannt, keine Nährwerte und nicht in jeder Filiale."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Babyspinat-Salat",
+   "konsistenz": "Zart",
+   "geschmack": "Mild, leicht herb",
+   "id": "gemuese-spinat",
+   "name": "Spinat",
+   "kategorie": "gemuese",
+   "beschreibung": "Junge Spinatblätter.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "rucola",
+    "farbe": "#2E7D32",
+    "farbe2": "#66BB6A"
+   },
+   "hinweis": "Nur in der Allergenliste genannt, keine Nährwerte und nicht in jeder Filiale."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Röstzwiebeln auf dem Hotdog",
+   "konsistenz": "Knusprig",
+   "geschmack": "Herzhaft-röstig",
+   "id": "topping-roestzwiebeln",
+   "name": "Röstzwiebeln",
+   "kategorie": "gemuese",
+   "beschreibung": "Knusprige Röstzwiebeln als Topping.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 1
+   },
+   "naehrwerte": {
+    "portionG": 7,
+    "kcal": 41,
+    "fett": 3.0,
+    "gesFett": 1.0,
+    "kh": 2.9,
+    "zucker": 0.6,
+    "eiweiss": 0.3,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "roestzwiebel",
+    "farbe": "#B7792F",
+    "farbe2": "#8A5520"
+   },
+   "hinweis": "Ob Röstzwiebeln extra kosten, ist filialabhängig."
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-teriyaki",
+    "haupt-pb-chicken-teriyaki",
+    "haupt-spicy-vegan-patty"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie eine süße Zwiebel-Barbecue-Soße",
+   "konsistenz": "Dickflüssig, glänzend",
+   "geschmack": "Süß, leicht zwiebelig",
+   "id": "sauce-sweet-onion",
+   "name": "Sweet Onion",
+   "kategorie": "sauce",
+   "beschreibung": "Süße Zwiebelsoße – der Liebling vieler Einsteiger.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 23,
+    "fett": 0.1,
+    "gesFett": 0,
+    "kh": 5.6,
+    "zucker": 4.8,
+    "eiweiss": 0.1,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#C68A3C"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-fajita",
+    "haupt-philly",
+    "haupt-italian-bmt"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Wie eine rauchige Chili-Mayo",
+   "konsistenz": "Cremig",
+   "geschmack": "Rauchig, würzig, leicht scharf",
+   "id": "sauce-chipotle",
+   "name": "Chipotle Southwest",
+   "kategorie": "sauce",
+   "beschreibung": "Rauchige, cremige Chili-Soße.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 1,
+    "rauchig": 2
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 62,
+    "fett": 6.3,
+    "gesFett": 0.5,
+    "kh": 1.3,
+    "zucker": 0.8,
+    "eiweiss": 0.1,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "eier",
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#E07A3F"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-rotisserie",
+    "haupt-spicy-vegan-patty"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 3,
+   "vergleich": "Wie Chili-Mayo mit ordentlich Feuer",
+   "konsistenz": "Cremig",
+   "geschmack": "Scharf, rauchig",
+   "id": "sauce-xspicy-chipotle",
+   "name": "X-spicy Chipotle",
+   "kategorie": "sauce",
+   "beschreibung": "Die extra scharfe Variante – nur für Mutige.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 3,
+    "rauchig": 2
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 60,
+    "fett": 6.1,
+    "gesFett": 0.5,
+    "kh": 1.1,
+    "zucker": 0.7,
+    "eiweiss": 0.2,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#C8402A"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-ham",
+    "haupt-rotisserie"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Honig-Senf-Dressing",
+   "konsistenz": "Cremig mit Körnchen",
+   "geschmack": "Süß-würzig, mild senfig",
+   "id": "sauce-honey-mustard",
+   "name": "Honey & Wholegrain Mustard",
+   "kategorie": "sauce",
+   "beschreibung": "Honig-Senf-Soße mit ganzen Senfkörnern.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 2,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 29,
+    "fett": 1.9,
+    "gesFett": 0.1,
+    "kh": 2.7,
+    "zucker": 2.3,
+    "eiweiss": 0.3,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#D4A72C"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-tuna",
+    "haupt-ham"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Mayo – nur leichter",
+   "konsistenz": "Cremig",
+   "geschmack": "Mild, cremig",
+   "id": "sauce-lite-mayo",
+   "name": "Lite Mayonnaise",
+   "kategorie": "sauce",
+   "beschreibung": "Leichte Mayonnaise (35 % Fett).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 3,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 46,
+    "fett": 4.9,
+    "gesFett": 0.3,
+    "kh": 0.6,
+    "zucker": 0.6,
+    "eiweiss": 0,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "eier",
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#FFF6D8"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-tandoori",
+    "haupt-spicy-vegan-patty"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Tzatziki ohne Gurke",
+   "konsistenz": "Cremig, flüssiger",
+   "geschmack": "Frisch, leicht säuerlich",
+   "id": "sauce-joghurt",
+   "name": "Joghurt-Soße",
+   "kategorie": "sauce",
+   "beschreibung": "Frische Joghurt-Soße.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 18,
+    "fett": 1.4,
+    "gesFett": 0,
+    "kh": 1.3,
+    "zucker": 0.6,
+    "eiweiss": 0.1,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#F7F7F2"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-rotisserie",
+    "haupt-pb-doelicious",
+    "haupt-chicken-tandoori"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie eine Knoblauchsoße vom Döner – nur vegan",
+   "konsistenz": "Cremig",
+   "geschmack": "Knoblauchig, kräutrig",
+   "id": "sauce-garlic-herb",
+   "name": "Garlic & Herb",
+   "kategorie": "sauce",
+   "beschreibung": "Knoblauch-Kräuter-Soße (vegan).",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 22,
+    "fett": 0.2,
+    "gesFett": 0,
+    "kh": 4.9,
+    "zucker": 4.2,
+    "eiweiss": 0,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#EDEBD7"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-bbq-rib",
+    "haupt-rotisserie"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Grill-Soße",
+   "konsistenz": "Dickflüssig",
+   "geschmack": "Rauchig, süß",
+   "id": "sauce-bbq",
+   "name": "BBQ-Soße",
+   "kategorie": "sauce",
+   "beschreibung": "Rauchige Barbecue-Soße (vegan).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 3
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 21,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 4.9,
+    "zucker": 4.2,
+    "eiweiss": 0.1,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "senf"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#6D2B17"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-rotisserie",
+    "haupt-chicken-teriyaki"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Caesar-Salad-Dressing",
+   "konsistenz": "Cremig",
+   "geschmack": "Würzig, käsig, knoblauchig",
+   "id": "sauce-caesar",
+   "name": "Caesar",
+   "kategorie": "sauce",
+   "beschreibung": "Käse-Knoblauch-Soße nach Caesar-Art.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 3,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 50,
+    "fett": 4.8,
+    "gesFett": 0.5,
+    "kh": 1.2,
+    "zucker": 0.7,
+    "eiweiss": 0.4,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#EFE3C2"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-doelicious"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-03",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie die weiße Soße beim Döner",
+   "konsistenz": "Cremig",
+   "geschmack": "Würzig, knoblauchig",
+   "id": "sauce-doener",
+   "name": "Döner-Soße",
+   "kategorie": "sauce",
+   "beschreibung": "Würzige Joghurt-Soße im Döner-Stil.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 33,
+    "fett": 2.6,
+    "gesFett": 0.3,
+    "kh": 1.8,
+    "zucker": 0.9,
+    "eiweiss": 0.2,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#F3EEE0"
+   },
+   "hinweis": "Nährwert aus der Liste 03/2026 (in 11/2026 nicht mehr aufgeführt)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Pommes-Ketchup",
+   "konsistenz": "Dickflüssig",
+   "geschmack": "Süß-tomatig",
+   "id": "sauce-ketchup",
+   "name": "Ketchup",
+   "kategorie": "sauce",
+   "beschreibung": "Tomatenketchup.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 18,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 4,
+    "zucker": 3.2,
+    "eiweiss": 0,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#C62828"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Balsamico im Salat",
+   "konsistenz": "Flüssig",
+   "geschmack": "Säuerlich-fruchtig",
+   "id": "sauce-balsamico",
+   "name": "Balsamico-Essig",
+   "kategorie": "sauce",
+   "beschreibung": "Ein Spritzer dunkler Essig.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 3.5,
+    "kcal": 1,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "sulfite"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#3E2723"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Öl im Salat",
+   "konsistenz": "Flüssig",
+   "geschmack": "Mild-fruchtig",
+   "id": "sauce-olivenoel",
+   "name": "Olivenöl",
+   "kategorie": "sauce",
+   "beschreibung": "Ein Schuss Olivenöl.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 3.5,
+    "kcal": 32,
+    "fett": 3.5,
+    "gesFett": 0.4,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#C0CA33"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie Preiselbeeren zum Braten",
+   "konsistenz": "Dickflüssig",
+   "geschmack": "Fruchtig-süß",
+   "id": "sauce-cranberry",
+   "name": "Cranberry-Soße",
+   "kategorie": "sauce",
+   "beschreibung": "Fruchtige Cranberry-Soße (saisonal).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 14,
+    "kcal": 15,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 3.6,
+    "zucker": 2.9,
+    "eiweiss": 0.1,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#8E1B3A"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Salz aus dem Streuer",
+   "konsistenz": "Körnig",
+   "geschmack": "Salzig",
+   "id": "gewuerz-salz",
+   "name": "Meersalz",
+   "kategorie": "gewuerz",
+   "beschreibung": "Eine Prise Meersalz zum Schluss.",
+   "geschmacksprofil": {
+    "wuerzig": 1,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "salz",
+    "farbe": "#ECEFF1"
+   },
+   "hinweis": "Keine Nährwertangabe – Salzmenge nicht berechenbar."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Wie Pfeffer aus der Mühle",
+   "konsistenz": "Fein",
+   "geschmack": "Pfeffrig-würzig",
+   "id": "gewuerz-pfeffer",
+   "name": "Pfeffer",
+   "kategorie": "gewuerz",
+   "beschreibung": "Frisch gemahlener Pfeffer.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "bild": {
+    "motiv": "pfeffer",
+    "farbe": "#37474F"
+   },
+   "hinweis": "Laut Allergenliste „Meersalz / Pfefferkörner“. Weitere Gewürze (z. B. Oregano) sind offiziell nicht gelistet."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "preise-essenspreise-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein doppelter Burger",
+   "konsistenz": "—",
+   "geschmack": "Mehr vom Guten",
+   "id": "extra-doppelt-fleisch",
+   "name": "Doppelte Portion Hauptzutat",
+   "kategorie": "extra",
+   "beschreibung": "Die doppelte Menge Fleisch bzw. Hauptzutat – für den großen Hunger.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "wie Hauptzutat"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "aufpreis": {
+    "p15": 2.5,
+    "p30": 5.0,
+    "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
+   },
+   "bild": {
+    "motiv": "plus",
+    "farbe": "#00843D"
+   },
+   "hinweis": "Nährwerte werden aus der Hauptzutat verdoppelt, sofern ein Einzelwert vorliegt. Allergene wie die Hauptzutat."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "preise-essenspreise-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Extra-Käse auf der Pizza",
+   "konsistenz": "—",
+   "geschmack": "Käsiger",
+   "id": "extra-kaese",
+   "name": "Extra Käse (doppelt)",
+   "kategorie": "extra",
+   "beschreibung": "Eine zweite Portion deines gewählten Käses – wie bei vielen Signature-Subs („doppelt Scheibenkäse“).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 1,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "wie gewählter Käse"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "aufpreis": {
+    "p15": 1.0,
+    "p30": 2.0,
+    "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
+   },
+   "bild": {
+    "motiv": "kaese-dreiecke",
+    "farbe": "#F6C344",
+    "farbe2": "#E8A818"
+   },
+   "hinweis": "Nährwerte: gewählter Käse wird verdoppelt."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Frühstücksspeck",
+   "konsistenz": "Knusprig",
+   "geschmack": "Rauchig, salzig",
+   "id": "extra-bacon",
+   "name": "Bacon",
+   "kategorie": "extra",
+   "beschreibung": "Knuspriger Speck als Extra.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 2
+   },
+   "naehrwerte": {
+    "portionG": 9,
+    "kcal": 37,
+    "fett": 2.8,
+    "gesFett": 1.0,
+    "kh": 0.2,
+    "zucker": 0.3,
+    "eiweiss": 3.0,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "aufpreis": {
+    "p15": 1.5,
+    "p30": 3.0,
+    "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
+   },
+   "bild": {
+    "motiv": "bacon",
+    "farbe": "#B5452F",
+    "farbe2": "#F2C9A0"
+   }
+  },
+  {
+   "passtZu": [
+    "haupt-chicken-fajita",
+    "haupt-spicy-vegan-patty"
+   ],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Guacamole zu Nachos",
+   "konsistenz": "Cremig",
+   "geschmack": "Cremig, frisch, leicht zitronig",
+   "id": "topping-guacamole",
+   "name": "Guacamole",
+   "kategorie": "extra",
+   "beschreibung": "Cremige Avocado-Creme.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 3,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 35,
+    "kcal": 24,
+    "fett": 6.0,
+    "gesFett": 0.3,
+    "kh": 0.9,
+    "zucker": 0.4,
+    "eiweiss": 0.7,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "aufpreis": {
+    "p15": 1.5,
+    "p30": 3.0,
+    "hinweis": "Richtwert (Quelle: „Avocado“); 30 cm eigene Hochrechnung"
+   },
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#7CB342"
+   },
+   "hinweis": "Laut Nährwertliste 35 g, 24 kcal bei 6,0 g Fett – diese Angaben passen rechnerisch nicht zusammen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "eigene-einschaetzung"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Doritos im Sandwich",
+   "konsistenz": "Knusprig",
+   "geschmack": "Käsig-würzig",
+   "id": "topping-nachos",
+   "name": "Nachos (Doritos® Nacho Cheese)",
+   "kategorie": "extra",
+   "beschreibung": "Knusprige Nacho-Chips direkt in den Sub – wie beim Signature „Fiesta Fajita“.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 12,
+    "kcal": 60,
+    "fett": 3.1,
+    "gesFett": 0.4,
+    "kh": 6.9,
+    "zucker": 0.3,
+    "eiweiss": 0.8,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch"
+    ],
+    "spuren": [
+     "soja"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "aufpreis": {
+    "p15": 0.8,
+    "p30": 1.6,
+    "hinweis": "Eigene Schätzung – kein Preis in den Quellen"
+   },
+   "bild": {
+    "motiv": "nachos",
+    "farbe": "#F2A93B",
+    "farbe2": "#E07A1F"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Klassische Chips",
+   "konsistenz": "Knusprig",
+   "geschmack": "Salzig",
+   "id": "snack-lays-salted",
+   "name": "Lay's Chips Salted",
+   "kategorie": "snack",
+   "beschreibung": "Kartoffelchips mit Salz (Tüte).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 28,
+    "kcal": 148,
+    "fett": 9.4,
+    "gesFett": 0.7,
+    "kh": 14,
+    "zucker": 0.1,
+    "eiweiss": 1.7,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 1.79,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "chips",
+    "farbe": "#F7D417",
+    "farbe2": "#D9A400"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Paprika-Chips",
+   "konsistenz": "Knusprig",
+   "geschmack": "Würzig-paprikalastig",
+   "id": "snack-lays-paprika",
+   "name": "Lay's Chips Paprika",
+   "kategorie": "snack",
+   "beschreibung": "Kartoffelchips mit Paprika-Geschmack.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 28,
+    "kcal": 146,
+    "fett": 8.8,
+    "gesFett": 0.7,
+    "kh": 14,
+    "zucker": 0.7,
+    "eiweiss": 1.7,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.79,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "chips",
+    "farbe": "#E53935",
+    "farbe2": "#B71C1C"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Nacho-Chips",
+   "konsistenz": "Knusprig",
+   "geschmack": "Käsig-würzig",
+   "id": "snack-doritos-nacho",
+   "name": "Doritos Nacho Cheese",
+   "kategorie": "snack",
+   "beschreibung": "Maischips mit Käsegeschmack.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 44,
+    "kcal": 220,
+    "fett": 11,
+    "gesFett": 1.5,
+    "kh": 26,
+    "zucker": 1.2,
+    "eiweiss": 2.9,
+    "salz": 0.5
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch"
+    ],
+    "spuren": [
+     "soja"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "chips",
+    "farbe": "#F57C00",
+    "farbe2": "#E65100"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "Sweet-Chili-Chips",
+   "konsistenz": "Knusprig",
+   "geschmack": "Süß-scharf",
+   "id": "snack-doritos-chili",
+   "name": "Doritos Sweet Chili Pepper",
+   "kategorie": "snack",
+   "beschreibung": "Maischips mit süß-scharfem Paprika-Geschmack.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 44,
+    "kcal": 219,
+    "fett": 11,
+    "gesFett": 1.4,
+    "kh": 26,
+    "zucker": 2.3,
+    "eiweiss": 2.9,
+    "salz": 0.5
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 1.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "chips",
+    "farbe": "#7B1FA2",
+    "farbe2": "#4A148C"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Pommes im Gitter-Look",
+   "konsistenz": "Außen knusprig, innen weich",
+   "geschmack": "Herzhaft gewürzt",
+   "id": "snack-waffle-fries",
+   "name": "Waffle Fries (Medium)",
+   "kategorie": "snack",
+   "beschreibung": "Gewürzte Waffel-Pommes.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 100,
+    "kcal": 184,
+    "fett": 8.2,
+    "gesFett": 1.1,
+    "kh": 23,
+    "zucker": 0.3,
+    "eiweiss": 2.8,
+    "salz": 0.9
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 2.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "fries",
+    "farbe": "#F2B63D",
+    "farbe2": "#D99520"
+   },
+   "hinweis": "Nährwert für 100 g; die Portionsgröße „Medium“ ist nicht angegeben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Chicken Nuggets",
+   "konsistenz": "Knusprig",
+   "geschmack": "Herzhaft-würzig",
+   "id": "snack-nacho-bites-6",
+   "name": "Nacho Chicken Bites (6 Stück)",
+   "kategorie": "snack",
+   "beschreibung": "6 knusprige Hähnchen-Bites in Nacho-Panade. Dip gegen Aufpreis.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 108,
+    "kcal": 270,
+    "fett": 12.6,
+    "gesFett": 1.8,
+    "kh": 21,
+    "zucker": 1.2,
+    "eiweiss": 15.6,
+    "salz": 1.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten"
+    ],
+    "spuren": [
+     "milch",
+     "soja"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preis": {
+    "wert": 4.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "bites",
+    "farbe": "#D98B2B",
+    "farbe2": "#A85C14"
+   },
+   "hinweis": "Nährwerte = 6 × offizieller Wert pro Bite (18 g). Auch als 4er und 9er erhältlich."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie Mozzarella-Sticks",
+   "konsistenz": "Außen knusprig, innen fadenziehend",
+   "geschmack": "Käsig",
+   "id": "snack-mozz-bites-5",
+   "name": "Mozzarella & Cheddar Bites (5 Stück)",
+   "kategorie": "snack",
+   "beschreibung": "5 panierte Käse-Bites mit Dip nach Wahl.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 75,
+    "kcal": 255,
+    "fett": 15,
+    "gesFett": 6.1,
+    "kh": 19,
+    "zucker": 1,
+    "eiweiss": 11,
+    "salz": 1.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 3.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "bites",
+    "farbe": "#F5C24B",
+    "farbe2": "#E09A1F"
+   },
+   "hinweis": "Nährwert ohne Dip."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie eine Käse-Quesadilla",
+   "konsistenz": "Knusprig gegrillt",
+   "geschmack": "Käsig",
+   "id": "snack-dipper-triple-cheese",
+   "name": "Triple Cheese Footlong Dipper",
+   "kategorie": "snack",
+   "beschreibung": "Gegrillter Wrap mit Mozzarella-Emmental-Mix und Scheibenkäse, mit Dip.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 148,
+    "kcal": 453,
+    "fett": 19,
+    "gesFett": 9.5,
+    "kh": 49,
+    "zucker": 3.3,
+    "eiweiss": 18,
+    "salz": 2.1
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": []
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 3.4
+   },
+   "bild": {
+    "motiv": "wrap",
+    "farbe": "#F1D9A6",
+    "farbe2": "#F6C344"
+   },
+   "hinweis": "Nicht in der Allergenliste aufgeführt – Allergene unbekannt (enthält laut Beschreibung Weizen und Käse)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "filialabhaengig",
+   "schaerfe": 0,
+   "vergleich": "Wie eine Salami-Quesadilla",
+   "konsistenz": "Knusprig gegrillt",
+   "geschmack": "Würzig-käsig",
+   "id": "snack-dipper-peperoni",
+   "name": "Peperoni-Salami & Cheese Footlong Dipper",
+   "kategorie": "snack",
+   "beschreibung": "Gegrillter Wrap mit Peperoni-Salami und Scheibenkäse, mit Dip.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 138,
+    "kcal": 433,
+    "fett": 19,
+    "gesFett": 7.6,
+    "kh": 49,
+    "zucker": 3.4,
+    "eiweiss": 15,
+    "salz": 2.5
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": []
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "preis": {
+    "wert": 3.4
+   },
+   "bild": {
+    "motiv": "wrap",
+    "farbe": "#F1D9A6",
+    "farbe2": "#C2402E"
+   },
+   "hinweis": "Nicht in der Allergenliste aufgeführt – Allergene unbekannt."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie Apfelmus zum Trinken",
+   "konsistenz": "Püriert",
+   "geschmack": "Fruchtig-süß",
+   "id": "snack-buddyfruits",
+   "name": "BuddyFruits Fruchtmousse",
+   "kategorie": "snack",
+   "beschreibung": "Fruchtpüree im Quetschbeutel (90 g).",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 90,
+    "kcal": 56,
+    "fett": 0.0,
+    "gesFett": 0.0,
+    "kh": 12,
+    "zucker": 11,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 1.79,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "pouch",
+    "farbe": "#E53935",
+    "farbe2": "#FFCDD2"
+   },
+   "hinweis": "Nährwert-Spalten im offiziellen PDF bei Getränken teils verschoben – Werte plausibilisiert (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Süß, schokoladig",
+   "id": "cookie-chocolate-chunk",
+   "name": "Chocolate Chunk Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Der Klassiker mit Schokostücken.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 214,
+    "fett": 10,
+    "gesFett": 5.1,
+    "kh": 28,
+    "zucker": 16,
+    "eiweiss": 2.3,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#D9A35E",
+    "farbe2": "#4E2A12"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Sehr schokoladig",
+   "id": "cookie-double-chocolate",
+   "name": "Double Chocolate Cookie (vegan)",
+   "kategorie": "cookie",
+   "beschreibung": "Dunkler Schoko-Cookie mit Schokostücken – vegan.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 209,
+    "fett": 9.5,
+    "gesFett": 5.4,
+    "kh": 27,
+    "zucker": 18,
+    "eiweiss": 2.3,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja"
+    ],
+    "spuren": [
+     "eier",
+     "milch",
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "ja",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#4E2A12",
+    "farbe2": "#2B160A"
+   },
+   "hinweis": "Vegan laut Rezeptur; kann Spuren von Ei und Milch enthalten."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Süß, schokoladig",
+   "id": "cookie-rainbow",
+   "name": "Chocolate Chip mit Rainbow Candy Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Mit bunten Schoko-Linsen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 214,
+    "fett": 9.8,
+    "gesFett": 5,
+    "kh": 28,
+    "zucker": 18,
+    "eiweiss": 2.2,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#E3B06A",
+    "farbe2": "#E53935"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Süß, nussig, vanillig",
+   "id": "cookie-macadamia",
+   "name": "White Chip Macadamia Nut Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Mit weißer Schokolade und Macadamianüssen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 215,
+    "fett": 10,
+    "gesFett": 5.1,
+    "kh": 27,
+    "zucker": 16,
+    "eiweiss": 2.3,
+    "salz": 0.4
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja",
+     "schalenfruechte"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen; Macadamianuss"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#E8C48A",
+    "farbe2": "#FFF8E1"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Fruchtig-süß, cremig",
+   "id": "cookie-raspberry-cheesecake",
+   "name": "Raspberry Cheesecake Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Mit Himbeer- und Cheesecake-Stückchen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 208,
+    "fett": 9.6,
+    "gesFett": 5.4,
+    "kh": 27,
+    "zucker": 16,
+    "eiweiss": 2.5,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#E7B98A",
+    "farbe2": "#C2185B"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Schokoladig, karamellig",
+   "id": "cookie-salted-caramel",
+   "name": "Salted Caramel Brownie Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Schokoladiger Brownie-Cookie mit Karamellstückchen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch"
+    ],
+    "spuren": [
+     "soja",
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#5D3417",
+    "farbe2": "#D9A35E"
+   },
+   "hinweis": "Keine Nährwerte in der Liste 11/2026."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Würzig-süß nach Zimt",
+   "id": "cookie-pumpkin",
+   "name": "Pumpkin Spiced Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Herbst-Cookie mit Pumpkin Spice und Schokostückchen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 194,
+    "fett": 8.3,
+    "gesFett": 4,
+    "kh": 26.9,
+    "zucker": 16.6,
+    "eiweiss": 2.29,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "soja"
+    ],
+    "spuren": [
+     "milch",
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#D98A3D",
+    "farbe2": "#4E2A12"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Süß mit leicht herber Matcha-Note",
+   "id": "cookie-matcha",
+   "name": "Matcha & White Chip Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Mit Matcha-Geschmack und weißer Schokolade.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 193,
+    "fett": 7.9,
+    "gesFett": 4.2,
+    "kh": 27.4,
+    "zucker": 16,
+    "eiweiss": 2.4,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Gerste, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#9CBF5A",
+    "farbe2": "#FFF8E1"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Sehr schokoladig",
+   "id": "cookie-brookie",
+   "name": "Brookie Cookie Cup",
+   "kategorie": "cookie",
+   "beschreibung": "Brownie im Cookie-Becher – innen fudgy.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 56,
+    "kcal": 266,
+    "fett": 13,
+    "gesFett": 6.2,
+    "kh": 28,
+    "zucker": 20,
+    "eiweiss": 2.7,
+    "salz": null
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Gerste, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 2.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#5D3417",
+    "farbe2": "#3B1F0D"
+   },
+   "hinweis": "Salzwert im PDF (13,5 g) offensichtlich fehlerhaft – als unbekannt erfasst."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Schokoladig-nussig",
+   "id": "cookie-hazelnut",
+   "name": "Chocolate Hazelnut Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Schoko-Cookie mit Haselnuss.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 48,
+    "kcal": 223,
+    "fett": 10.2,
+    "gesFett": 4.7,
+    "kh": 29.9,
+    "zucker": 18.4,
+    "eiweiss": 2.2,
+    "salz": 0.3
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "eier",
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer; Haselnuss (Spuren)"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#6D4122",
+    "farbe2": "#C9A26B"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Schokoladig",
+   "id": "cookie-filled",
+   "name": "Chocolate Filled Cookie",
+   "kategorie": "cookie",
+   "beschreibung": "Cookie mit Schokoladenfüllung.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 45,
+    "kcal": 195,
+    "fett": 8.8,
+    "gesFett": 3.8,
+    "kh": 25,
+    "zucker": 16,
+    "eiweiss": 1.9,
+    "salz": 0.2
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer, Dinkel"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 1.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#C98B4A",
+    "farbe2": "#3B1F0D"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Schokoladig-vanillig",
+   "id": "cookie-oreo-cup",
+   "name": "Oreo® Cookie Cup",
+   "kategorie": "cookie",
+   "beschreibung": "Kakao-Keksbecher mit Vanillecreme und Oreo-Stückchen.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "eier",
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen, Hafer"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 2.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#2B2B2B",
+    "farbe2": "#FFFFFF"
+   },
+   "hinweis": "Keine Nährwerte in der Liste 11/2026."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "saisonal",
+   "schaerfe": 0,
+   "vergleich": "Wie ein amerikanischer Soft-Cookie",
+   "konsistenz": "Außen leicht knusprig, innen weich",
+   "geschmack": "Süß, karamellig",
+   "id": "cookie-mini-caramel",
+   "name": "Mini Chocolate Chip Cookies mit Karamell-Dip",
+   "kategorie": "cookie",
+   "beschreibung": "8 Mini-Cookies mit Karamell-Dip.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 126,
+    "kcal": 532,
+    "fett": 21,
+    "gesFett": 11,
+    "kh": 79,
+    "zucker": 48,
+    "eiweiss": 4.8,
+    "salz": 0.8
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "eier",
+     "milch",
+     "soja"
+    ],
+    "spuren": [
+     "schalenfruechte"
+    ],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Weizen; Karamellsoße: Milch"
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "preis": {
+    "wert": 3.49
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#D9A35E",
+    "farbe2": "#B8742A"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-pepsi",
+   "name": "Pepsi® Regular 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Cola mit Zucker und Süßungsmitteln.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 143,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 35,
+    "zucker": 35,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#0D47A1"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-pepsi-zero",
+   "name": "Pepsi® Zero Zucker 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Cola ohne Zucker.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 2,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#111111"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-schwip-schwap",
+   "name": "Schwip Schwap® 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Cola-Orange-Mix.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 198,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 49,
+    "zucker": 48,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#E65100"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-schwip-schwap-zero",
+   "name": "Schwip Schwap® Zero Zucker 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Cola-Orange ohne Zucker.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 7,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 1.5,
+    "zucker": 1.5,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#BF360C"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-7up-zero",
+   "name": "7UP Zero® 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Zitrone-Limette, kalorienfrei laut Speisekarte.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 2,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#2E7D32"
+   },
+   "hinweis": "Die Nährwertliste nennt 98 kcal, die Speisekarte „kalorienfrei“ – widersprüchlich, daher als unbekannt erfasst."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-eistee-pfirsich",
+   "name": "Lipton® Ice Tea Peach 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Eistee Pfirsich.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 67,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 15,
+    "zucker": 15,
+    "eiweiss": 0,
+    "salz": 0.15
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#F9A825"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-eistee-zitrone",
+   "name": "Lipton® Ice Tea Lemon 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Eistee Zitrone.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 66,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 15,
+    "zucker": 15,
+    "eiweiss": 0,
+    "salz": 0.15
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#FBC02D"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-mountain-dew",
+   "name": "Mountain Dew® 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Zitrus-Limonade.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 253,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 60,
+    "zucker": 60,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 3.29
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#7CB342"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-wasser-classic",
+   "name": "Adelholzener Classic 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Mineralwasser mit Kohlensäure.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 0,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "preis": {
+    "wert": 2.49
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#4FC3F7"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-wasser-still",
+   "name": "Adelholzener Still 0,5 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Mineralwasser ohne Kohlensäure.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 3,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 500,
+    "kcal": 0,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "preis": {
+    "wert": 2.49
+   },
+   "bild": {
+    "motiv": "flasche",
+    "farbe": "#81D4FA"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-capri-sun",
+   "name": "Capri-Sun Fruit Crush Tropical 0,2 l",
+   "kategorie": "getraenk",
+   "beschreibung": "Fruchtsaftgetränk.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 200,
+    "kcal": 58,
+    "fett": 0,
+    "gesFett": 0,
+    "kh": 13,
+    "zucker": 13,
+    "eiweiss": 0,
+    "salz": 0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Verpacktes Produkt: keine Hauptallergene gelistet"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 1.79,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "pouch",
+    "farbe": "#FF7043"
+   },
+   "hinweis": "Im offiziellen PDF stehen die Zuckerwerte bei Getränken teils in den Fett-Spalten. Kohlenhydrate/Zucker hier aus kcal plausibilisiert; Fett = 0 angenommen (siehe Datenlücken)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-kaffee",
+   "name": "Kaffee (medium)",
+   "kategorie": "getraenk",
+   "beschreibung": "Frisch gebrühter Kaffee.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 1,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [
+     "milch"
+    ],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 2.49
+   },
+   "bild": {
+    "motiv": "becher",
+    "farbe": "#4E342E"
+   },
+   "hinweis": "Keine Nährwertangaben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-cappuccino",
+   "name": "Cappuccino (medium)",
+   "kategorie": "getraenk",
+   "beschreibung": "Espresso mit Milchschaum.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "preis": {
+    "wert": 2.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "becher",
+    "farbe": "#8D6E63"
+   },
+   "hinweis": "Keine Nährwertangaben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-latte",
+   "name": "Latte Macchiato (medium)",
+   "kategorie": "getraenk",
+   "beschreibung": "Milch mit Espresso.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "preis": {
+    "wert": 3.29,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "becher",
+    "farbe": "#BCAAA4"
+   },
+   "hinweis": "Keine Nährwertangaben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-kakao",
+   "name": "Kakao (large)",
+   "kategorie": "getraenk",
+   "beschreibung": "Heiße Schokolade.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "preis": {
+    "wert": 2.99,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "becher",
+    "farbe": "#5D4037"
+   },
+   "hinweis": "Keine Nährwertangaben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12",
+    "preise-essenspreise-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "Flüssig",
+   "geschmack": "",
+   "id": "drink-tee",
+   "name": "Tee (medium)",
+   "kategorie": "getraenk",
+   "beschreibung": "Heißer Tee.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 1,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [
+     "milch"
+    ],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "unbekannt",
+   "preis": {
+    "wert": 2.29,
+    "hinweis": "Eigene Schätzung"
+   },
+   "bild": {
+    "motiv": "becher",
+    "farbe": "#A1887F"
+   },
+   "hinweis": "Keine Nährwertangaben."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-fiesta-fajita",
+   "name": "Fiesta Fajita",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Chicken Fajita mit doppelt Scheibenkäse, Guacamole und Doritos Nacho Cheese, dazu Salat, Paprika, rote Zwiebeln, Mais und Chipotle Southwest.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 255,
+    "kcal": 506,
+    "fett": 25,
+    "gesFett": 5.7,
+    "kh": 51,
+    "zucker": 8.5,
+    "eiweiss": 27,
+    "salz": 3.4
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-chicken-fajita",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-mais"
+    ],
+    "saucenIds": [
+     "sauce-chipotle"
+    ],
+    "extraIds": [
+     "extra-kaese",
+     "topping-guacamole",
+     "topping-nachos"
+    ],
+    "toasten": true
+   },
+   "preise": {
+    "sub15": {
+     "wert": 9.79
+    },
+    "sub30": {
+     "wert": 17.9
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Brotsorte in der Beschreibung nicht genannt – im Konfigurator mit Italian vorbelegt."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 3,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-furious-chicken",
+   "name": "Furious Chicken",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Rotisserie-Style Chicken mit Waffle Fries und doppelt Scheibenkäse, dazu Salat, Gurke, Paprika, rote Zwiebeln, Jalapeños, Garlic & Herb und X-spicy Chipotle.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 3,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 270,
+    "kcal": 522,
+    "fett": 23,
+    "gesFett": 5.7,
+    "kh": 50,
+    "zucker": 7,
+    "eiweiss": 27,
+    "salz": 3.0
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-rotisserie",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-gurken",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-jalapenos"
+    ],
+    "saucenIds": [
+     "sauce-garlic-herb",
+     "sauce-xspicy-chipotle"
+    ],
+    "extraIds": [
+     "extra-kaese"
+    ],
+    "toasten": true
+   },
+   "preise": {
+    "sub15": {
+     "wert": 10.19
+    },
+    "sub30": {
+     "wert": 18.9
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Die Waffle Fries im Sub sind im Konfigurator nicht abbildbar. Brotsorte nicht genannt."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-tasty-tandoori",
+   "name": "Tasty Tandoori",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Chicken Tandoori mit doppelt Scheibenkäse, dazu Salat, Paprika und rote Zwiebeln mit Garlic & Herb und Sweet Onion.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 1,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 199,
+    "kcal": 388,
+    "fett": 14,
+    "gesFett": 5.9,
+    "kh": 39,
+    "zucker": 10,
+    "eiweiss": 26,
+    "salz": 2.3
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-chicken-tandoori",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-paprika",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-garlic-herb",
+     "sauce-sweet-onion"
+    ],
+    "extraIds": [
+     "extra-kaese"
+    ],
+    "toasten": true
+   },
+   "preise": {
+    "sub15": {
+     "wert": 9.0
+    },
+    "sub30": {
+     "wert": 14.6
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 2,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-beef-texicana",
+   "name": "Beef Texicana",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Philly Beef mit Cheddar und Scheibenkäse auf Italian, dazu Salat, Tomaten, Paprika, rote Zwiebeln und Jalapeños mit Chipotle Southwest und BBQ.",
+   "geschmacksprofil": {
+    "wuerzig": 3,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 2,
+    "rauchig": 2
+   },
+   "naehrwerte": {
+    "portionG": 248,
+    "kcal": 449,
+    "fett": 20,
+    "gesFett": 9.4,
+    "kh": 42,
+    "zucker": 11,
+    "eiweiss": 27,
+    "salz": 2.7
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-philly",
+    "kaeseIds": [
+     "kaese-cheddar",
+     "kaese-scheibenkaese"
+    ],
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-jalapenos"
+    ],
+    "saucenIds": [
+     "sauce-chipotle",
+     "sauce-bbq"
+    ],
+    "extraIds": [],
+    "toasten": true
+   },
+   "preise": {
+    "sub15": {
+     "wert": 9.5
+    },
+    "sub30": {
+     "wert": 15.6
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-philly-boss",
+   "name": "The Philly Boss",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Philly Beef mit doppelt Cheddar, dazu Rucola, Tomaten, Paprika, rote Zwiebeln und Chipotle Southwest.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": null,
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-philly",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "gemueseIds": [
+     "gemuese-rucola",
+     "gemuese-tomaten",
+     "gemuese-paprika",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-chipotle"
+    ],
+    "extraIds": [
+     "extra-kaese"
+    ],
+    "toasten": true
+   },
+   "preise": {
+    "sub15": {
+     "wert": 8.59
+    },
+    "sub30": {
+     "wert": 14.89
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Keine offiziellen Nährwerte in der Liste 11/2026. Brotsorte nicht genannt."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-bbq-master",
+   "name": "The BBQ Master",
+   "kategorie": "signature",
+   "signatureTyp": "Sub",
+   "beschreibung": "Signature-Sub aus der Reihe „Unsere Kreationen“. Die genaue Zusammensetzung ist auf der aktuellen Online-Speisekarte nicht beschrieben.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 2,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 3
+   },
+   "naehrwerte": {
+    "portionG": 297,
+    "kcal": 622,
+    "fett": 32,
+    "gesFett": 13,
+    "kh": 56,
+    "zucker": 22,
+    "eiweiss": 26,
+    "salz": 4.4
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": null,
+   "preise": {
+    "sub15": {
+     "wert": 8.19
+    },
+    "sub30": {
+     "wert": 14.29
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Nur in der Nährwertliste gefunden – Rezeptur unbekannt, daher nicht in den Konfigurator übernehmbar."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-chick-n-garlic",
+   "name": "Chick'n'Garlic",
+   "kategorie": "signature",
+   "signatureTyp": "Panini",
+   "beschreibung": "Rotisserie-Style Chicken Panini mit dreifach Scheibenkäse, Zwiebeln, roter Paprika und Garlic & Herb.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 196,
+    "kcal": 444,
+    "fett": 21,
+    "gesFett": 8.2,
+    "kh": 35,
+    "zucker": 7.5,
+    "eiweiss": 27,
+    "salz": 2.2
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": null,
+   "preise": {
+    "sub15": {
+     "wert": 11.1
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Panini werden mit eigenem Panini-Brot gepresst – nicht im Sub-Konfigurator abbildbar. Preisquelle wirkt hoch (evtl. Menüpreis)."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 1,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-philly-supreme",
+   "name": "Philly Supreme",
+   "kategorie": "signature",
+   "signatureTyp": "Panini",
+   "beschreibung": "Philly Beef Panini mit dreifach Scheibenkäse, roter Paprika, roten Zwiebeln und Chipotle Southwest.",
+   "geschmacksprofil": {
+    "wuerzig": 2,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 1,
+    "rauchig": 0
+   },
+   "naehrwerte": {
+    "portionG": 196,
+    "kcal": 441,
+    "fett": 20,
+    "gesFett": 8.6,
+    "kh": 40,
+    "zucker": 10,
+    "eiweiss": 25,
+    "salz": 2.5
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": null,
+   "preise": {
+    "sub15": {
+     "wert": 11.1
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Panini – nicht im Sub-Konfigurator abbildbar."
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "preise-subwaypreise-2026-05"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "regulaer",
+   "schaerfe": 0,
+   "vergleich": "",
+   "konsistenz": "",
+   "geschmack": "",
+   "id": "sig-smoky-beast",
+   "name": "Smoky Beast",
+   "kategorie": "signature",
+   "signatureTyp": "Panini",
+   "beschreibung": "Rotisserie-Style Chicken Panini mit Bacon, doppelt Scheibenkäse und Frischkäse, roter Paprika, roten Zwiebeln und BBQ-Soße.",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 1,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 3,
+    "scharf": 0,
+    "rauchig": 3
+   },
+   "naehrwerte": {
+    "portionG": 207,
+    "kcal": 421,
+    "fett": 16,
+    "gesFett": 8.1,
+    "kh": 40,
+    "zucker": 12,
+    "eiweiss": 29,
+    "salz": 2.5
+   },
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Ergibt sich aus den Zutaten"
+   },
+   "vegetarisch": "nein",
+   "vegan": "nein",
+   "rezept": null,
+   "preise": {
+    "sub15": {
+     "wert": 11.4
+    }
+   },
+   "bild": {
+    "motiv": "sub",
+    "farbe": "#E9B872"
+   },
+   "hinweis": "Panini – nicht im Sub-Konfigurator abbildbar."
+  },
+  {
+   "id": "zutat-kartoffel",
+   "name": "Ofenkartoffel",
+   "kategorie": "brot",
+   "beschreibung": "Große Ofenkartoffel – Basis der Baked Potato.",
+   "geschmack": "Mild, buttrig",
+   "konsistenz": "Innen weich und fluffig",
+   "vergleich": "Wie eine Folienkartoffel",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 2,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "schaerfe": 0,
+   "passtZu": [],
+   "naehrwerte": {
+    "portionG": 286,
+    "kcal": 246,
+    "fett": 1.43,
+    "gesFett": 0.0,
+    "kh": 49.7,
+    "zucker": 1.7,
+    "eiweiss": 7.7,
+    "salz": 0.1
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "ja",
+   "verfuegbarkeit": "neu",
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10",
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "bild": {
+    "motiv": "kartoffel",
+    "farbe": "#C9A06A",
+    "farbe2": "#F5E6C4"
+   },
+   "hinweis": "Nur für Baked Potato. Laut Speisekarte mit Butter und doppelter Portion Käse."
+  },
+  {
+   "id": "zutat-butter",
+   "name": "Butter (ungesalzen)",
+   "kategorie": "extra",
+   "beschreibung": "Butter auf der Baked Potato.",
+   "geschmack": "Buttrig",
+   "konsistenz": "Schmelzend",
+   "vergleich": "",
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 2,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "schaerfe": 0,
+   "passtZu": [],
+   "naehrwerte": {
+    "portionG": 10,
+    "kcal": 74.4,
+    "fett": 8.2,
+    "gesFett": 5.4,
+    "kh": 0.1,
+    "zucker": 0.1,
+    "eiweiss": 0.1,
+    "salz": 0.0
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "milch"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10"
+   },
+   "vegetarisch": "ja",
+   "vegan": "nein",
+   "verfuegbarkeit": "neu",
+   "quellen": [
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": false,
+   "bild": {
+    "motiv": "kaese-creme",
+    "farbe": "#FFF3B0"
+   }
+  }
+ ],
+ "quellen": [
+  {
+   "id": "subway-naehrwerte-2026-11",
+   "titel": "Subway Deutschland – Nährwertinformationen November 2026 (PDF)",
+   "art": "offiziell",
+   "stand": "11/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://media.subway.com/dam/urn:aaid:aem:3eb71f48-f637-454a-9f75-8e0c9a15cfa3/original/as/GermanyNutritionalInformationFullMenuC52026ADGER.pdf",
+   "hinweis": "Verlinkt auf subway.com/de-de/menunutrition/nutrition. Werte pro Portion; 15 cm. Footlong = Werte verdoppeln (außer Salate)."
+  },
+  {
+   "id": "subway-naehrwerte-2026-03",
+   "titel": "Subway Deutschland – Nährwertinformationen März 2026 (PDF)",
+   "art": "offiziell",
+   "stand": "03/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://www.subway.com/v1v2/assets/de-at/nutrition/documents/germany-nutritional-information-full-menu-c2-march-2026-german.pdf",
+   "hinweis": "Nur für Produkte genutzt, die in der Liste 11/2026 fehlen (Döner Sauce)."
+  },
+  {
+   "id": "subway-allergene-2026-10",
+   "titel": "Subway Deutschland – Allergeninformationen, Zusatzstoffe, Verpackte Produkte (PDF)",
+   "art": "offiziell",
+   "stand": "10/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://media.subway.com/dam/urn:aaid:aem:fb24e208-77da-4ec6-af3e-08a1088c489c/original/as/PO_A4_AZ_Komplett_2026_10_After_Dark_DE.indd.pdf"
+  },
+  {
+   "id": "subway-speisekarte-2026-12",
+   "titel": "Subway Deutschland – Online-Speisekarte (Subs, Wraps, Salate, Beilagen, Cookies, Getränke)",
+   "art": "offiziell",
+   "stand": "12/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://www.subway.com/de-de/menunutrition/menu",
+   "hinweis": "Ohne Filialauswahl – keine Preise angezeigt."
+  },
+  {
+   "id": "preise-subwaypreise-2026-05",
+   "titel": "subwaypreise.de – Preisübersicht (Drittanbieter)",
+   "art": "drittanbieter",
+   "stand": "05/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://subwaypreise.de/",
+   "hinweis": "Durchschnittspreise, nicht offiziell. Teils widersprüchlich."
+  },
+  {
+   "id": "preise-essenspreise-2026-10",
+   "titel": "essenspreise.de – Subway Preise (Drittanbieter)",
+   "art": "drittanbieter",
+   "stand": "10/2026",
+   "abgerufen": "2026-12-10",
+   "url": "https://www.essenspreise.de/subway-preise/",
+   "hinweis": "Circa-Preise; enthält auch Produkte, die in DE nicht (mehr) angeboten werden – nur für Extras, Cookies, Getränke, Menü genutzt."
+  },
+  {
+   "id": "eigene-einschaetzung",
+   "titel": "Eigene Einschätzung (Geschmack, Konsistenz, Vergleiche, einzelne Preise)",
+   "art": "eigen",
+   "stand": "12/2026",
+   "abgerufen": "2026-12-10",
+   "url": "",
+   "hinweis": "Subjektiv bzw. geschätzt – nicht offiziell."
+  }
+ ],
+ "menue": {
+  "aufpreis15": 3.29,
+  "aufpreis30": 3.49,
+  "aufpreisWrap": 3.29,
+  "aufpreisSalat": 3.29,
+  "aufpreisPotato": 3.29,
+  "beschreibung": "Menü = dein Hauptprodukt + ein Getränk (0,5 l) + ein Cookie oder eine Tüte Chips.",
+  "getraenke": [
+   "drink-pepsi",
+   "drink-pepsi-zero",
+   "drink-schwip-schwap",
+   "drink-schwip-schwap-zero",
+   "drink-7up-zero",
+   "drink-eistee-pfirsich",
+   "drink-eistee-zitrone",
+   "drink-mountain-dew",
+   "drink-wasser-classic",
+   "drink-wasser-still"
+  ],
+  "beilagen": [
+   "cookie-chocolate-chunk",
+   "cookie-double-chocolate",
+   "cookie-rainbow",
+   "cookie-macadamia",
+   "cookie-raspberry-cheesecake",
+   "snack-lays-salted",
+   "snack-lays-paprika",
+   "snack-doritos-nacho",
+   "snack-doritos-chili"
+  ],
+  "hinweis": "Menü-Aufpreis ist ein geschätzter Richtwert (abgeleitet aus Drittanbieter-Preisen 10/2026). Inhalt und Preis des Menüs unterscheiden sich je nach Filiale."
+ },
+ "hinweise": {
+  "naehrwertMethode": "Summe der offiziellen Einzelwerte pro Portion (15 cm). Bei 30 cm werden Brot und Belag verdoppelt (offizielle Regel: Footlong = 2 × 15 cm). Fehlt ein Einzelwert, wird die Summe als unvollständig markiert.",
+  "salat": "Für die Salatbasis (Salatmenge in der Schüssel) gibt es keinen Einzelwert. Für Salate wird daher die offizielle Standard-Referenz angezeigt; die Summe bleibt unvollständig.",
+  "potato": "Baked Potato: Kartoffel (286 g), Butter (10 g) und doppelte Portion Käse laut Speisekarte."
+ }
+}
