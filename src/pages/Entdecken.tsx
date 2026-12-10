@@ -40,13 +40,14 @@ function preisText(a: Artikel): string | null {
       p.wrap?.wert != null ? `Wrap ca. ${euro(p.wrap.wert)}` : null,
       p.salat?.wert != null ? `Salat ca. ${euro(p.salat.wert)}` : null,
     ].filter(Boolean)
-    return teile.length ? teile.join(' · ') : null
+    const h = [p.sub15?.hinweis, p.sub30?.hinweis].filter(Boolean).join(' ')
+    return teile.length ? teile.join(' · ') + (h ? ` – ${h}` : '') : null
   }
   if (a.aufpreis) {
     if (a.aufpreis.p15 === null && a.aufpreis.p30 === null) return 'Aufpreis unbekannt'
     return `Aufpreis ca. ${euro(a.aufpreis.p15)} (15 cm) / ${euro(a.aufpreis.p30)} (30 cm)`
   }
-  if (a.preis) return a.preis.wert === null ? 'Preis unbekannt' : `ca. ${euro(a.preis.wert)}`
+  if (a.preis) return a.preis.wert === null ? 'Preis unbekannt' : `ca. ${euro(a.preis.wert)}${a.preis.spanne ? ` (beobachtete Spanne ${euro(a.preis.spanne.min)}–${euro(a.preis.spanne.max)})` : ''}`
   if (['brot', 'kaese', 'gemuese', 'sauce', 'gewuerz'].includes(a.kategorie)) return 'Im Preis des Subs enthalten'
   return null
 }

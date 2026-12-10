@@ -172,6 +172,8 @@ export interface Preis {
   /** geschätzter Richtwert in Euro, null = unbekannt */
   wert: Wert
   hinweis?: string
+  /** Nur wenn mindestens zwei Preisquellen unterschiedliche Werte nennen */
+  spanne?: { min: number; max: number; hinweis?: string }
 }
 
 export interface Artikel {

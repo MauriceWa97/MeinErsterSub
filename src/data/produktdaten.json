@@ -561,7 +561,8 @@
      "wert": 7.9
     },
     "sub30": {
-     "wert": 15.7
+     "wert": 15.7,
+     "hinweis": "Wert aus den Preislisten wirkt hoch – andere Hähnchen-Subs (30 cm) liegen bei ca. 13,70–13,90 €."
     },
     "wrap": {
      "wert": 7.9
@@ -691,7 +692,8 @@
      "wert": 7.9
     },
     "sub30": {
-     "wert": 15.7
+     "wert": 15.7,
+     "hinweis": "Wert aus den Preislisten wirkt hoch – andere Hähnchen-Subs (30 cm) liegen bei ca. 13,70–13,90 €."
     },
     "wrap": {
      "wert": 7.9
@@ -4871,7 +4873,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -4913,7 +4916,12 @@
    "vegan": "unbekannt",
    "preis": {
     "wert": 1.79,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.79,
+     "max": 1.9,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "chips",
@@ -4926,7 +4934,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -4973,7 +4982,12 @@
    "vegan": "nein",
    "preis": {
     "wert": 1.79,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.79,
+     "max": 1.9,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "chips",
@@ -4986,7 +5000,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5034,7 +5049,12 @@
    "vegan": "nein",
    "preis": {
     "wert": 1.99,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.9,
+     "max": 1.99,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "chips",
@@ -5047,7 +5067,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5093,7 +5114,12 @@
    "vegan": "unbekannt",
    "preis": {
     "wert": 1.99,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.9,
+     "max": 1.99,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "chips",
@@ -5106,7 +5132,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5151,7 +5178,12 @@
    "vegan": "unbekannt",
    "preis": {
     "wert": 2.99,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 2.99,
+     "max": 3.9,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "fries",
@@ -5165,7 +5197,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5213,7 +5246,12 @@
    "vegan": "nein",
    "preis": {
     "wert": 4.99,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 4.99,
+     "max": 5.8,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "bites",
@@ -5400,7 +5438,8 @@
    "quellen": [
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5442,7 +5481,12 @@
    "vegan": "unbekannt",
    "preis": {
     "wert": 1.79,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.1,
+     "max": 1.79,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "pouch",
@@ -5457,7 +5501,8 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5506,7 +5551,12 @@
    "vegetarisch": "unbekannt",
    "vegan": "nein",
    "preis": {
-    "wert": 1.49
+    "wert": 1.49,
+    "spanne": {
+     "min": 1.49,
+     "max": 1.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "cookie",
@@ -5520,7 +5570,8 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5569,7 +5620,12 @@
    "vegetarisch": "unbekannt",
    "vegan": "ja",
    "preis": {
-    "wert": 1.49
+    "wert": 1.49,
+    "spanne": {
+     "min": 1.49,
+     "max": 1.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "cookie",
@@ -5584,7 +5640,8 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5633,7 +5690,12 @@
    "vegetarisch": "unbekannt",
    "vegan": "nein",
    "preis": {
-    "wert": 1.49
+    "wert": 1.49,
+    "spanne": {
+     "min": 1.49,
+     "max": 1.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "cookie",
@@ -5647,7 +5709,8 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -5695,7 +5758,12 @@
    "vegetarisch": "unbekannt",
    "vegan": "nein",
    "preis": {
-    "wert": 1.49
+    "wert": 1.49,
+    "spanne": {
+     "min": 1.49,
+     "max": 1.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "cookie",
@@ -6272,7 +6340,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6314,7 +6383,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6329,7 +6403,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6371,7 +6446,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6385,7 +6465,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6427,7 +6508,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6442,7 +6528,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6484,7 +6571,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6499,7 +6591,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6532,7 +6625,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6547,7 +6645,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6589,7 +6688,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6604,7 +6708,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6646,7 +6751,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6660,7 +6770,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6702,7 +6813,12 @@
    "vegetarisch": "ja",
    "vegan": "unbekannt",
    "preis": {
-    "wert": 3.29
+    "wert": 3.29,
+    "spanne": {
+     "min": 3.29,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6717,7 +6833,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6759,7 +6876,12 @@
    "vegetarisch": "ja",
    "vegan": "ja",
    "preis": {
-    "wert": 2.49
+    "wert": 2.49,
+    "spanne": {
+     "min": 2.49,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6773,7 +6895,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6815,7 +6938,12 @@
    "vegetarisch": "ja",
    "vegan": "ja",
    "preis": {
-    "wert": 2.49
+    "wert": 2.49,
+    "spanne": {
+     "min": 2.49,
+     "max": 3.7,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "flasche",
@@ -6829,7 +6957,8 @@
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
     "preise-essenspreise-2026-10",
-    "eigene-einschaetzung"
+    "eigene-einschaetzung",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -6872,7 +7001,12 @@
    "vegan": "unbekannt",
    "preis": {
     "wert": 1.79,
-    "hinweis": "Eigene Schätzung"
+    "hinweis": "Eigene Schätzung",
+    "spanne": {
+     "min": 1.79,
+     "max": 2,
+     "hinweis": "Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)"
+    }
    },
    "bild": {
     "motiv": "pouch",
@@ -7886,7 +8020,8 @@
   {
    "passtZu": [],
    "quellen": [
-    "subway-speisekarte-2026-12"
+    "subway-speisekarte-2026-12",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -7926,6 +8061,10 @@
     "datum": "2026-12-10",
     "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Beilagen & Snacks“.",
     "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   },
+   "preis": {
+    "wert": 0.7,
+    "hinweis": "Laut fastfoodsmenu.com (08/2026)"
    }
   },
   {
@@ -7933,7 +8072,8 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "subway-allergene-2026-10"
+    "subway-allergene-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -7990,6 +8130,10 @@
     "datum": "2026-12-10",
     "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).",
     "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   },
+   "preis": {
+    "wert": 9.9,
+    "hinweis": "Laut fastfoodsmenu.com (08/2026)"
    }
   },
   {
@@ -7997,7 +8141,8 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "subway-allergene-2026-10"
+    "subway-allergene-2026-10",
+    "preise-fastfoodsmenu-2026-08"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
@@ -8054,6 +8199,10 @@
     "datum": "2026-12-10",
     "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).",
     "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   },
+   "preis": {
+    "wert": 15.6,
+    "hinweis": "Laut fastfoodsmenu.com (08/2026)"
    }
   }
  ],
@@ -8119,6 +8268,15 @@
    "abgerufen": "2026-12-10",
    "url": "",
    "hinweis": "Subjektiv bzw. geschätzt – nicht offiziell."
+  },
+  {
+   "id": "preise-fastfoodsmenu-2026-08",
+   "titel": "fastfoodsmenu.com – Subway Menüpreise Deutschland (Drittanbieter)",
+   "url": "https://fastfoodsmenu.com/subway-menu-preise-deutschland/",
+   "art": "drittanbieter",
+   "stand": "08/2026",
+   "abgerufen": "2026-12-10",
+   "hinweis": "Circa-Preise, Werte für Subs/Wraps/Salate identisch mit subwaypreise.de; nur für Preisspannen bei Snacks, Cookies und Getränken genutzt."
   }
  ],
  "menue": {

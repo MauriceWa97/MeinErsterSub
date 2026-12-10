@@ -124,6 +124,29 @@ const besser = {
 }
 for (const [id, felder] of Object.entries(besser)) Object.assign(get(id), felder)
 
+// 5) Preise: dritte Online-Preisliste (fastfoodsmenu.com, Stand 08/2026) zum Abgleich
+const FFM = 'preise-fastfoodsmenu-2026-08'
+if (!d.quellen.some((q) => q.id === FFM)) {
+  d.quellen.push({ id: FFM, titel: 'fastfoodsmenu.com – Subway Menüpreise Deutschland (Drittanbieter)', url: 'https://fastfoodsmenu.com/subway-menu-preise-deutschland/', art: 'drittanbieter', stand: '08/2026', abgerufen: HEUTE, hinweis: 'Circa-Preise, Werte für Subs/Wraps/Salate identisch mit subwaypreise.de; nur für Preisspannen bei Snacks, Cookies und Getränken genutzt.' })
+}
+const ffm = {
+  'snack-lays-salted': 1.9, 'snack-lays-paprika': 1.9, 'snack-doritos-nacho': 1.9, 'snack-doritos-chili': 1.9, 'snack-waffle-fries': 3.9, 'snack-nacho-bites-6': 5.8, 'snack-buddyfruits': 1.1,
+  'cookie-chocolate-chunk': 1.7, 'cookie-double-chocolate': 1.7, 'cookie-rainbow': 1.7, 'cookie-macadamia': 1.7,
+  'drink-pepsi': 3.7, 'drink-pepsi-zero': 3.7, 'drink-schwip-schwap': 3.7, 'drink-schwip-schwap-zero': 3.7, 'drink-7up-zero': 3.7, 'drink-eistee-pfirsich': 3.7, 'drink-eistee-zitrone': 3.7, 'drink-mountain-dew': 3.7, 'drink-wasser-classic': 3.7, 'drink-wasser-still': 3.7, 'drink-capri-sun': 2.0,
+}
+for (const [id, wert] of Object.entries(ffm)) {
+  const a = get(id)
+  if (!a?.preis || a.preis.wert == null) continue
+  const min = Math.min(a.preis.wert, wert), max = Math.max(a.preis.wert, wert)
+  if (min !== max) a.preis.spanne = { min, max, hinweis: 'Beobachtete Spanne in zwei Online-Preislisten (essenspreise.de 10/2026, fastfoodsmenu.com 08/2026)' }
+  if (!a.quellen.includes(FFM)) a.quellen.push(FFM)
+}
+const neuPreis = { 'snack-sauce-dip': [0.7, 'Laut fastfoodsmenu.com (08/2026)'], 'cookie-pack-6': [9.9, 'Laut fastfoodsmenu.com (08/2026)'], 'cookie-pack-12': [15.6, 'Laut fastfoodsmenu.com (08/2026)'] }
+for (const [id, [wert, hinweis]] of Object.entries(neuPreis)) { const a = get(id); a.preis = { wert, hinweis }; if (!a.quellen.includes(FFM)) a.quellen.push(FFM) }
+for (const id of ['haupt-chicken-teriyaki', 'haupt-pb-chicken-teriyaki']) {
+  get(id).preise.sub30.hinweis = 'Wert aus den Preislisten wirkt hoch – andere Hähnchen-Subs (30 cm) liegen bei ca. 13,70–13,90 €.'
+}
+
 d.version = Math.max(d.version, 2)
 d.stand = HEUTE
 writeFileSync(pfad, JSON.stringify(d, null, 1) + '\n')

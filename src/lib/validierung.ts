@@ -146,6 +146,16 @@ class Pruefer {
     const p: Preis = { wert: this.zahl(x.wert, `${ort}.wert`, 0, 200) }
     const h = this.text(x.hinweis, `${ort}.hinweis`, 300)
     if (h) p.hinweis = h
+    if (istObj(x.spanne)) {
+      const min = this.zahl(x.spanne.min, `${ort}.spanne.min`, 0, 200)
+      const max = this.zahl(x.spanne.max, `${ort}.spanne.max`, 0, 200)
+      if (min !== null && max !== null) {
+        if (min > max) this.f(`${ort}.spanne`, 'min ist größer als max')
+        p.spanne = { min, max }
+        const sh = this.text(x.spanne.hinweis, `${ort}.spanne.hinweis`, 300)
+        if (sh) p.spanne.hinweis = sh
+      }
+    }
     return p
   }
 
