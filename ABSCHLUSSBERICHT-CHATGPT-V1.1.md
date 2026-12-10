@@ -87,7 +87,7 @@ Kein echtes iPhone/Windows/Safari/Edge getestet; Bilder stilisiert; Preise gesch
 IPHONE-PRUEFLISTE.md, WINDOWS-PRUEFLISTE.md, Optik der Screenshots, Freigabe laut RELEASE-CHECKLISTE-V1.1.md.
 
 ## 19. GitHub-Status
-Branch `entwicklung/v1.1.0` mit 15+ Commits hochgeladen; `main` und die Live-Seite zeigen weiterhin 1.0.0. Kein Pull Request, kein Merge, kein Release – wartet auf Freigabe.
+Branch `entwicklung/v1.1.0` mit 14 Commits hochgeladen; `main` und die Live-Seite zeigen weiterhin 1.0.0. Kein Pull Request, kein Merge, kein Release – wartet auf Freigabe.
 
 ## 20. Kosten
 0 €. Keine kostenpflichtigen Dienste, APIs, Abos oder Lizenzen. GitHub Pages und Actions im kostenlosen Rahmen für öffentliche Repositories; Lighthouse/Playwright Open Source.
