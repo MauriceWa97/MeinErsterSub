@@ -49,7 +49,7 @@ export default function Start() {
   const gruss = BEGRUESSUNGEN[new Date().getDate() % BEGRUESSUNGEN.length]
   return (
     <div className="space-y-8">
-      <section className="relative overflow-hidden rounded-[32px] bg-gruen-600 p-6 text-white sm:p-10">
+      <section className="relative overflow-hidden rounded-[32px] bg-gruen-700 p-6 text-white sm:p-10">
         <div className="absolute -right-10 -top-10 h-48 w-48 rounded-full bg-gelb-500/30 blur-2xl" aria-hidden />
         <div className="relative grid items-center gap-6 md:grid-cols-[1.1fr_1fr]">
           <div>
@@ -78,7 +78,7 @@ export default function Start() {
       <section aria-labelledby="wege">
         <h2 id="wege" className="mb-3 text-lg font-black">Wo möchtest du anfangen?</h2>
         <div className="grid gap-3 lg:grid-cols-3">
-          <Weg to="/konfigurator?schritt=produkt" nr={1} titel="Meinen ersten Sub zusammenstellen" text="Schritt für Schritt, mit Erklärungen und Preis" icon={<Sandwich />} stil="bg-gruen-600 text-white" />
+          <Weg to="/konfigurator?schritt=produkt" nr={1} titel="Meinen ersten Sub zusammenstellen" text="Schritt für Schritt, mit Erklärungen und Preis" icon={<Sandwich />} stil="bg-gruen-700 text-white" />
           <Weg to="/berater" nr={2} titel="Herausfinden, was zu mir passt" text="Kurzer Geschmackstest, drei Vorschläge" icon={<Wand2 />} stil="bg-gelb-400 text-gruen-900" />
           <Weg to="/erster-besuch" nr={3} titel="Lernen, wie Subway funktioniert" text="Was passiert an der Theke? Alle Fragen erklärt" icon={<Store />} stil="bg-white text-stone-900" />
         </div>
