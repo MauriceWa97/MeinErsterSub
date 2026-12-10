@@ -68,6 +68,11 @@ export default function Konfigurator() {
           <Bestelluebersicht />
         ) : (
           <div key={id} className="einblenden">
+            <p className="text-sm font-bold text-gruen-700">
+              Schritt {index + 1} von {schritte.length}
+              {schritte[index + 1] && <span className="font-semibold text-stone-500"> · danach: {SCHRITT_TITEL[schritte[index + 1]]}</span>}
+              {!PFLICHT.includes(id) && <span className="font-semibold text-stone-500"> · darf leer bleiben</span>}
+            </p>
             <h1 className="text-2xl font-black sm:text-3xl">{texte.frage}</h1>
             {modus === 'anfaenger' && (
               <div className="mt-2 space-y-2">
@@ -114,7 +119,8 @@ export default function Konfigurator() {
       <aside className="order-first lg:order-none">
         <div className="karte sticky top-20 overflow-hidden">
           <div className="bg-gradient-to-b from-gruen-50 to-white p-3">
-            <SubVisual konfig={konfig} className="mx-auto w-full max-w-sm" />
+            <SubVisual konfig={konfig} className="mx-auto h-32 w-full max-w-sm sm:h-auto" />
+            <BisherGewaehlt />
           </div>
           <div className="hidden space-y-1 p-4 text-sm lg:block">
             <div className="flex items-baseline justify-between">
@@ -125,10 +131,29 @@ export default function Konfigurator() {
               <span>Kalorien (Hauptprodukt)</span>
               <span className="font-bold tabular-nums">{kcal.vollstaendig ? '' : 'mind. '}{Math.round(kcal.summe.kcal)} kcal</span>
             </div>
+            {!kcal.vollstaendig && <p className="text-xs text-stone-500">„mind.“ = für einzelne Zutaten gibt es keinen offiziellen Wert, der echte Wert liegt also etwas höher.</p>}
             <p className="pt-1 text-xs text-stone-500">Richtwerte – tatsächliche Preise können je nach Filiale abweichen.</p>
           </div>
         </div>
       </aside>
     </div>
   )
+}
+
+/** Kurze Liste der bisherigen Auswahl unter der Vorschau */
+function BisherGewaehlt() {
+  const { konfig } = useApp()
+  const kat = useKatalog()
+  const n = (id: string | null) => kat.get(id)?.name.replace(/\s*\(.*\)/, '')
+  const teile = [
+    konfig.groesse ? `${konfig.groesse} cm` : null,
+    n(konfig.brotId),
+    n(konfig.hauptzutatId),
+    ...konfig.kaeseIds.map(n),
+    konfig.toasten === true ? 'getoastet' : null,
+    konfig.gemueseIds.length ? `${konfig.gemueseIds.length}× Gemüse` : null,
+    ...konfig.saucenIds.map(n),
+  ].filter(Boolean)
+  if (!teile.length) return <p className="mt-1 text-center text-xs text-stone-500">Noch leer – dein Sub entsteht hier Schicht für Schicht.</p>
+  return <p className="mt-1 text-center text-xs text-stone-600"><span className="font-bold">Bisher:</span> {teile.join(' · ')}</p>
 }

@@ -1421,7 +1421,7 @@
    "id": "haupt-cheesy-gouda",
    "name": "Cheesy Gouda Chicken",
    "kategorie": "hauptzutat",
-   "beschreibung": "Neu in der Nährwertliste: Hähnchen mit einer großen Portion Gouda.",
+   "beschreibung": "Hähnchen mit einer großen Portion geschmolzenem Gouda. Zuletzt nicht mehr auf der Speisekarte – vorher fragen.",
    "geschmacksprofil": {
     "wuerzig": 0,
     "suess": 0,
@@ -1788,7 +1788,7 @@
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "Wie ein McRib-artiges Rippchen-Patty",
+   "vergleich": "Wie ein gegrilltes Rippchen-Patty mit BBQ-Soße",
    "konsistenz": "Saftig, fest",
    "geschmack": "Rauchig, süßlich, herzhaft",
    "gruppe": "Schwein",
@@ -2046,7 +2046,7 @@
    "id": "haupt-beef-chili",
    "name": "Beef Chili",
    "kategorie": "hauptzutat",
-   "beschreibung": "Neu: würziges Rinder-Chili – serviert mit Brot, Käse, Gemüse und Soße.",
+   "beschreibung": "Würziges Rinder-Chili, ähnlich wie Chili con Carne – im Sub, Wrap, Salat oder in der Ofenkartoffel.",
    "geschmacksprofil": {
     "wuerzig": 3,
     "suess": 0,
@@ -2415,7 +2415,7 @@
    "id": "haupt-spicy-vegan-patty",
    "name": "Spicy Vegan Patty",
    "kategorie": "hauptzutat",
-   "beschreibung": "Würziges Gemüse-Patty aus natürlichen Zutaten – die vegane Würzbombe.",
+   "beschreibung": "Würziges Gemüse-Patty (vegan) mit leichter Schärfe – fester Biss, ähnlich wie ein Gemüsebratling.",
    "geschmacksprofil": {
     "wuerzig": 3,
     "suess": 0,
@@ -3845,7 +3845,7 @@
    "id": "sauce-chipotle",
    "name": "Chipotle Southwest",
    "kategorie": "sauce",
-   "beschreibung": "Rauchige, cremige Chili-Soße.",
+   "beschreibung": "Cremige Soße mit rauchigem Chili – leicht scharf, eher würzig als feurig.",
    "geschmacksprofil": {
     "wuerzig": 2,
     "suess": 0,
@@ -4008,7 +4008,7 @@
    "id": "sauce-lite-mayo",
    "name": "Lite Mayonnaise",
    "kategorie": "sauce",
-   "beschreibung": "Leichte Mayonnaise (35 % Fett).",
+   "beschreibung": "Leichte Mayonnaise – cremig und mild, passt zu fast allem.",
    "geschmacksprofil": {
     "wuerzig": 0,
     "suess": 0,

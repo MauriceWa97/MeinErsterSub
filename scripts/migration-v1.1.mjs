@@ -113,6 +113,17 @@ for (const [id, [g, k, v]] of Object.entries(texte)) {
   if (!a.quellen.includes('eigene-einschaetzung')) a.quellen.push('eigene-einschaetzung')
 }
 
+// 4) Werbliche oder veraltete Beschreibungen verständlicher formulieren
+const besser = {
+  'haupt-cheesy-gouda': { beschreibung: 'Hähnchen mit einer großen Portion geschmolzenem Gouda. Zuletzt nicht mehr auf der Speisekarte – vorher fragen.' },
+  'haupt-bbq-rib': { vergleich: 'Wie ein gegrilltes Rippchen-Patty mit BBQ-Soße' },
+  'haupt-spicy-vegan-patty': { beschreibung: 'Würziges Gemüse-Patty (vegan) mit leichter Schärfe – fester Biss, ähnlich wie ein Gemüsebratling.' },
+  'haupt-beef-chili': { beschreibung: 'Würziges Rinder-Chili, ähnlich wie Chili con Carne – im Sub, Wrap, Salat oder in der Ofenkartoffel.' },
+  'sauce-lite-mayo': { beschreibung: 'Leichte Mayonnaise – cremig und mild, passt zu fast allem.' },
+  'sauce-chipotle': { beschreibung: 'Cremige Soße mit rauchigem Chili – leicht scharf, eher würzig als feurig.' },
+}
+for (const [id, felder] of Object.entries(besser)) Object.assign(get(id), felder)
+
 d.version = Math.max(d.version, 2)
 d.stand = HEUTE
 writeFileSync(pfad, JSON.stringify(d, null, 1) + '\n')
