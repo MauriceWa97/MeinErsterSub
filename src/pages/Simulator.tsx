@@ -113,6 +113,8 @@ function optionen(p: Phase, k: SubKonfig, kat: Katalog): Option[] {
 }
 
 const MULTI: Phase[] = ['gemuese', 'sauce']
+const AENDERN_LABEL: Partial<Record<Phase, string>> = { brot: 'Brot', haupt: 'Hauptzutat', kaese: 'Käse', gemuese: 'Gemüse', sauce: 'Soße' }
+const AENDERN_ARTIKEL: Partial<Record<Phase, string>> = { brot: 'beim Brot', haupt: 'bei der Hauptzutat', kaese: 'beim Käse', sauce: 'bei der Soße' }
 
 function empfehlung(p: Phase, k: SubKonfig, kat: Katalog): { text: string; ids: string[] } {
   const haupt = kat.get(k.hauptzutatId)
@@ -142,8 +144,67 @@ function empfehlung(p: Phase, k: SubKonfig, kat: Katalog): { text: string; ids: 
   }
 }
 
+const PHASEN_WORTE: [RegExp, Phase][] = [
+  [/brot/, 'brot'], [/kase/, 'kaese'], [/(hauptzutat|belag|fleisch|hahnchen|chicken)/, 'haupt'], [/(sosse|sauce|sose)/, 'sauce'],
+  [/gemuse/, 'gemuese'], [/(grosse|zentimeter|\bcm\b)/, 'groesse'], [/toast/, 'toasten'], [/(getrank|trinken)/, 'menueGetraenk'],
+]
+
+type Absicht =
+  | { art: 'antwort'; text: string; vorschlag?: string[] }
+  | { art: 'zurueck'; phase: Phase }
+
+/**
+ * Typische Anfängersätze, die keine direkte Auswahl sind (v1.1):
+ * „Ich weiß nicht“, „Was ist X?“, „Was ist der Unterschied?“, „Nichts Scharfes“, „Zwei Soßen?“,
+ * „Doch lieber anderes Brot“, „Was kostet das extra?“, „Was gehört zum Menü?“
+ */
+export function absicht(text: string, p: Phase, k: SubKonfig, opts: Option[], kat: Katalog, erreicht: Phase[]): Absicht | null {
+  const t = norm(text)
+  const artikelVon = (o: Option) => kat.get(o.id)
+  if (/(weiss (es )?nicht|keine ahnung|egal|unsicher|hilf mir)/.test(t)) {
+    const e = empfehlung(p, k, kat)
+    return { art: 'antwort', text: `Kein Problem, dafür bin ich da! ${e.text} Zur Auswahl stehen zum Beispiel: ${aufzaehlung(opts.slice(0, 5).map((o) => o.label))}.`, vorschlag: e.ids }
+  }
+  if (/unterschied/.test(t)) {
+    const genannt = opts.filter((o) => t.includes(norm(o.label).split(' ')[0]) && norm(o.label).length > 2).slice(0, 2)
+    if (genannt.length === 2) {
+      const [a, b] = genannt.map(artikelVon)
+      if (a && b) return { art: 'antwort', text: `${kurzname(a.name)}: ${a.geschmack.toLowerCase()}, ${a.konsistenz.toLowerCase()} – ${a.vergleich.toLowerCase()}. ${kurzname(b.name)}: ${b.geschmack.toLowerCase()}, ${b.konsistenz.toLowerCase()} – ${b.vergleich.toLowerCase()}.` }
+    }
+    return { art: 'antwort', text: HILFE[p] ?? 'Da gibt es kein Richtig oder Falsch – probier einfach aus, was dich anlacht.' }
+  }
+  const wasIst = t.match(/was (ist|sind|heisst) (denn )?(ein |eine |der |die |das )?(.+?)\??$/)
+  if (wasIst && !/^(das|denn|der unterschied)$/.test(wasIst[4].trim())) {
+    const o = opts.find((x) => norm(x.label).includes(wasIst[4].trim()) || wasIst[4].includes(norm(x.label).split(' ')[0]))
+    const a = o && artikelVon(o)
+    if (a) return { art: 'antwort', text: `${kurzname(a.name)}: ${a.beschreibung} Geschmack: ${a.geschmack.toLowerCase()}. ${a.vergleich}.` }
+    if (/footlong/.test(t)) return { art: 'antwort', text: 'Footlong ist das englische Wort für den 30-cm-Sub – „ein Fuß lang“.' }
+  }
+  if (/(nicht(s)? scharf|nicht so scharf|kein scharf|mild)/.test(t)) {
+    const milde = opts.filter((o) => (artikelVon(o)?.schaerfe ?? 1) === 0)
+    if (milde.length) return { art: 'antwort', text: `Kein Problem, nichts Scharfes! Mild sind zum Beispiel: ${aufzaehlung(milde.slice(0, 5).map((o) => o.label))}. Finger weg von Jalapeños und X-spicy Chipotle.` }
+    return { art: 'antwort', text: 'Kein Problem! Ich achte drauf – Jalapeños und X-spicy Chipotle lassen wir einfach weg.' }
+  }
+  if (/(zwei|2|mehrere|beide|mehr als eine).*(sosse|sauce|sose|gemuse|kase)|(kann ich|darf ich).*(zwei|mehrere|beide)/.test(t)) {
+    if (/kase/.test(t)) return { art: 'antwort', text: 'Zwei Käsesorten gehen – die zweite kostet dann aber wie „Extra Käse“ einen kleinen Aufpreis.' }
+    return { art: 'antwort', text: 'Klar! Bei Soßen sind eine oder zwei üblich, Gemüse so viel du magst – kostet nichts extra. Tipp einfach mehrere an und dann auf „Fertig“.' }
+  }
+  if (/(doch|lieber|anders|andere|anderen|aendern|andern|zuruck|korrigier)/.test(t)) {
+    const ziel = PHASEN_WORTE.find(([re, ph]) => re.test(t) && erreicht.includes(ph))
+    if (ziel) return { art: 'zurueck', phase: ziel[1] }
+  }
+  if (/(kostet|preis|teuer|extra|aufpreis)/.test(t)) {
+    const pr = preise(k, kat)
+    return { art: 'antwort', text: `Gemüse, Soßen, Gewürze und eine Käsesorte sind im Preis drin. Extra kosten nur Extras wie Bacon, Guacamole oder doppelte Portion – und ein Menü. Stand jetzt liegst du bei ungefähr ${euro(pr.gesamt)} (Richtwert).` }
+  }
+  if (/menu/.test(t) && p !== 'menue') {
+    return { art: 'antwort', text: `${kat.daten.menue.beschreibung} Ob du das möchtest, frage ich dich gleich am Ende.` }
+  }
+  return null
+}
+
 /** Freitext → Options-IDs (einfache Schlüsselwort-Erkennung) */
-function erkenne(text: string, p: Phase, opts: Option[]): string[] | 'hilfe' | 'empfehlung' | 'nochmal' | 'fertig' | null {
+export function erkenne(text: string, p: Phase, opts: Option[]): string[] | 'hilfe' | 'empfehlung' | 'nochmal' | 'fertig' | null {
   const t = norm(text)
   if (/(was heisst|was ist|erklar|hilfe|\?$|versteh)/.test(t) && !opts.some((o) => t.includes(norm(o.label)))) return 'hilfe'
   if (/(empfehl|was nehm|tipp|vorschlag)/.test(t)) return 'empfehlung'
@@ -226,10 +287,19 @@ export default function Simulator() {
   const [verlauf, setVerlauf] = useState<Nachricht[]>(() => [nachricht('ma', zufall(FRAGEN.produkt))])
   const [auswahl, setAuswahl] = useState<string[]>([])
   const [eingabe, setEingabe] = useState('')
+  const [rueckZu, setRueckZu] = useState<Phase | null>(null)
   const endeRef = useRef<HTMLDivElement>(null)
 
   const opts = useMemo(() => optionen(phase, konfig, kat), [phase, konfig, kat])
   const multi = MULTI.includes(phase)
+  // Bereits durchlaufene Phasen (für „Ich möchte doch lieber ein anderes Brot“)
+  const erreicht = useMemo(() => {
+    const out: Phase[] = []
+    let x: Phase = 'produkt'
+    while (x !== phase && x !== 'fertig' && out.length < 20) { out.push(x); x = naechste(x, konfig) }
+    if (phase === 'fertig') out.push('fertig')
+    return out
+  }, [phase, konfig])
 
   useEffect(() => {
     endeRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' })
@@ -241,7 +311,8 @@ export default function Simulator() {
     const labels = ids.map((id) => opts.find((o) => o.id === id)?.label ?? id)
     const duText = eigenerText ?? (ids.length ? aufzaehlung(labels) : phase === 'sauce' ? 'Keine Soße, bitte.' : 'Kein Gemüse, bitte.')
     const neu = anwenden(phase, konfig, ids)
-    const np = naechste(phase, neu)
+    const np = rueckZu && rueckZu !== phase ? rueckZu : naechste(phase, neu)
+    setRueckZu(null)
     const antworten = [nachricht('du', duText), nachricht('ma', reaktion(phase, neu, ids, kat))]
     if (np === 'fertig') {
       const p = preise(neu, kat)
@@ -267,12 +338,23 @@ export default function Simulator() {
     const t = eingabe.trim()
     if (!t) return
     setEingabe('')
+    const a = absicht(t, phase, konfig, opts, kat, erreicht)
+    if (a?.art === 'antwort') {
+      if (multi && a.vorschlag?.length) setAuswahl(a.vorschlag.filter((id) => opts.some((o) => o.id === id)))
+      return sag(nachricht('du', t), nachricht('ma', a.text))
+    }
+    if (a?.art === 'zurueck') {
+      if (!rueckZu) setRueckZu(phase)
+      setPhase(a.phase)
+      setAuswahl([])
+      return sag(nachricht('du', t), nachricht('ma', `${zufall(['Klar, kein Problem!', 'Gar kein Stress, das ändern wir.', 'Sicher doch – passiert ständig.'])} ${zufall(FRAGEN[a.phase])}`))
+    }
     const r = erkenne(t, phase, opts)
     if (r === 'hilfe') return sag(nachricht('du', t), nachricht('ma', HILFE[phase] ?? 'Frag ruhig!'))
     if (r === 'empfehlung') return sag(nachricht('du', t), nachricht('ma', empfehlung(phase, konfig, kat).text))
     if (r === 'nochmal') return sag(nachricht('du', t), nachricht('ma', `${zufall(NOCHMAL)} ${zufall(FRAGEN[phase])}`))
     if (r === 'fertig') return weiter(auswahl, t)
-    if (r === null) return sag(nachricht('du', t), nachricht('ma', zufall(NICHT_VERSTANDEN)))
+    if (r === null) return sag(nachricht('du', t), nachricht('ma', `${zufall(NICHT_VERSTANDEN)}${opts.length ? ` Möglich ist zum Beispiel: ${aufzaehlung(opts.slice(0, 4).map((o) => o.label))}.` : ''}`))
     if (multi) {
       // Bei Mehrfachauswahl: Freitext ergänzt die Auswahl, „Fertig“ schließt ab
       const neu = [...new Set([...auswahl, ...r])]
@@ -283,6 +365,7 @@ export default function Simulator() {
   }
 
   const neustart = () => {
+    setRueckZu(null)
     setKonfig({ ...LEERE_KONFIG })
     setPhase('produkt')
     setAuswahl([])
@@ -292,6 +375,13 @@ export default function Simulator() {
   const bezahlen = () => {
     setPhase('bezahlt')
     sag(nachricht('du', 'Ja, passt so!'), nachricht('ma', zufall(['Super! Dann einmal an der Kasse bezahlen – bar oder mit Karte. Guten Appetit und bis bald!', 'Perfekt. Bezahlt wird vorne an der Kasse. Lass es dir schmecken – du hast das super gemacht!', 'Wunderbar! Zahlen kannst du gleich an der Kasse. Dein erster Sub – herzlichen Glückwunsch!'])))
+  }
+
+  const aendern = (ph: Phase) => {
+    setRueckZu('fertig')
+    setPhase(ph)
+    setAuswahl([])
+    sag(nachricht('du', `Ich möchte ${AENDERN_LABEL[ph] === 'Gemüse' ? 'beim Gemüse' : `doch ${AENDERN_ARTIKEL[ph]}`} etwas ändern.`), nachricht('ma', `${zufall(['Klar, kein Problem!', 'Sicher doch – passiert ständig.'])} ${zufall(FRAGEN[ph])}`))
   }
 
   const korrigieren = () => {
@@ -325,7 +415,10 @@ export default function Simulator() {
             {phase === 'fertig' && (
               <div className="flex flex-wrap gap-2">
                 <button type="button" className="btn-primaer" onClick={bezahlen}>Ja, passt so!</button>
-                <button type="button" className="btn-sekundaer" onClick={() => { korrigieren(); oeffnen(konfig) }}>Noch etwas ändern</button>
+                {(['brot', 'haupt', 'kaese', 'gemuese', 'sauce'] as Phase[]).filter((ph) => erreicht.includes(ph)).map((ph) => (
+                  <button key={ph} type="button" className="btn-sekundaer min-h-10 text-sm" onClick={() => aendern(ph)}>{AENDERN_LABEL[ph]} ändern</button>
+                ))}
+                <button type="button" className="btn-leise min-h-10 text-sm" onClick={() => { korrigieren(); oeffnen(konfig) }}>Im Konfigurator ändern</button>
               </div>
             )}
             {phase === 'bezahlt' && (

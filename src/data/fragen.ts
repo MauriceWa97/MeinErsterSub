@@ -72,4 +72,7 @@ export const TITEL = [
   'Ehrenmitglied im Club der 15-Zentimeter-Entscheider',
   'Bestellt jetzt ohne Lampenfieber',
   'Geprüfte Brot-Expertise mit Auszeichnung',
+  'Darf ab sofort „Footlong“ sagen, ohne rot zu werden',
+  'Hat die Gurke im Griff – und die Jalapeño im Blick',
+  'Ehrenwerte Hüterin bzw. ehrenwerter Hüter des Sweet-Onion-Geheimnisses',
 ]

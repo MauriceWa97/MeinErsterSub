@@ -24,26 +24,58 @@ function ziehe(rnd = Math.random): Frage[] {
 
 interface UrkundeDaten { name: string; datum: string; punkte: number; von: number; titel: string }
 
+/** Prädikat nach Punktzahl – mit einem Augenzwinkern */
+function praedikat(punkte: number, von: number) {
+  const q = punkte / von
+  if (q === 1) return 'mit Auszeichnung (fehlerfrei!)'
+  if (q >= 0.9) return 'mit Bravour'
+  if (q >= 0.8) return 'sehr souverän'
+  return 'sicher bestanden'
+}
+
+/** Kleines Siegel mit Sandwich – eigene Zeichnung */
+function Siegel() {
+  return (
+    <svg viewBox="0 0 100 100" className="h-full w-full" aria-hidden>
+      <circle cx="50" cy="50" r="46" fill="#F4C300" />
+      <circle cx="50" cy="50" r="46" fill="none" stroke="#00843D" strokeWidth="3" strokeDasharray="4 3" />
+      <circle cx="50" cy="50" r="36" fill="#FFF8E1" stroke="#E0A800" strokeWidth="1.5" />
+      <path d="M 26 56 Q 25 38 50 36 Q 75 38 74 56 Z" fill="#E3AE66" stroke="#9C6B2E" strokeWidth="1.2" />
+      <path d="M 25 57 h 50" stroke="#7CC243" strokeWidth="4" strokeLinecap="round" />
+      <path d="M 27 61 h 46" stroke="#E53935" strokeWidth="3" strokeLinecap="round" />
+      <path d="M 27 64 Q 26 70 32 70 H 68 Q 74 70 73 64 Z" fill="#E3AE66" stroke="#9C6B2E" strokeWidth="1.2" />
+      {[34, 44, 56, 64].map((x) => <ellipse key={x} cx={x} cy={44 + (x % 3)} rx="2" ry="1" fill="#FFF6DC" />)}
+      <text x="50" y="84" textAnchor="middle" fontSize="8" fontWeight="900" fill="#00632E" fontFamily="system-ui">KLASSE S</text>
+    </svg>
+  )
+}
+
 export const Urkunde = forwardRef<HTMLDivElement, UrkundeDaten>(function Urkunde({ name, datum, punkte, von, titel }, ref) {
   return (
-    <div ref={ref} className="relative mx-auto aspect-[1.414] w-full max-w-3xl overflow-hidden rounded-xl bg-white p-[4%] text-center text-stone-800 shadow-lg ring-1 ring-stone-200">
-      <div className="absolute inset-[2.5%] rounded-lg border-4 border-double border-gruen-600" aria-hidden />
+    <div ref={ref} className="relative mx-auto aspect-[1.414] w-full max-w-3xl overflow-hidden rounded-xl bg-[#FFFDF6] p-[4%] text-center text-stone-800 shadow-lg ring-1 ring-stone-200 [container-type:inline-size]">
+      <div className="absolute inset-[2.5%] rounded-lg border-[6px] border-double border-gruen-600" aria-hidden />
+      <div className="absolute inset-[4.2%] rounded border border-gelb-500/70" aria-hidden />
       <div className="absolute -left-10 -top-10 h-40 w-40 rounded-full bg-gelb-300/50" aria-hidden />
       <div className="absolute -bottom-12 -right-12 h-48 w-48 rounded-full bg-gruen-100" aria-hidden />
+      <div className="absolute bottom-[9%] right-[8%] h-[19%] w-auto aspect-square rotate-[-8deg]"><Siegel /></div>
       <div className="relative flex h-full flex-col items-center justify-between py-[2%]">
         <Logo klein />
         <div>
-          <p className="text-[clamp(10px,1.8vw,14px)] font-bold uppercase tracking-[0.3em] text-gruen-700">Urkunde</p>
-          <h2 className="text-[clamp(22px,5vw,44px)] font-black leading-tight text-gruen-800">Subway-Führerschein</h2>
-          <p className="text-[clamp(10px,1.6vw,14px)] text-stone-500">Klasse S (wie Sandwich)</p>
+          <p className="text-[clamp(9px,2.2cqw,15px)] font-bold uppercase tracking-[0.3em] text-gruen-700">Urkunde</p>
+          <h2 className="text-[clamp(20px,6.2cqw,48px)] font-black leading-tight text-gruen-800">Subway-Führerschein</h2>
+          <p className="text-[clamp(9px,2cqw,15px)] text-stone-500">Klasse S (wie Sandwich) · inoffiziell</p>
         </div>
         <div>
-          <p className="text-[clamp(10px,1.6vw,14px)]">Hiermit wird bestätigt, dass</p>
-          <p className="my-1 font-black text-[clamp(20px,4.5vw,38px)] text-stone-900">{name || 'Unbekannte Sandwich-Persönlichkeit'}</p>
-          <p className="text-[clamp(10px,1.6vw,14px)]">den theoretischen Wissenstest am {datumDe(datum)} mit <b>{punkte} von {von} Punkten</b> bestanden hat.</p>
+          <p className="text-[clamp(9px,2cqw,15px)]">Hiermit wird feierlich bestätigt, dass</p>
+          <p className="my-1 break-words px-[6%] font-black text-[clamp(18px,5.4cqw,42px)] leading-tight text-stone-900">{name || 'Unbekannte Sandwich-Persönlichkeit'}</p>
+          <p className="text-[clamp(9px,2cqw,15px)]">den theoretischen Wissenstest am <b>{datumDe(datum)}</b> mit <b>{punkte} von {von} Punkten</b> {praedikat(punkte, von)} bestanden hat.</p>
         </div>
-        <p className="rounded-full bg-gelb-400 px-4 py-1.5 font-black text-gruen-900 text-[clamp(11px,2vw,17px)]">🏅 {titel}</p>
-        <p className="max-w-[80%] text-[clamp(8px,1.2vw,11px)] text-stone-500">
+        <p className="rounded-full bg-gelb-400 px-4 py-1.5 font-black text-gruen-900 text-[clamp(10px,2.4cqw,18px)]">🏅 {titel}</p>
+        <div className="flex w-full items-end justify-between px-[8%] text-[clamp(8px,1.6cqw,12px)] text-stone-500">
+          <span className="w-[32%] border-t border-stone-400 pt-1 text-left">Sam, Sandwich-Profi<br />(virtueller Prüfer)</span>
+          <span className="w-[32%]" />
+        </div>
+        <p className="max-w-[80%] text-[clamp(7px,1.4cqw,11px)] text-stone-500">
           Inoffizielle Spaß-Urkunde der App „Mein erster Sub“ – kein offizielles Dokument und nicht von Subway ausgestellt. Berechtigt ausschließlich zu selbstbewusstem Bestellen.
         </p>
       </div>

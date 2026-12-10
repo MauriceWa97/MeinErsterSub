@@ -9,10 +9,10 @@ import { dunkler, heller, seeded } from './zufall'
 /** Quadratische Einzel-Illustration für Karten und Lexikon. */
 /** `dekorativ`: Bild steht neben dem Namen (z. B. in Buttons/Links) und wird von Screenreadern übersprungen. */
 export function ZutatBild({ artikel, className = '', groesse, dekorativ = false }: { artikel: Artikel; className?: string; groesse?: number; dekorativ?: boolean }) {
-  if (artikel.bild.dataUrl) {
-    return <img src={artikel.bild.dataUrl} alt={dekorativ ? '' : artikel.name} className={`object-contain ${className}`} style={groesse ? { width: groesse, height: groesse } : undefined} />
-  }
   const gid = useId().replace(/:/g, '')
+  if (artikel.bild.dataUrl) {
+    return <img src={artikel.bild.dataUrl} alt={dekorativ ? '' : artikel.name} loading="lazy" decoding="async" className={`object-contain ${className}`} style={groesse ? { width: groesse, height: groesse } : undefined} />
+  }
   const aria = dekorativ ? { 'aria-hidden': true } : { role: 'img', 'aria-label': `Illustration: ${artikel.name}` }
   // Signature-Produkte mit bekannter Rezeptur: echter Mini-Sub aus den Zutaten
   if (artikel.kategorie === 'signature' && artikel.rezept?.hauptzutatId) {
