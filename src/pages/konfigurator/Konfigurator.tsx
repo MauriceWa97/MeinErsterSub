@@ -7,7 +7,7 @@ import { BestaetigenButton, Hinweis } from '../../components/ui'
 import { useApp } from '../../context/AppContext'
 import { useKatalog } from '../../context/DatenContext'
 import { naehrwerte } from '../../lib/berechnung'
-import { PFLICHT, SCHRITT_TITEL, schritteFuer, schrittErledigt, type SchrittId } from '../../lib/schritte'
+import { PFLICHT, SCHRITT_TITEL, ausgeblendeteSchritte, schritteFuer, schrittErledigt, type SchrittId } from '../../lib/schritte'
 import { Bestelluebersicht } from './Bestelluebersicht'
 import { Expertenansicht } from './Expertenansicht'
 import { SchrittInhalt } from './SchrittInhalt'
@@ -17,7 +17,7 @@ export default function Konfigurator() {
   const { konfig, modus, neueKonfig } = useApp()
   const kat = useKatalog()
   const [params, setParams] = useSearchParams()
-  const schritte = useMemo(() => schritteFuer(konfig), [konfig])
+  const schritte = useMemo(() => schritteFuer(konfig, ausgeblendeteSchritte((k) => kat.kategorieAktiv(k))), [konfig, kat])
   const aktuell = (params.get('schritt') as SchrittId | null) ?? 'produkt'
   const index = Math.max(0, schritte.indexOf(aktuell))
   const id = schritte[index]

@@ -1,5 +1,8 @@
 // Einmalige Datenpflege für v1.1.0 (Sortimentsprüfung 10.12.2026). Idempotent.
 import { readFileSync, writeFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 const pfad = new URL('../src/data/produktdaten.json', import.meta.url)
 const d = JSON.parse(readFileSync(pfad, 'utf8'))
 const HEUTE = '2026-12-10'
@@ -145,6 +148,25 @@ const neuPreis = { 'snack-sauce-dip': [0.7, 'Laut fastfoodsmenu.com (08/2026)'],
 for (const [id, [wert, hinweis]] of Object.entries(neuPreis)) { const a = get(id); a.preis = { wert, hinweis }; if (!a.quellen.includes(FFM)) a.quellen.push(FFM) }
 for (const id of ['haupt-chicken-teriyaki', 'haupt-pb-chicken-teriyaki']) {
   get(id).preise.sub30.hinweis = 'Wert aus den Preislisten wirkt hoch – andere Hähnchen-Subs (30 cm) liegen bei ca. 13,70–13,90 €.'
+}
+
+// 6) Kategorien und Kombinationen in den Datenbestand übernehmen (damit im Verwaltungsbereich bearbeitbar)
+if (!d.kategorien) {
+  const sys = [['signature', 'Signature-Produkte'], ['hauptzutat', 'Hauptzutaten'], ['brot', 'Brot & Wrap'], ['kaese', 'Käse'], ['gemuese', 'Gemüse & Toppings'], ['sauce', 'Soßen'], ['gewuerz', 'Gewürze'], ['extra', 'Extras'], ['snack', 'Snacks & Beilagen'], ['cookie', 'Cookies & Süßes'], ['getraenk', 'Getränke']]
+  d.kategorien = sys.map(([id, label], i) => ({ id, label, sortierung: (i + 1) * 10, aktiv: true, system: true, basis: id }))
+}
+if (!d.kombinationen) {
+  const ziel = join(tmpdir(), 'mes-kombi.mjs')
+  execFileSync(process.platform === 'win32' ? 'npx.cmd' : 'npx', ['rolldown', 'src/data/kombinationen.ts', '--format', 'esm', '--file', ziel], { stdio: 'ignore', shell: process.platform === 'win32' })
+  const { KOMBINATIONEN } = await import('file://' + ziel)
+  d.kombinationen = KOMBINATIONEN.map((k) => ({ ...k, aktiv: true }))
+}
+if (!d.kombinationen.some((k) => k.id === 'k-veggie-mediterran')) {
+  d.kombinationen.push({
+    id: 'k-veggie-mediterran', titel: 'Mediterraner Veggie', kategorien: ['Vegetarisch', 'Frisch', 'Würzig'], aktiv: true,
+    begruendung: 'Ohne Fleisch, aber mit Charakter: Frischkäse macht es cremig, Oliven und Rucola bringen Würze, Balsamico und Olivenöl sorgen für Urlaubsgefühl.',
+    konfig: { produktart: 'sub', groesse: 15, brotId: 'brot-cheese-oregano', hauptzutatId: 'haupt-veggie-delite', kaeseIds: ['kaese-frischkaese'], toasten: true, gemueseIds: ['gemuese-salat', 'gemuese-tomaten', 'gemuese-gurken', 'gemuese-oliven', 'gemuese-rucola', 'gemuese-zwiebeln'], saucenIds: ['sauce-balsamico', 'sauce-olivenoel'], gewuerzIds: ['gewuerz-pfeffer'], extraIds: [], snackIds: [], getraenkIds: [], menue: false, menueGetraenkId: null, menueBeilageId: null, signatureId: null },
+  })
 }
 
 d.version = Math.max(d.version, 2)

@@ -1,17 +1,11 @@
-import { LEERE_KONFIG, type SubKonfig } from './typen'
+import { LEERE_KONFIG, type Kombination as KombinationBasis, type SubKonfig } from './typen'
 
 export const KOMBI_KATEGORIEN = ['Für Anfänger', 'Mild', 'Würzig', 'Scharf', 'Cremig', 'Süßlich', 'Frisch', 'Herzhaft', 'Proteinreich', 'Vegetarisch', 'Vegan'] as const
 export type KombiKategorie = (typeof KOMBI_KATEGORIEN)[number]
 
-export interface Kombination {
-  id: string
-  titel: string
-  kategorien: KombiKategorie[]
-  begruendung: string
-  konfig: SubKonfig
-}
+export type Kombination = KombinationBasis
 
-/** Eigene Rezeptvorschläge (keine offiziellen Subway-Produkte). */
+/** Eigene Rezeptvorschläge (keine offiziellen Subway-Produkte). Seit v1.1 Standardwerte – verwaltbar im Datenbestand. */
 function k(p: Partial<SubKonfig>): SubKonfig {
   return { ...LEERE_KONFIG, produktart: 'sub', groesse: 15, toasten: true, ...p }
 }

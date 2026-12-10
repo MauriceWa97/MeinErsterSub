@@ -8315,5 +8315,973 @@
   "naehrwertMethode": "Summe der offiziellen Einzelwerte pro Portion (15 cm). Bei 30 cm werden Brot und Belag verdoppelt (offizielle Regel: Footlong = 2 × 15 cm). Fehlt ein Einzelwert, wird die Summe als unvollständig markiert.",
   "salat": "Für die Salatbasis (Salatmenge in der Schüssel) gibt es keinen Einzelwert. Für Salate wird daher die offizielle Standard-Referenz angezeigt; die Summe bleibt unvollständig.",
   "potato": "Baked Potato: Kartoffel (286 g), Butter (10 g) und doppelte Portion Käse laut Speisekarte."
- }
+ },
+ "kategorien": [
+  {
+   "id": "signature",
+   "label": "Signature-Produkte",
+   "sortierung": 10,
+   "aktiv": true,
+   "system": true,
+   "basis": "signature"
+  },
+  {
+   "id": "hauptzutat",
+   "label": "Hauptzutaten",
+   "sortierung": 20,
+   "aktiv": true,
+   "system": true,
+   "basis": "hauptzutat"
+  },
+  {
+   "id": "brot",
+   "label": "Brot & Wrap",
+   "sortierung": 30,
+   "aktiv": true,
+   "system": true,
+   "basis": "brot"
+  },
+  {
+   "id": "kaese",
+   "label": "Käse",
+   "sortierung": 40,
+   "aktiv": true,
+   "system": true,
+   "basis": "kaese"
+  },
+  {
+   "id": "gemuese",
+   "label": "Gemüse & Toppings",
+   "sortierung": 50,
+   "aktiv": true,
+   "system": true,
+   "basis": "gemuese"
+  },
+  {
+   "id": "sauce",
+   "label": "Soßen",
+   "sortierung": 60,
+   "aktiv": true,
+   "system": true,
+   "basis": "sauce"
+  },
+  {
+   "id": "gewuerz",
+   "label": "Gewürze",
+   "sortierung": 70,
+   "aktiv": true,
+   "system": true,
+   "basis": "gewuerz"
+  },
+  {
+   "id": "extra",
+   "label": "Extras",
+   "sortierung": 80,
+   "aktiv": true,
+   "system": true,
+   "basis": "extra"
+  },
+  {
+   "id": "snack",
+   "label": "Snacks & Beilagen",
+   "sortierung": 90,
+   "aktiv": true,
+   "system": true,
+   "basis": "snack"
+  },
+  {
+   "id": "cookie",
+   "label": "Cookies & Süßes",
+   "sortierung": 100,
+   "aktiv": true,
+   "system": true,
+   "basis": "cookie"
+  },
+  {
+   "id": "getraenk",
+   "label": "Getränke",
+   "sortierung": 110,
+   "aktiv": true,
+   "system": true,
+   "basis": "getraenk"
+  }
+ ],
+ "kombinationen": [
+  {
+   "id": "k-teriyaki-klassiker",
+   "titel": "Teriyaki-Klassiker",
+   "kategorien": [
+    "Für Anfänger",
+    "Süßlich",
+    "Mild"
+   ],
+   "begruendung": "Der Einsteiger-Favorit: süßlich-würziges Hähnchen, mildes Honey-Oat-Brot und Sweet Onion verstärkt die Teriyaki-Süße. Kann man nichts falsch machen.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-honey-oat",
+    "hauptzutatId": "haupt-chicken-teriyaki",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-rotisserie-mild",
+   "titel": "Hähnchen ganz entspannt",
+   "kategorien": [
+    "Für Anfänger",
+    "Mild",
+    "Cremig"
+   ],
+   "begruendung": "Pures Hähnchen, cremiger Frischkäse und Honig-Senf – mild, rund, ohne Überraschungen.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-rotisserie",
+    "kaeseIds": [
+     "kaese-frischkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-paprika"
+    ],
+    "saucenIds": [
+     "sauce-honey-mustard"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-tuna-cremig",
+   "titel": "Thunfisch-Creme kalt",
+   "kategorien": [
+    "Für Anfänger",
+    "Cremig",
+    "Mild"
+   ],
+   "begruendung": "Tuna ist von Haus aus cremig. Kalt serviert mit Gurke und Mais wird er frisch und leicht süßlich. Keine zusätzliche Mayo nötig – die steckt schon drin.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-honey-oat",
+    "hauptzutatId": "haupt-tuna",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": false,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-gurken",
+     "gemuese-mais",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-ham-leicht",
+   "titel": "Schinken-Leichtgewicht",
+   "kategorien": [
+    "Für Anfänger",
+    "Mild",
+    "Frisch"
+   ],
+   "begruendung": "Kochschinken auf kernigem Vollkornbrot mit viel Gemüse – leicht, frisch und kalorienarm.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-vollkorn",
+    "hauptzutatId": "haupt-ham",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": false,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-paprika",
+     "gemuese-rucola"
+    ],
+    "saucenIds": [
+     "sauce-honey-mustard"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-fajita-fiesta",
+   "titel": "Fajita mit Rauch",
+   "kategorien": [
+    "Würzig",
+    "Herzhaft"
+   ],
+   "begruendung": "Mexikanisch gewürztes Hähnchen trifft rauchige Chipotle und Guacamole als cremigen Ausgleich. Mais und Paprika bringen Süße.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-chicken-fajita",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-mais"
+    ],
+    "saucenIds": [
+     "sauce-chipotle"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "topping-guacamole"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-bmt-wuerzig",
+   "titel": "Italienische Wurst-Platte",
+   "kategorien": [
+    "Würzig",
+    "Herzhaft"
+   ],
+   "begruendung": "Salami, Peperoni-Salami und Schinken mit Oliven und Jalapeños – wie ein italienisches Panino mit Pfiff.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-italian-bmt",
+    "kaeseIds": [
+     "kaese-mozzarella-emmental"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-zwiebeln",
+     "gemuese-oliven"
+    ],
+    "saucenIds": [
+     "sauce-chipotle"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-tandoori-indisch",
+   "titel": "Tandoori mit Joghurt",
+   "kategorien": [
+    "Würzig",
+    "Frisch"
+   ],
+   "begruendung": "Indisch gewürztes Hähnchen braucht etwas Kühles: Joghurt-Soße und Gurke sorgen für Frische, rote Zwiebeln für Biss.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-chicken-tandoori",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-gurken",
+     "gemuese-zwiebeln",
+     "gemuese-tomaten"
+    ],
+    "saucenIds": [
+     "sauce-joghurt",
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-scharf-patty",
+   "titel": "Feuer-Patty",
+   "kategorien": [
+    "Scharf",
+    "Vegan"
+   ],
+   "begruendung": "Würziges veganes Patty, Jalapeños und X-spicy Chipotle: richtig scharf. Garlic & Herb fängt die Hitze etwas ab.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-spicy-vegan-patty",
+    "kaeseIds": [
+     "kaese-vegan-slices"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-jalapenos",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-xspicy-chipotle",
+     "sauce-garlic-herb"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-scharf-nacho",
+   "titel": "Nacho-Hitze",
+   "kategorien": [
+    "Scharf",
+    "Herzhaft"
+   ],
+   "begruendung": "Knusprige Nacho-Chicken-Bites mit Cheddar, Jalapeños und extra scharfer Chipotle – für alle, die es wissen wollen.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-nacho-chicken",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-jalapenos",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-xspicy-chipotle"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-philly-cheesesteak",
+   "titel": "Philly mit Käseschmelz",
+   "kategorien": [
+    "Herzhaft",
+    "Cremig"
+   ],
+   "begruendung": "Rindfleisch-Streifen getoastet mit doppelt Käse – das Cheesesteak-Gefühl. Chipotle gibt Rauch dazu.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-philly",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-salat"
+    ],
+    "saucenIds": [
+     "sauce-chipotle"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "extra-kaese"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-bbq-rauch",
+   "titel": "BBQ-Rauchwolke",
+   "kategorien": [
+    "Herzhaft",
+    "Süßlich"
+   ],
+   "begruendung": "BBQ Rib mit BBQ-Soße, Cheddar und Röstzwiebeln – rauchig, süß und deftig wie vom Grill.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-bbq-rib",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-zwiebeln",
+     "gemuese-gewuerzgurken",
+     "topping-roestzwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-bbq"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-caesar-chicken",
+   "titel": "Caesar-Style Hähnchen",
+   "kategorien": [
+    "Cremig",
+    "Herzhaft"
+   ],
+   "begruendung": "Rotisserie-Hähnchen mit Caesar-Soße und Bacon – angelehnt an den Caesar Salad, nur im Brot.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-rotisserie",
+    "kaeseIds": [
+     "kaese-mozzarella-emmental"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten"
+    ],
+    "saucenIds": [
+     "sauce-caesar"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "extra-bacon"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-protein-doppelt",
+   "titel": "Doppeltes Hähnchen",
+   "kategorien": [
+    "Proteinreich"
+   ],
+   "begruendung": "Doppelte Portion Chicken Tandoori (18 g Eiweiß pro Portion – der Spitzenwert unter den Einzelzutaten) auf Vollkorn. Viel Eiweiß, wenig Fett.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-vollkorn",
+    "hauptzutatId": "haupt-chicken-tandoori",
+    "kaeseIds": [],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-paprika",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-joghurt"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "extra-doppelt-fleisch"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-protein-teriyaki",
+   "titel": "Teriyaki doppelt",
+   "kategorien": [
+    "Proteinreich",
+    "Süßlich"
+   ],
+   "begruendung": "Doppelt Chicken Teriyaki – proteinreich und trotzdem einsteigerfreundlich.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-vollkorn",
+    "hauptzutatId": "haupt-chicken-teriyaki",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "extra-doppelt-fleisch"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-salat-fajita",
+   "titel": "Fajita-Salat leicht",
+   "kategorien": [
+    "Proteinreich",
+    "Frisch"
+   ],
+   "begruendung": "Als Salat ohne Brot: Laut offizieller Referenz nur rund 98 kcal bei 14 g Eiweiß (Standard-Zusammenstellung).",
+   "konfig": {
+    "produktart": "salat",
+    "groesse": null,
+    "brotId": null,
+    "hauptzutatId": "haupt-chicken-fajita",
+    "kaeseIds": [],
+    "toasten": null,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-paprika",
+     "gemuese-mais"
+    ],
+    "saucenIds": [
+     "sauce-balsamico",
+     "sauce-olivenoel"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-veggie-frisch",
+   "titel": "Gemüsegarten",
+   "kategorien": [
+    "Vegetarisch",
+    "Frisch"
+   ],
+   "begruendung": "Veggie Delite mit Frischkäse, allem Gemüse und Guacamole – frisch, cremig und sättigend.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-vollkorn",
+    "hauptzutatId": "haupt-veggie-delite",
+    "kaeseIds": [
+     "kaese-frischkaese"
+    ],
+    "toasten": false,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-mais",
+     "gemuese-oliven"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "topping-guacamole"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-veggie-kaese",
+   "titel": "Käse-Gemüse warm",
+   "kategorien": [
+    "Vegetarisch",
+    "Cremig"
+   ],
+   "begruendung": "Getoastetes Cheese-Oregano-Brot mit geriebenem Käse, dazu Gemüse und Garlic & Herb – wie eine kleine Gemüse-Pizza.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-veggie-delite",
+    "kaeseIds": [
+     "kaese-mozzarella-emmental"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-tomaten",
+     "gemuese-paprika",
+     "gemuese-zwiebeln",
+     "gemuese-oliven",
+     "gemuese-salat"
+    ],
+    "saucenIds": [
+     "sauce-garlic-herb"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-vegan-teriyaki",
+   "titel": "Veganer Teriyaki",
+   "kategorien": [
+    "Vegan",
+    "Süßlich",
+    "Für Anfänger"
+   ],
+   "begruendung": "Der Teriyaki-Klassiker in vegan: Soja-Streifen, Vegan Slices und vegane Sweet Onion.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-pb-chicken-teriyaki",
+    "kaeseIds": [
+     "kaese-vegan-slices"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-vegan-garlic",
+   "titel": "Vegan mit Knoblauch",
+   "kategorien": [
+    "Vegan",
+    "Würzig"
+   ],
+   "begruendung": "Spicy Vegan Patty mit Guacamole und Garlic & Herb – würzig, cremig und komplett pflanzlich.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-vollkorn",
+    "hauptzutatId": "haupt-spicy-vegan-patty",
+    "kaeseIds": [],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-rucola",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-garlic-herb"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [
+     "topping-guacamole"
+    ],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-beef-chili",
+   "titel": "Chili im Brot",
+   "kategorien": [
+    "Würzig",
+    "Herzhaft"
+   ],
+   "begruendung": "Das neue Beef Chili mit Cheddar und Jalapeños – wie Chili con Carne zum Mitnehmen. Hinweis: neues Produkt, nicht überall verfügbar.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-italian",
+    "hauptzutatId": "haupt-beef-chili",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-zwiebeln",
+     "gemuese-jalapenos"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-wrap-chicken",
+   "titel": "Hähnchen-Wrap Honig-Senf",
+   "kategorien": [
+    "Für Anfänger",
+    "Mild"
+   ],
+   "begruendung": "Im Wrap wird alles schön kompakt. Rotisserie mit Honig-Senf ist mild und lecker.",
+   "konfig": {
+    "produktart": "wrap",
+    "groesse": null,
+    "brotId": "brot-wrap",
+    "hauptzutatId": "haupt-rotisserie",
+    "kaeseIds": [
+     "kaese-scheibenkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken"
+    ],
+    "saucenIds": [
+     "sauce-honey-mustard"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-sweet-heat",
+   "titel": "Süß trifft scharf",
+   "kategorien": [
+    "Süßlich",
+    "Scharf"
+   ],
+   "begruendung": "Teriyaki-Süße plus Jalapeño-Schärfe: Die Kombination aus Sweet Onion und Chipotle macht es spannend.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-honey-oat",
+    "hauptzutatId": "haupt-chicken-teriyaki",
+    "kaeseIds": [
+     "kaese-cheddar"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-jalapenos"
+    ],
+    "saucenIds": [
+     "sauce-sweet-onion",
+     "sauce-chipotle"
+    ],
+    "gewuerzIds": [],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   },
+   "aktiv": true
+  },
+  {
+   "id": "k-veggie-mediterran",
+   "titel": "Mediterraner Veggie",
+   "kategorien": [
+    "Vegetarisch",
+    "Frisch",
+    "Würzig"
+   ],
+   "aktiv": true,
+   "begruendung": "Ohne Fleisch, aber mit Charakter: Frischkäse macht es cremig, Oliven und Rucola bringen Würze, Balsamico und Olivenöl sorgen für Urlaubsgefühl.",
+   "konfig": {
+    "produktart": "sub",
+    "groesse": 15,
+    "brotId": "brot-cheese-oregano",
+    "hauptzutatId": "haupt-veggie-delite",
+    "kaeseIds": [
+     "kaese-frischkaese"
+    ],
+    "toasten": true,
+    "gemueseIds": [
+     "gemuese-salat",
+     "gemuese-tomaten",
+     "gemuese-gurken",
+     "gemuese-oliven",
+     "gemuese-rucola",
+     "gemuese-zwiebeln"
+    ],
+    "saucenIds": [
+     "sauce-balsamico",
+     "sauce-olivenoel"
+    ],
+    "gewuerzIds": [
+     "gewuerz-pfeffer"
+    ],
+    "extraIds": [],
+    "snackIds": [],
+    "getraenkIds": [],
+    "menue": false,
+    "menueGetraenkId": null,
+    "menueBeilageId": null,
+    "signatureId": null
+   }
+  }
+ ]
 }

@@ -34,13 +34,23 @@ export const SCHRITT_TITEL: Record<SchrittId, string> = {
 }
 
 /** Die Schritte passen sich dynamisch an die gewählte Produktart an. */
-export function schritteFuer(k: SubKonfig): SchrittId[] {
+export function schritteFuer(k: SubKonfig, ausgeblendet: SchrittId[] = []): SchrittId[] {
   const s: SchrittId[] = ['produkt']
   if (k.produktart === 'sub' || k.produktart === null) s.push('groesse', 'brot')
   s.push('haupt', 'kaese')
   if (k.produktart === 'sub' || k.produktart === 'wrap' || k.produktart === null) s.push('toasten')
   s.push('gemuese', 'sauce', 'gewuerz', 'extras', 'snacks', 'getraenke', 'menue', 'uebersicht')
-  return s
+  return s.filter((x) => !ausgeblendet.includes(x))
+}
+
+/** Optionale Schritte, deren Kategorien im Verwaltungsbereich ausgeblendet wurden */
+export function ausgeblendeteSchritte(aktiv: (kat: string) => boolean): SchrittId[] {
+  const aus: SchrittId[] = []
+  if (!aktiv('gewuerz')) aus.push('gewuerz')
+  if (!aktiv('extra')) aus.push('extras')
+  if (!aktiv('snack') && !aktiv('cookie')) aus.push('snacks')
+  if (!aktiv('getraenk')) aus.push('getraenke', 'menue')
+  return aus
 }
 
 /** Ist ein Pflichtschritt erledigt? */

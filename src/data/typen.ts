@@ -221,6 +221,8 @@ export interface Artikel {
   rezept?: Partial<SubKonfig>
   /** Signature: Panini, Sub … */
   signatureTyp?: string
+  /** Optionale eigene Kategorie (nur Lexikon-Gruppierung, siehe KategorieDef) */
+  eigeneKategorie?: string
   /** Ergebnis der letzten manuellen Sortimentsprüfung */
   pruefung?: { datum: string; ergebnis: string; quelle: string }
 }
@@ -251,6 +253,31 @@ export interface MenueRegel {
   hinweis: string
 }
 
+/** Verwaltbare Kategorie (v1.1). System-Kategorien steuern die Bestelllogik und können nur umbenannt,
+ *  sortiert und – wenn optional – ausgeblendet werden. Eigene Kategorien gruppieren Artikel nur im Lexikon. */
+export interface KategorieDef {
+  id: string
+  label: string
+  sortierung: number
+  aktiv: boolean
+  system: boolean
+  /** Bei eigenen Kategorien: welche Rolle die Artikel im Konfigurator haben (z. B. „snack“) */
+  basis: Kategorie
+}
+
+/** System-Kategorien, die ausgeblendet werden dürfen, ohne den Konfigurator zu beschädigen */
+export const ABSCHALTBARE_KATEGORIEN: Kategorie[] = ['signature', 'extra', 'snack', 'cookie', 'getraenk', 'gewuerz']
+
+/** Eigene Rezeptempfehlung der App (keine offizielle Subway-Rezeptur) */
+export interface Kombination {
+  id: string
+  titel: string
+  kategorien: string[]
+  begruendung: string
+  konfig: SubKonfig
+  aktiv?: boolean
+}
+
 export interface Datenbestand {
   version: number
   stand: string
@@ -260,6 +287,10 @@ export interface Datenbestand {
   menue: MenueRegel
   /** Mengen-Hinweise für die Nährwertberechnung */
   hinweise: Record<string, string>
+  /** v1.1: Bezeichnung, Reihenfolge, Sichtbarkeit der Kategorien (fehlt = Standard) */
+  kategorien?: KategorieDef[]
+  /** v1.1: eigene Kombinationsempfehlungen (fehlt = mitgelieferte Liste) */
+  kombinationen?: Kombination[]
 }
 
 /** Eine (teilweise) Zusammenstellung */

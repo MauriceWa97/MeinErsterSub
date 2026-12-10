@@ -8,6 +8,9 @@ import {
   type Geschmacksprofil,
   type JaNeinUnbekannt,
   type Kategorie,
+  type KategorieDef,
+  type Kombination,
+  LEERE_KONFIG,
   type MenueRegel,
   type Naehrwerte,
   type Preis,
@@ -15,6 +18,7 @@ import {
   type Quelle,
   type SubKonfig,
   type Verfuegbarkeit,
+  ABSCHALTBARE_KATEGORIEN,
 } from '../data/typen'
 
 /**
@@ -232,6 +236,45 @@ class Pruefer {
     return r
   }
 
+  kategorie(x: unknown, i: number): KategorieDef | null {
+    if (!istObj(x)) { this.f(`Kategorie ${i + 1}`, 'ist kein Objekt'); return null }
+    const id = typeof x.id === 'string' ? x.id : ''
+    const o = `Kategorie „${id || i + 1}“`
+    if (!ID_MUSTER.test(id)) this.f(o, 'ID ungültig (nur a–z, 0–9 und Bindestrich)')
+    const system = KATEGORIEN.includes(id as Kategorie)
+    const k: KategorieDef = {
+      id,
+      label: this.text(x.label, `${o}.label`, 60, true),
+      sortierung: this.zahl(x.sortierung, `${o}.sortierung`, -1000, 10000) ?? (i + 1) * 10,
+      aktiv: x.aktiv !== false,
+      system,
+      basis: system ? (id as Kategorie) : this.aus(x.basis, KATEGORIEN, `${o}.basis`, 'snack'),
+    }
+    if (system && !ABSCHALTBARE_KATEGORIEN.includes(id as Kategorie) && !k.aktiv) {
+      this.w(o, 'Diese Kategorie wird für die Bestellung gebraucht und bleibt eingeblendet')
+      k.aktiv = true
+    }
+    return k
+  }
+
+  kombination(x: unknown, i: number): Kombination | null {
+    if (!istObj(x)) { this.f(`Kombination ${i + 1}`, 'ist kein Objekt'); return null }
+    const id = typeof x.id === 'string' ? x.id : ''
+    const o = `Kombination „${id || i + 1}“`
+    if (!ID_MUSTER.test(id)) this.f(o, 'ID ungültig (nur a–z, 0–9 und Bindestrich)')
+    const r = this.rezept(x.konfig, `${o}.konfig`) ?? {}
+    const k: Kombination = {
+      id,
+      titel: this.text(x.titel, `${o}.titel`, 80, true),
+      kategorien: Array.isArray(x.kategorien) ? x.kategorien.filter((t): t is string => typeof t === 'string').map((t) => t.slice(0, 40)).slice(0, 12) : [],
+      begruendung: this.text(x.begruendung, `${o}.begruendung`, 600),
+      konfig: { ...LEERE_KONFIG, produktart: 'sub', groesse: 15, ...r },
+      aktiv: x.aktiv !== false,
+    }
+    if (!k.konfig.hauptzutatId) this.f(o, 'keine Hauptzutat gewählt')
+    return k
+  }
+
   artikel(x: unknown, i: number): Artikel | null {
     const ort = `Artikel ${i + 1}`
     if (!istObj(x)) {
@@ -301,6 +344,8 @@ class Pruefer {
     if (rezept) a.rezept = rezept
     const st = this.text(x.signatureTyp, `${o}.signatureTyp`, 40)
     if (st) a.signatureTyp = st
+    const ek = this.text(x.eigeneKategorie, `${o}.eigeneKategorie`, 60)
+    if (ek) a.eigeneKategorie = ek
     if (istObj(x.pruefung)) {
       const p = { datum: this.text(x.pruefung.datum, `${o}.pruefung.datum`, 30), ergebnis: this.text(x.pruefung.ergebnis, `${o}.pruefung.ergebnis`, 600), quelle: this.text(x.pruefung.quelle, `${o}.pruefung.quelle`, 300) }
       if (p.datum && !DATUM_MUSTER.test(p.datum)) this.f(`${o}.pruefung.datum`, 'Datum im Format JJJJ-MM-TT angeben')
@@ -392,6 +437,24 @@ export function validiereDatenbestand(roh: unknown): ValidierungsErgebnis {
     }
     if (a.standardBelag) for (const l of Object.values(a.standardBelag)) l?.forEach((x) => ref(x, `${o}.standardBelag`))
   }
+  const kategorien = Array.isArray(roh.kategorien) ? roh.kategorien.map((k, i) => p.kategorie(k, i)).filter((k): k is KategorieDef => k !== null) : undefined
+  const kombinationen = Array.isArray(roh.kombinationen) ? roh.kombinationen.map((k, i) => p.kombination(k, i)).filter((k): k is Kombination => k !== null) : undefined
+  if (kategorien) {
+    const kids = new Set<string>()
+    for (const k of kategorien) { if (kids.has(k.id)) p.f(`Kategorie „${k.id}“`, 'ID ist doppelt vergeben'); kids.add(k.id) }
+    for (const a of artikel) if (a.eigeneKategorie && !kids.has(a.eigeneKategorie)) p.w(`Artikel „${a.id}“`, `eigene Kategorie „${a.eigeneKategorie}“ existiert nicht`)
+  }
+  if (kombinationen) {
+    const kids = new Set<string>()
+    for (const k of kombinationen) {
+      const o = `Kombination „${k.id}“`
+      if (kids.has(k.id)) p.f(o, 'ID ist doppelt vergeben')
+      kids.add(k.id)
+      ref(k.konfig.brotId, `${o}.brotId`)
+      ref(k.konfig.hauptzutatId, `${o}.hauptzutatId`)
+      for (const f of ['kaeseIds', 'gemueseIds', 'saucenIds', 'gewuerzIds', 'extraIds'] as const) k.konfig[f].forEach((x) => ref(x, `${o}.${f}`))
+    }
+  }
   menue.getraenke.forEach((x) => ref(x, 'Menü-Regel.getraenke'))
   menue.beilagen.forEach((x) => ref(x, 'Menü-Regel.beilagen'))
 
@@ -406,6 +469,8 @@ export function validiereDatenbestand(roh: unknown): ValidierungsErgebnis {
     quellen,
     menue,
     hinweise,
+    ...(kategorien ? { kategorien } : {}),
+    ...(kombinationen ? { kombinationen } : {}),
   }
   return { ok: p.fehler.length === 0, fehler: p.fehler, warnungen: p.warnungen, daten: p.fehler.length === 0 ? daten : null }
 }
