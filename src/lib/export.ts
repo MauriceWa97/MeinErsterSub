@@ -41,12 +41,17 @@ export async function pdfErstellen(el: HTMLElement, dateiname: string, ausrichtu
 }
 
 /** Teilen über Gerätefunktion (Web Share API) – mit Bild, falls unterstützt. */
-export async function teilen(el: HTMLElement | null, text: string, titel: string): Promise<'geteilt' | 'nur-text' | 'nicht-unterstuetzt' | 'abgebrochen'> {
+/** Bild vorab erzeugen: Safari (iPhone) erlaubt Teilen nur direkt nach dem Antippen – ein langes Rendern davor bricht die Geste ab. */
+export async function alsDatei(el: HTMLElement, name = 'bestellzettel.png'): Promise<File> {
+  const blob = await (await fetch(await alsPng(el))).blob()
+  return new File([blob], name, { type: 'image/png' })
+}
+
+export async function teilen(el: HTMLElement | null, text: string, titel: string, vorbereitet?: File | null): Promise<'geteilt' | 'nur-text' | 'nicht-unterstuetzt' | 'abgebrochen'> {
   if (!navigator.share) return 'nicht-unterstuetzt'
   try {
-    if (el) {
-      const blob = await (await fetch(await alsPng(el))).blob()
-      const datei = new File([blob], 'bestellzettel.png', { type: 'image/png' })
+    if (el || vorbereitet) {
+      const datei = vorbereitet ?? (await alsDatei(el!))
       if (navigator.canShare?.({ files: [datei] })) {
         await navigator.share({ files: [datei], title: titel, text })
         return 'geteilt'

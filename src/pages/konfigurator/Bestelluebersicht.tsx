@@ -14,6 +14,14 @@ import { pruefeArtikel } from '../../lib/filter'
 import { bestandteile } from '../../lib/berechnung'
 import { kurzname } from '../../lib/text'
 
+const SPRUECHE = [
+  'Sieht nach einem echten Profi-Sub aus.',
+  'Die Theke wird staunen.',
+  'Kein Anfänger-Sub mehr – das ist Handwerk.',
+  'Dein Magen hat gerade „Danke“ gesagt.',
+  'Gut gewählt. Wirklich.',
+]
+
 export function Bestelluebersicht() {
   const { konfig, profil, herkunft, setHerkunft, einschraenkungen } = useApp()
   const kat = useKatalog()
@@ -64,7 +72,7 @@ export function Bestelluebersicht() {
     <div className="einblenden space-y-5">
       <div>
         <h1 className="text-2xl font-black sm:text-3xl">Fertig! Deine Bestellung</h1>
-        <p className="text-stone-600">Zeig den Bestellzettel an der Theke vor oder lies den Satz einfach vor.</p>
+        <p className="text-stone-600">{SPRUECHE[(konfig.gemueseIds.length + konfig.saucenIds.length + (konfig.hauptzutatId?.length ?? 0)) % SPRUECHE.length]} Zeig den Bestellzettel an der Theke vor oder lies den Satz einfach vor.</p>
       </div>
 
       <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">

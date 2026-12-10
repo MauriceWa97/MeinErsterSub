@@ -20,15 +20,18 @@
    - *Nicht gefunden*: im Datenbestand, aber auf keiner Menüseite → wahlweise „nicht mehr im Sortiment“ oder „filialabhängig“ markieren – oder belassen.
    - *Beschreibung geändert* (Vergleich mit vorherigem Bericht).
    - *PDF neu/geändert* → PDF öffnen, Werte vergleichen, betroffene Artikel im Editor anpassen.
-   - *Fehler* → Seitenstruktur hat sich geändert; manuell prüfen.
+   - *Möglicherweise umbenannt* (v1.1): ein Artikel fehlt und ein ähnlich benanntes Produkt ist neu → meist reicht es, den Namen anzupassen.
+   - *Technischer Fehler* (v1.1 klar getrennt): Seite nicht abrufbar oder weniger als 3 Produkte erkannt → Parser/Seitenaufbau prüfen. Für diese Seite werden **keine** „nicht gefunden“-Befunde erzeugt, damit ein Parser-Fehler nicht wie ein Sortimentswechsel aussieht.
+   - Neuer Button: „Als ‚möglicherweise eingestellt' markieren“.
    Jeder Befund kann als „geprüft“ markiert werden. **Nichts wird automatisch übernommen.**
-3. **Optional automatisch & kostenlos**: `.github/workflows/sortimentspruefung.yml` führt das Skript monatlich auf GitHub Actions aus und stellt den Bericht als Download bereit (erst aktiv, wenn ein Repository existiert).
+3. **Monatlich automatisch & kostenlos**: `.github/workflows/sortimentspruefung.yml` führt das Skript am 1. jedes Monats um 6 Uhr UTC auf GitHub Actions aus (oder per Hand: Actions → Sortimentsprüfung → „Run workflow“). Ergebnis: Kurzübersicht im Lauf (Produkte je Seite, technische Fehler) und der Bericht als Download-Artefakt (90 Tage). Nur Lesezugriff, es wird nichts geändert. Der Workflow wird erst aktiv, wenn er auf `main` liegt (also nach der Freigabe von 1.1).
+   **Monatlicher Ablauf:** Artefakt „sortimentsbericht“ herunterladen → lokale Verwaltung → Sortimentsprüfung → Bericht (und den vom Vormonat) importieren → Befunde prüfen → ggf. ändern → exportieren → `Daten-uebernehmen.bat` → pushen.
 4. **Übernahme in die Online-Version**: siehe [ADMIN-ANLEITUNG.md](ADMIN-ANLEITUNG.md) → Export → `src/data/produktdaten.json` ersetzen → Build/Deployment.
 
 ## Grenzen
 
 - Ändert Subway die HTML-Struktur, findet der Parser keine Produkte mehr; das wird als Fehler gemeldet (nicht als „alles ok“).
-- Namensabgleich ist tolerant (Größen-/Mengenzusätze, Tippvarianten). Dadurch kann eine neue *Variante* eines bekannten Produkts (z. B. „Schwip Schwap Zero Orange“) dem Grundprodukt zugeordnet und nicht als neu gemeldet werden. Mehrstück-Packungen werden zusammengefasst.
+- Namensabgleich ist tolerant (Größen-/Mengenzusätze, „and/&/mit Dip“, Tippvarianten wie Mozarella/Chilli, Toleranz 10 % der Namenslänge). Dadurch kann eine neue *Variante* eines bekannten Produkts (z. B. „Schwip Schwap Zero Orange“) dem Grundprodukt zugeordnet und nicht als neu gemeldet werden. Mehrstück-Packungen werden zusammengefasst.
 - Filialabhängige und saisonale Produkte erscheinen nicht immer online.
 - Nutzung nur privat und nicht kommerziell; es werden ausschließlich Namen und Beschreibungen zu Vergleichszwecken ausgewertet, keine Inhalte übernommen oder veröffentlicht.
 

@@ -6,7 +6,6 @@ import { konfigTitel } from '../components/KonfigKarte'
 import { DiaetBadges, Hinweis, Schaerfe, Seitenkopf } from '../components/ui'
 import { useApp } from '../context/AppContext'
 import { useKatalog } from '../context/DatenContext'
-import { KOMBINATIONEN } from '../data/kombinationen'
 import { ALLERGEN_LABEL, GESCHMACK_ACHSEN, NAEHRWERT_FELDER, NAEHRWERT_LABEL, type SubKonfig } from '../data/typen'
 import { allergene, bestandteile, ernaehrung, euro, geschmackDerKonfig, istVollstaendig, naehrwerte, preise, schaerfe } from '../lib/berechnung'
 import { db } from '../lib/db'
@@ -28,7 +27,7 @@ export default function Vergleich() {
     favoriten.forEach((f) => o.push({ key: `fav:${f.id}`, label: `❤️ ${konfigTitel(f.konfig, kat)}`, konfig: f.konfig }))
     historie.forEach((h) => o.push({ key: `hist:${h.id}`, label: `🕑 ${new Date(h.datum).toLocaleDateString('de-DE')} – ${konfigTitel(h.konfig, kat)}`, konfig: h.konfig }))
     kat.liste('signature').forEach((s) => { const k = signatureKonfig(s); if (k) o.push({ key: `sig:${s.id}`, label: `⭐ Signature: ${s.name}`, konfig: k }) })
-    KOMBINATIONEN.forEach((k) => o.push({ key: `kombi:${k.id}`, label: `💡 Vorschlag: ${k.titel}`, konfig: kombiKonfig(k.id)! }))
+    kat.kombinationen().forEach((k) => o.push({ key: `kombi:${k.id}`, label: `💡 Vorschlag: ${k.titel}`, konfig: kombiKonfig(k.id, kat)! }))
     return o
   }, [konfig, favoriten, historie, kat])
 

@@ -1,5 +1,28 @@
 # Testbericht
 
+## v1.1.0 (Branch `entwicklung/v1.1.0`, 10.12.2026)
+
+| Prüfung | Ergebnis |
+|---|---|
+| Unit-Tests (Vitest) | **81 von 81 bestanden** (48 aus v1.0 + 33 neu: Berater-Profile, Kategorien, Kombinationen inkl. automatischer Ausblendung, Datenqualität, Sortimentsabgleich v1.1 mit technischem Fehler und Umbenennung, Preisspannen, Prüfvermerke, Simulator-Anfängersätze) |
+| Browser-Tests (Playwright, Chrome) | **108 von 108 bestanden** ohne Wiederholungen (27 Testfälle × 4 Bildschirmgrößen; neu: Verwaltung Kategorien/Kombinationen/Datenqualität, Simulator-Anfängersätze mit Korrektur) |
+| TypeScript / oxlint | 0 Fehler (nur Fast-Refresh-Hinweise) |
+| Öffentlicher Build ohne Verwaltung | geprüft (Textsuche nach Verwaltungs-Texten = 0 Treffer, E2E) |
+| Lighthouse 13 (lokal, gzip wie GitHub Pages) | Smartphone: Leistung 74–78, Barrierefreiheit 100, Best Practices 100, SEO 54*; PC: Leistung 100, Barrierefreiheit 100, Best Practices 100, SEO 54* |
+| Daten-Übernahme-Skript | Rundlauf ohne Änderung; fehlerhafte Datei → Prüfung schlägt fehl, alte Daten automatisch zurückgespielt |
+| Sortimentsprüfung real | 10.12.2026: 121 Einträge auf 6 Seiten, 2 PDF-Links, keine technischen Fehler |
+| Screenshots | 23 Bilder in `docs/screenshots/` (Smartphone, Querformat, PC, Verwaltung) |
+
+\* SEO niedrig, weil die Seite absichtlich `noindex` gesetzt hat (private App).
+
+**Während der QA gefundene und behobene Fehler (v1.1):** „Was würdest du empfehlen?“ wurde im Simulator als Hilfefrage statt als Empfehlungswunsch erkannt; Urkunde auf schmalen Smartphones abgeschnitten (Prüfer-Zeile und Hinweistext fehlten); Konfigurator-Vorschau füllte im Querformat den ganzen Bildschirm; Vorschau im Kombinations-Editor leer; zu geringer Kontrast weißer Schrift auf der Startseite.
+
+**Weiterhin nicht ausgeführt:** Safari/WebKit (Download blockiert), Edge, Firefox, echte Geräte, Windows-.bat, Web-Share-Dialog. Prüflisten: [IPHONE-PRUEFLISTE.md](IPHONE-PRUEFLISTE.md), [WINDOWS-PRUEFLISTE.md](WINDOWS-PRUEFLISTE.md).
+
+---
+
+## v1.0.0
+
 Stand: 10.12.2026 · Umgebung: Linux-Container, Node 22, Google Chrome (headless, Playwright 1.65), gebaute Einzeldateien per `file://` (wie in der Windows-Version).
 
 ## 1. Tatsächlich ausgeführte Tests

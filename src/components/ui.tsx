@@ -94,7 +94,7 @@ export function DiaetBadges({ vegetarisch, vegan }: { vegetarisch: JaNeinUnbekan
 
 export function VerfuegbarkeitBadge({ a }: { a: Artikel }) {
   if (a.verfuegbarkeit === 'regulaer') return null
-  const stil = a.verfuegbarkeit === 'neu' ? 'bg-gelb-400 text-gruen-900' : a.verfuegbarkeit === 'saisonal' ? 'bg-orange-100 text-orange-800' : 'bg-stone-200 text-stone-700'
+  const stil = a.verfuegbarkeit === 'neu' ? 'bg-gelb-400 text-gruen-900' : a.verfuegbarkeit === 'saisonal' ? 'bg-orange-100 text-orange-800' : a.verfuegbarkeit === 'moeglicherweise_eingestellt' || a.verfuegbarkeit === 'unbekannt' ? 'bg-red-50 text-red-800' : 'bg-stone-200 text-stone-700'
   return <span className={`chip ${stil}`}>{a.verfuegbarkeit === 'neu' ? 'Neu' : VERFUEGBARKEIT_LABEL[a.verfuegbarkeit]}</span>
 }
 
@@ -131,8 +131,8 @@ export function Auswahlkarte({
         gewaehlt ? 'ring-gruen-600 shadow-[0_0_0_4px_var(--color-gruen-100)]' : 'ring-stone-200 hover:ring-gruen-300'
       } ${deaktiviert ? 'opacity-45' : ''} ${kompakt ? '' : 'sm:flex-col sm:items-stretch sm:p-3'}`}
     >
-      <div className={`grid shrink-0 place-items-center rounded-xl bg-creme ${kompakt ? 'h-12 w-12' : 'h-16 w-16 sm:h-28 sm:w-full'}`}>
-        <ZutatBild dekorativ artikel={artikel} className={kompakt ? 'h-11 w-11' : 'h-14 w-14 sm:h-24 sm:w-24'} />
+      <div className={`grid shrink-0 place-items-center rounded-xl bg-creme ${kompakt ? 'h-12 w-12' : 'h-20 w-20 sm:h-28 sm:w-full'}`}>
+        <ZutatBild dekorativ artikel={artikel} className={kompakt ? 'h-11 w-11' : 'h-[76px] w-[76px] sm:h-24 sm:w-24'} />
       </div>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-1.5">

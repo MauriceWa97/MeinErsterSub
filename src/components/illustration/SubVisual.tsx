@@ -1,36 +1,39 @@
-import type { JSX } from 'react'
+import { useId, type JSX } from 'react'
 import { useKatalog } from '../../context/DatenContext'
 import type { Artikel, SubKonfig } from '../../data/typen'
+import { brotBelag } from './nahaufnahme'
 import { belagSchicht, sauceLinie } from './schichten'
-import { dunkler, heller, seeded } from './zufall'
+import { dunkler, heller, mische, seeded } from './zufall'
 
 interface Props {
   konfig: SubKonfig
   className?: string
   /** kleine Darstellung ohne Beschriftung */
   kompakt?: boolean
+  /** für Screenreader ausblenden (Bild steht neben einem Namen) */
+  dekorativ?: boolean
 }
 
 /**
  * Wiederverwendbare, selbst gezeichnete Illustration einer Zusammenstellung.
  * Die Schichten bauen sich je nach Auswahl dynamisch auf.
  */
-export function SubVisual({ konfig, className = '', kompakt = false }: Props) {
+export function SubVisual({ konfig, className = '', kompakt = false, dekorativ = false }: Props) {
   const kat = useKatalog()
   const art = konfig.produktart ?? 'sub'
   const label = kompakt ? null : (
-    <text x="200" y="236" textAnchor="middle" fontSize="10" fill="#6b7280" fontFamily="system-ui">
-      Illustration – keine echte Produktabbildung
+    <text x="200" y="242" textAnchor="middle" fontSize="10" fill="#6b7280" fontFamily="system-ui">
+      Beispielhafte Illustration – keine echte Produktabbildung
     </text>
   )
   let inhalt: JSX.Element
   if (art === 'wrap') inhalt = <WrapAnsicht konfig={konfig} />
   else if (art === 'salat') inhalt = <SalatAnsicht konfig={konfig} />
   else if (art === 'potato') inhalt = <PotatoAnsicht konfig={konfig} />
-  else inhalt = <SubAnsicht konfig={konfig} />
+  else inhalt = <SubAnsicht konfig={konfig} lineal={!kompakt} />
   return (
-    <svg viewBox="0 0 400 244" className={className} role="img" aria-label={`Illustration deiner Zusammenstellung (${kat.get(konfig.hauptzutatId)?.name ?? 'noch leer'})`}>
-      <ellipse cx="200" cy="214" rx="175" ry="10" fill="#000" opacity="0.07" />
+    <svg viewBox={kompakt ? (art === 'sub' && konfig.groesse !== 30 ? '92 60 216 160' : '20 40 360 190') : '0 0 400 244'} className={className} {...(dekorativ ? { 'aria-hidden': true } : { role: 'img', 'aria-label': `Illustration deiner Zusammenstellung (${kat.get(konfig.hauptzutatId)?.name ?? 'noch leer'})` })}>
+      <ellipse cx="200" cy="214" rx={art === 'sub' && konfig.groesse !== 30 ? 105 : 175} ry="9" fill="#000" opacity="0.07" />
       {inhalt}
       {label}
     </svg>
@@ -51,7 +54,8 @@ function useBelaege(k: SubKonfig) {
 /** Reihenfolge der Gemüseschichten wie an der Theke: Salat zuerst */
 const GEMUESE_ORDNUNG = ['salat', 'rucola', 'tomate', 'gurke', 'paprika', 'zwiebel', 'gewuerzgurke', 'jalapeno', 'olive', 'mais', 'karotte', 'roestzwiebel']
 
-function SubAnsicht({ konfig }: { konfig: SubKonfig }) {
+function SubAnsicht({ konfig, lineal }: { konfig: SubKonfig; lineal: boolean }) {
+  const gid = useId().replace(/:/g, '')
   const { haupt, kaese, gemuese, saucen, extras, brot } = useBelaege(konfig)
   const lang = konfig.groesse === 30
   const x0 = lang ? 30 : 110
@@ -66,8 +70,9 @@ function SubAnsicht({ konfig }: { konfig: SubKonfig }) {
   els.push(
     <g key="unten" className="schicht">
       <path d={`M ${x0} ${y - 26} L ${x1} ${y - 26} Q ${x1 + 6} ${y - 4} ${x1 - 12} ${y} L ${x0 + 12} ${y} Q ${x0 - 6} ${y - 4} ${x0} ${y - 26} Z`}
-        fill={toast ? dunkler(brotFarbe, 0.85) : brotFarbe} stroke={dunkler(brotFarbe, 0.7)} strokeWidth={1.5} />
-      <rect x={x0 + 2} y={y - 28} width={x1 - x0 - 4} height={5} rx={2.5} fill={heller(krume, 0.4)} />
+        fill={`url(#${gid}-unten)`} stroke={dunkler(brotFarbe, 0.7)} strokeWidth={1.5} />
+      <rect x={x0 + 2} y={y - 28} width={x1 - x0 - 4} height={6} rx={3} fill={heller(krume, 0.4)} />
+      {[0.15, 0.35, 0.55, 0.75, 0.9].map((t) => <circle key={t} cx={x0 + (x1 - x0) * t} cy={y - 25} r={1} fill={dunkler(krume, 0.85)} />)}
     </g>,
   )
   y -= 27
@@ -95,22 +100,12 @@ function SubAnsicht({ konfig }: { konfig: SubKonfig }) {
   // obere Brothälfte (aufklappbare Kuppel)
   const oben = Math.min(y, 150)
   const r = seeded((brot?.id ?? 'x') + (lang ? 'l' : 'k'))
-  const punkte: JSX.Element[] = []
-  const motivPunkte = brot?.id ?? ''
-  const punktFarbe =
-    motivPunkte.includes('sesam') ? '#FFF7E0' : motivPunkte.includes('cheese') ? '#F4B63A' : motivPunkte.includes('honey') ? '#F5E6C4' : motivPunkte.includes('vollkorn') ? '#5D3A1A' : motivPunkte.includes('zwiebel') ? '#7FA05A' : null
-  if (punktFarbe) {
-    for (let i = 0; i < (lang ? 46 : 24); i++) {
-      const px = x0 + 14 + r() * (x1 - x0 - 28)
-      const rel = (px - x0) / (x1 - x0)
-      const py = oben - 6 - Math.sin(rel * Math.PI) * 34 + r() * 14
-      punkte.push(<ellipse key={i} cx={px} cy={py} rx={motivPunkte.includes('honey') ? 3.4 : 2} ry={1.3} fill={punktFarbe} transform={`rotate(${r() * 180} ${px} ${py})`} />)
-    }
-  }
+  const mitteX = (x0 + x1) / 2
+  const punkte = brot ? brotBelag(brot.id, x0 + 6, x1 - 6, (px) => oben - 4 - Math.sin(((px - x0) / (x1 - x0)) * Math.PI) * 40, r, lang ? 60 : 30) : []
   els.push(
     <g key="oben" className="schicht">
       <path d={`M ${x0 - 2} ${oben} Q ${x0 - 4} ${oben - 44} ${(x0 + x1) / 2} ${oben - 46} Q ${x1 + 4} ${oben - 44} ${x1 + 2} ${oben} Z`}
-        fill={toast ? dunkler(brotFarbe, 0.85) : brotFarbe} stroke={dunkler(brotFarbe, 0.7)} strokeWidth={1.5} />
+        fill={`url(#${gid}-oben)`} stroke={dunkler(brotFarbe, 0.7)} strokeWidth={1.5} />
       <path d={`M ${x0 + 12} ${oben - 20} Q ${(x0 + x1) / 2} ${oben - 44} ${x1 - 12} ${oben - 20}`} fill="none" stroke={heller(brotFarbe, 0.45)} strokeWidth={4} strokeLinecap="round" opacity={0.6} />
       {toast &&
         [0.25, 0.45, 0.65].map((t) => (
@@ -120,6 +115,29 @@ function SubAnsicht({ konfig }: { konfig: SubKonfig }) {
       <rect x={x0} y={oben - 2} width={x1 - x0} height={4} rx={2} fill={heller(krume, 0.4)} />
     </g>,
   )
+  const kruste = toast ? mische(brotFarbe, '#A0601F', 0.4) : brotFarbe
+  els.unshift(
+    <defs key="defs">
+      <linearGradient id={`${gid}-oben`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor={dunkler(kruste, toast ? 0.8 : 0.88)} />
+        <stop offset="0.55" stopColor={kruste} />
+        <stop offset="1" stopColor={heller(kruste, 0.2)} />
+      </linearGradient>
+      <linearGradient id={`${gid}-unten`} x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor={heller(kruste, 0.15)} />
+        <stop offset="1" stopColor={dunkler(kruste, 0.82)} />
+      </linearGradient>
+    </defs>,
+  )
+  if (lineal && (brot || haupt)) {
+    els.push(
+      <g key="lineal" fontFamily="system-ui" fontSize="10" fill="#6b7280">
+        <path d={`M ${x0} 222 V 228 M ${x0} 225 H ${x1} M ${x1} 222 V 228`} stroke="#9ca3af" strokeWidth={1} fill="none" />
+        <rect x={mitteX - 17} y={219} width={34} height={12} rx={6} fill="#FAF7F0" />
+        <text x={mitteX} y={228.5} textAnchor="middle" fontWeight="700">{lang ? '30 cm' : '15 cm'}</text>
+      </g>,
+    )
+  }
   if (!brot && !haupt) {
     return (
       <g opacity={0.35}>

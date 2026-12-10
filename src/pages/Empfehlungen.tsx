@@ -5,7 +5,7 @@ import { ZutatBild } from '../components/illustration/ZutatBild'
 import { Hinweis, Schaerfe, Seitenkopf } from '../components/ui'
 import { useApp } from '../context/AppContext'
 import { useKatalog } from '../context/DatenContext'
-import { KOMBI_KATEGORIEN, KOMBINATIONEN, type KombiKategorie } from '../data/kombinationen'
+import { KOMBI_KATEGORIEN, type KombiKategorie } from '../data/kombinationen'
 import { bestandteile, euro } from '../lib/berechnung'
 import { vorliebenAusProfil } from '../lib/berater'
 import { dreiEmpfehlungen } from '../lib/empfehlung'
@@ -19,7 +19,7 @@ export default function Empfehlungen() {
   const [filter, setFilter] = useState<KombiKategorie | 'Alle'>('Alle')
   const [nurPassend, setNurPassend] = useState(true)
 
-  const kombis = KOMBINATIONEN.filter((k) => filter === 'Alle' || k.kategorien.includes(filter)).map((k) => {
+  const kombis = kat.kombinationen().filter((k) => filter === 'Alle' || k.kategorien.includes(filter)).map((k) => {
     const konflikte = bestandteile(k.konfig, kat).filter((b) => !pruefeArtikel(b.artikel, einschraenkungen).geeignet).map((b) => b.artikel.name)
     return { ...k, konflikte: [...new Set(konflikte)] }
   })

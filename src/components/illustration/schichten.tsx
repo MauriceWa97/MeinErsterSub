@@ -27,9 +27,13 @@ export function belagSchicht(a: Artikel, x0: number, x1: number, yUnten: number,
       for (let i = 0; i < n; i++) {
         const x = x0 + 4 + (i * (breite - 8)) / n + r() * 4
         const y = yUnten - 12 + r() * 4
+        const w = 20 + r() * 8
         els.push(
-          <rect key={i} x={x} y={y} width={20 + r() * 8} height={9} rx={4.5} fill={i % 3 ? f : f2}
-            transform={`rotate(${-12 + r() * 24} ${x + 10} ${y + 4})`} stroke={dunkler(f, 0.7)} strokeWidth={0.8} />,
+          <g key={i} transform={`rotate(${-12 + r() * 24} ${x + 10} ${y + 4})`}>
+            <rect x={x} y={y} width={w} height={9} rx={4.5} fill={i % 3 ? f : heller(f, 0.12)} stroke={dunkler(f, 0.7)} strokeWidth={0.8} />
+            <path d={`M ${x + w * 0.3} ${y + 1.5} l 3 6 M ${x + w * 0.62} ${y + 1.5} l 3 6`} stroke={f2} strokeWidth={1.8} strokeLinecap="round" opacity={0.8} />
+            <path d={`M ${x + 4} ${y + 2.5} H ${x + w - 4}`} stroke="#fff" strokeWidth={1.2} strokeLinecap="round" opacity={0.35} />
+          </g>,
         )
       }
       break
@@ -43,7 +47,8 @@ export function belagSchicht(a: Artikel, x0: number, x1: number, yUnten: number,
           <path key={i} d={`M ${cx - 18} ${yUnten - 2} Q ${cx} ${yUnten - 20} ${cx + 18} ${yUnten - 2} Z`} fill={f}
             stroke={dunkler(f, 0.75)} strokeWidth={1} />,
         )
-        els.push(<circle key={'d' + i} cx={cx - 4 + r() * 8} cy={yUnten - 8} r={1.6} fill={f2} />)
+        for (let j = 0; j < 3; j++) els.push(<circle key={'d' + i + j} cx={cx - 9 + r() * 18} cy={yUnten - 5 - r() * 6} r={1.3} fill={f2} />)
+        els.push(<path key={'g' + i} d={`M ${cx - 10} ${yUnten - 8} Q ${cx} ${yUnten - 16} ${cx + 8} ${yUnten - 10}`} fill="none" stroke="#fff" strokeWidth={1.4} strokeLinecap="round" opacity={0.35} />)
       }
       break
     }
@@ -262,7 +267,10 @@ export function sauceLinie(a: Artikel, x0: number, x1: number, y: number, key: s
   const schritt = 14
   for (let x = x0 + 10 + index * 6; x < x1 - 14; x += schritt) d += ` L ${x + schritt / 2} ${y - 6 - r() * 2} L ${x + schritt} ${y}`
   return (
-    <path key={key} className="schicht" d={d} fill="none" stroke={a.bild.farbe} strokeWidth={4.5} strokeLinecap="round" strokeLinejoin="round"
-      opacity={0.95} style={{ filter: 'drop-shadow(0 1px 0 rgba(0,0,0,.15))' }} />
+    <g key={key} className="schicht">
+      <path d={d} fill="none" stroke={dunkler(a.bild.farbe, 0.8)} strokeWidth={5.5} strokeLinecap="round" strokeLinejoin="round" opacity={0.5} transform="translate(0 1)" />
+      <path d={d} fill="none" stroke={a.bild.farbe} strokeWidth={4.5} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} fill="none" stroke="#fff" strokeWidth={1.1} strokeLinecap="round" strokeLinejoin="round" opacity={0.4} transform="translate(-0.6 -1)" />
+    </g>
   )
 }

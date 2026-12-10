@@ -1,7 +1,7 @@
 {
   "name": "mein-erster-sub",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -14,8 +14,9 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "lint": "oxlint",
-    "daten": "python3 -I scripts/gen_daten.py src/data/produktdaten.json",
-    "sortiment": "node scripts/pruefe-sortiment.mjs"
+    "sortiment": "node scripts/pruefe-sortiment.mjs",
+    "daten:neu-erzeugen": "python3 -I scripts/gen_daten.py src/data/produktdaten.json && node scripts/migration-v1.1.mjs",
+    "daten:uebernehmen": "node scripts/daten-uebernehmen.mjs"
   },
   "dependencies": {
     "@fontsource-variable/nunito": "^5.3.1",

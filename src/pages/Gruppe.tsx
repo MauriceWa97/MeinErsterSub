@@ -7,7 +7,6 @@ import { konfigTitel } from '../components/KonfigKarte'
 import { BestaetigenButton, Hinweis, Leer, Logo, Seitenkopf } from '../components/ui'
 import { useApp } from '../context/AppContext'
 import { useKatalog } from '../context/DatenContext'
-import { KOMBINATIONEN } from '../data/kombinationen'
 import type { SubKonfig } from '../data/typen'
 import { euro, istVollstaendig, preise } from '../lib/berechnung'
 import { bestellsatz } from '../lib/bestellsatz'
@@ -71,7 +70,7 @@ function GruppenDetail({ gruppe }: { gruppe: GruppenBestellung }) {
   const optionen: { key: string; label: string; konfig: SubKonfig }[] = []
   if (istVollstaendig(konfig)) optionen.push({ key: 'aktuell', label: `Aktuelle Zusammenstellung – ${konfigTitel(konfig, kat)}`, konfig })
   alleFavoriten.forEach((f) => optionen.push({ key: `fav:${f.id}`, label: `❤️ ${profile.find((p) => p.id === f.profilId)?.name ?? '?'}: ${konfigTitel(f.konfig, kat)}`, konfig: f.konfig }))
-  KOMBINATIONEN.forEach((k) => optionen.push({ key: `kombi:${k.id}`, label: `💡 ${k.titel}`, konfig: k.konfig }))
+  kat.kombinationen().forEach((k) => optionen.push({ key: `kombi:${k.id}`, label: `💡 ${k.titel}`, konfig: k.konfig }))
 
   const hinzufuegen = async () => {
     const o = optionen.find((x) => x.key === quelle) ?? optionen[0]

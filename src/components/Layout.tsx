@@ -21,8 +21,8 @@ export function Layout({ children }: { children: ReactNode }) {
   }, [loc.pathname])
 
   return (
-    <div className="flex min-h-dvh flex-col overflow-x-clip">
-      <header className="nicht-drucken sticky top-0 z-30 border-b border-stone-900/5 bg-creme/90 backdrop-blur">
+    <div className="flex min-h-dvh flex-col overflow-x-clip pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]">
+      <header className="nicht-drucken sticky top-0 z-30 border-b border-stone-900/5 bg-creme/90 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5">
           <Link to="/" aria-label="Zur Startseite">
             <Logo klein />

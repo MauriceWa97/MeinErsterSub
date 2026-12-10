@@ -11,7 +11,8 @@ const ART_LABEL: Record<Befund['art'], { text: string; stil: string }> = {
   'nicht-gefunden': { text: 'Nicht gefunden', stil: 'bg-stone-200 text-stone-700' },
   'beschreibung-geaendert': { text: 'Beschreibung', stil: 'bg-sky-100 text-sky-800' },
   'pdf-neu': { text: 'PDF', stil: 'bg-orange-100 text-orange-800' },
-  'seite-fehler': { text: 'Fehler', stil: 'bg-red-100 text-red-800' },
+  'seite-fehler': { text: 'Technischer Fehler', stil: 'bg-red-100 text-red-800' },
+  'moeglich-umbenannt': { text: 'Umbenannt?', stil: 'bg-sky-100 text-sky-800' },
 }
 
 const SEITE_ZU_KATEGORIE: Record<string, Kategorie> = { 'Beilagen & Snacks': 'snack', 'Cookies & Süßes': 'cookie', Getränke: 'getraenk' }
@@ -90,7 +91,7 @@ export function Sortiment({ entwurf, onNeuerEntwurf, onArtikelAendern }: { entwu
             {vorher && <> · verglichen mit Bericht vom {new Date(vorher.erstellt).toLocaleDateString('de-DE')}</>}
           </p>
           <div className="flex flex-wrap gap-2 text-sm">
-            {(['alle', 'neu-offiziell', 'nicht-gefunden', 'beschreibung-geaendert', 'pdf-neu', 'seite-fehler'] as const).map((f) => (
+            {(['alle', 'neu-offiziell', 'nicht-gefunden', 'moeglich-umbenannt', 'beschreibung-geaendert', 'pdf-neu', 'seite-fehler'] as const).map((f) => (
               <button key={f} type="button" onClick={() => setFilter(f)} className={`chip py-1.5 ${filter === f ? 'bg-gruen-600 text-white' : 'bg-white ring-1 ring-stone-200'}`}>
                 {f === 'alle' ? `Alle (${befunde.length})` : `${ART_LABEL[f].text} (${befunde.filter((b) => b.art === f).length})`}
               </button>
@@ -119,6 +120,9 @@ export function Sortiment({ entwurf, onNeuerEntwurf, onArtikelAendern }: { entwu
                       <button type="button" className="btn-sekundaer min-h-9 px-3 py-1 text-sm" onClick={() => onArtikelAendern({ ...art, verfuegbarkeit: 'nicht_mehr', aktiv: false, aktualisiert: new Date().toISOString().slice(0, 10) })}>
                         <XCircle className="h-4 w-4" />Als „nicht mehr im Sortiment“ markieren
                       </button>
+                    )}
+                    {b.art === 'nicht-gefunden' && art && art.verfuegbarkeit !== 'moeglicherweise_eingestellt' && (
+                      <button type="button" className="btn-leise min-h-9 px-2 py-1 text-sm" onClick={() => { const heute = new Date().toISOString().slice(0, 10); onArtikelAendern({ ...art, verfuegbarkeit: 'moeglicherweise_eingestellt', aktualisiert: heute, pruefung: { datum: heute, ergebnis: 'Möglicherweise eingestellt: bei der Sortimentsprüfung nicht auf der Online-Speisekarte gefunden.', quelle: 'Sortimentsbericht vom ' + bericht.erstellt.slice(0, 10) } }) }}>Als „möglicherweise eingestellt“ markieren</button>
                     )}
                     {b.art === 'nicht-gefunden' && art && art.verfuegbarkeit !== 'filialabhaengig' && (
                       <button type="button" className="btn-leise min-h-9 px-2 py-1 text-sm" onClick={() => onArtikelAendern({ ...art, verfuegbarkeit: 'filialabhaengig', aktualisiert: new Date().toISOString().slice(0, 10) })}>Als „filialabhängig“ markieren</button>

@@ -7,7 +7,7 @@ import { AllergenDisclaimer, ArtikelAllergene, NaehrwertTabelleArtikel } from '.
 import { DiaetBadges, Hinweis, Leer, Schaerfe, Seitenkopf, VerfuegbarkeitBadge } from '../components/ui'
 import { useApp } from '../context/AppContext'
 import { useKatalog } from '../context/DatenContext'
-import { GESCHMACK_ACHSEN, KATEGORIE_LABEL, LEERE_KONFIG, PRODUKTART_LABEL, VERFUEGBARKEIT_LABEL, type Artikel, type Kategorie } from '../data/typen'
+import { GESCHMACK_ACHSEN, LEERE_KONFIG, PRODUKTART_LABEL, VERFUEGBARKEIT_LABEL, type Artikel } from '../data/typen'
 import { euro } from '../lib/berechnung'
 import { pruefeArtikel } from '../lib/filter'
 import { signatureKonfig } from '../lib/quellenAuswahl'
@@ -29,7 +29,6 @@ export const BEGRIFFE: { begriff: string; erklaerung: string }[] = [
   { begriff: 'Sub of the Day', erklaerung: 'Tagesangebote gibt es in manchen Filialen. Ob und welche, ist filialabhängig – in dieser App nicht abgebildet.' },
 ]
 
-const KATS: (Kategorie | 'alle' | 'begriffe')[] = ['alle', 'signature', 'hauptzutat', 'brot', 'kaese', 'gemuese', 'sauce', 'gewuerz', 'extra', 'snack', 'cookie', 'getraenk', 'begriffe']
 
 function preisText(a: Artikel): string | null {
   if (a.preise) {
@@ -40,13 +39,14 @@ function preisText(a: Artikel): string | null {
       p.wrap?.wert != null ? `Wrap ca. ${euro(p.wrap.wert)}` : null,
       p.salat?.wert != null ? `Salat ca. ${euro(p.salat.wert)}` : null,
     ].filter(Boolean)
-    return teile.length ? teile.join(' · ') : null
+    const h = [p.sub15?.hinweis, p.sub30?.hinweis].filter(Boolean).join(' ')
+    return teile.length ? teile.join(' · ') + (h ? ` – ${h}` : '') : null
   }
   if (a.aufpreis) {
     if (a.aufpreis.p15 === null && a.aufpreis.p30 === null) return 'Aufpreis unbekannt'
     return `Aufpreis ca. ${euro(a.aufpreis.p15)} (15 cm) / ${euro(a.aufpreis.p30)} (30 cm)`
   }
-  if (a.preis) return a.preis.wert === null ? 'Preis unbekannt' : `ca. ${euro(a.preis.wert)}`
+  if (a.preis) return a.preis.wert === null ? 'Preis unbekannt' : `ca. ${euro(a.preis.wert)}${a.preis.spanne ? ` (beobachtete Spanne ${euro(a.preis.spanne.min)}–${euro(a.preis.spanne.max)})` : ''}`
   if (['brot', 'kaese', 'gemuese', 'sauce', 'gewuerz'].includes(a.kategorie)) return 'Im Preis des Subs enthalten'
   return null
 }
@@ -55,16 +55,21 @@ export default function Entdecken() {
   const kat = useKatalog()
   const { einschraenkungen } = useApp()
   const [suche, setSuche] = useState('')
-  const [filter, setFilter] = useState<(typeof KATS)[number]>('alle')
+  const [filter, setFilter] = useState<string>('alle')
+  // Kategorien aus dem Datenbestand (umbenennbar, sortierbar, ausblendbar; eigene Kategorien nur, wenn sie Artikel haben)
+  const tabs = useMemo(() => {
+    const k = kat.kategorien().filter((x) => x.aktiv && (x.system || kat.daten.artikel.some((a) => a.aktiv && a.eigeneKategorie === x.id)))
+    return ['alle', ...k.map((x) => x.id), 'begriffe']
+  }, [kat])
 
   const alle = useMemo(
-    () => kat.daten.artikel.filter((a) => a.aktiv && a.gruppe !== 'Bestandteil' && !a.id.startsWith('zutat-')),
+    () => kat.daten.artikel.filter((a) => a.aktiv && a.gruppe !== 'Bestandteil' && !a.id.startsWith('zutat-') && kat.kategorieAktiv(a.kategorie)),
     [kat],
   )
   const q = suche.trim().toLowerCase()
   const treffer = alle.filter(
     (a) =>
-      (filter === 'alle' || a.kategorie === filter) &&
+      (filter === 'alle' || a.kategorie === filter || a.eigeneKategorie === filter) &&
       (!q || [a.name, a.beschreibung, a.geschmack, a.gruppe ?? '', a.vergleich].join(' ').toLowerCase().includes(q)),
   )
   const begriffe = BEGRIFFE.filter((b) => !q || (b.begriff + b.erklaerung).toLowerCase().includes(q))
@@ -77,10 +82,10 @@ export default function Entdecken() {
         <input type="search" value={suche} onChange={(e) => setSuche(e.target.value)} placeholder="Suchen, z. B. „Teriyaki“, „scharf“, „Footlong“ …" className="eingabe pl-10" aria-label="Lexikon durchsuchen" />
       </div>
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="tablist" aria-label="Kategorien">
-        {KATS.map((k) => (
+        {tabs.map((k) => (
           <button key={k} type="button" role="tab" aria-selected={filter === k} onClick={() => setFilter(k)}
             className={`btn min-h-9 shrink-0 whitespace-nowrap px-3 py-1.5 text-sm ${filter === k ? 'bg-gruen-600 text-white' : 'bg-white ring-1 ring-stone-200'}`}>
-            {k === 'alle' ? 'Alle' : k === 'begriffe' ? 'Begriffe' : KATEGORIE_LABEL[k]}
+            {k === 'alle' ? 'Alle' : k === 'begriffe' ? 'Begriffe' : kat.label(k)}
           </button>
         ))}
       </div>
@@ -112,13 +117,13 @@ export default function Entdecken() {
                 return (
                   <li key={a.id}>
                     <Link to={`/entdecken/${a.id}`} className="karte flex h-full items-center gap-3 p-3 transition hover:ring-2 hover:ring-gruen-300">
-                      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-creme"><ZutatBild dekorativ artikel={a} className="h-12 w-12" /></span>
+                      <span className="grid h-16 w-16 sm:h-20 sm:w-20 shrink-0 place-items-center rounded-xl bg-creme"><ZutatBild dekorativ artikel={a} className="h-14 w-14 sm:h-[72px] sm:w-[72px]" /></span>
                       <span className="min-w-0 flex-1">
                         <span className="flex flex-wrap items-center gap-1">
                           <span className="font-extrabold leading-tight">{a.name}</span>
                           <VerfuegbarkeitBadge a={a} />
                         </span>
-                        <span className="block text-xs text-stone-500">{KATEGORIE_LABEL[a.kategorie]}{a.gruppe ? ` · ${a.gruppe}` : ''}</span>
+                        <span className="block text-xs text-stone-500">{kat.label(a.eigeneKategorie && kat.kategorieAktiv(a.eigeneKategorie) ? a.eigeneKategorie : a.kategorie)}{a.gruppe ? ` · ${a.gruppe}` : ''}</span>
                         <span className="line-clamp-1 text-sm text-stone-600">{a.geschmack}</span>
                         {!e.geeignet && <span className="text-xs font-semibold text-red-700">Passt nicht zu deinem Profil</span>}
                         {e.geeignet && e.warnungen.length > 0 && <span className="text-xs font-semibold text-amber-700">Hinweis zu deinem Profil</span>}
@@ -159,7 +164,7 @@ export function ArtikelDetail() {
 
   return (
     <div className="space-y-4">
-      <Seitenkopf titel={a.name} untertitel={`${KATEGORIE_LABEL[a.kategorie]}${a.gruppe ? ` · ${a.gruppe}` : ''}`} zurueck />
+      <Seitenkopf titel={a.name} untertitel={`${kat.label(a.kategorie)}${a.gruppe ? ` · ${a.gruppe}` : ''}`} zurueck />
       <div className="grid gap-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
         <div className="space-y-3">
           <div className="karte grid place-items-center bg-creme p-6">
@@ -190,6 +195,11 @@ export function ArtikelDetail() {
               <dt className="font-bold">Verfügbarkeit</dt><dd>{VERFUEGBARKEIT_LABEL[a.verfuegbarkeit]}</dd>
             </dl>
             {a.hinweis && <Hinweis>{a.hinweis}</Hinweis>}
+            {a.pruefung && (
+              <Hinweis titel={`Sortimentsprüfung vom ${datumDe(a.pruefung.datum)}`}>
+                {a.pruefung.ergebnis} <span className="text-stone-500">Quelle: {a.pruefung.quelle}</span>
+              </Hinweis>
+            )}
             <p className="text-xs text-stone-500">Geschmack, Konsistenz und Vergleich sind subjektive Einschätzungen dieser App, keine Herstellerangaben. Preise sind geschätzte Richtwerte und können je nach Filiale abweichen.</p>
           </section>
 

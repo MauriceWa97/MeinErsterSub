@@ -17,6 +17,10 @@ Stand: 10.12.2026 · Alle Phasen wurden in einem Durchgang selbstständig bearbe
 | 11 Verwaltung | lokale Verwaltung (nur im lokalen Build), CRUD, Preise, Bilder, Validierung, Import/Export mit Änderungsvergleich, Sortimentsprüfung | erledigt |
 | 12 Qualität | Unit- und E2E-Tests, 4 Bildschirmgrößen, Sicherheitsprüfung Import, Doku, Windows-Paket, Hosting vorbereitet | erledigt (WebKit/Edge nur vorbereitet) |
 
+## Version 1.1
+
+Phasen und Begründungen: [VERBESSERUNGSPLAN-V1.1.md](VERBESSERUNGSPLAN-V1.1.md); Ergebnis: [AENDERUNGSPROTOKOLL-V1.1.md](AENDERUNGSPROTOKOLL-V1.1.md). Entscheidung 10.12.2026: Aufwand begrenzen, vorhandene SVGs verbessern statt neues Grafiksystem, keine Fotos.
+
 ## Wichtige Entscheidungen
 
 1. **Single-File-Build** (vite-plugin-singlefile): Die App ist eine einzige HTML-Datei. Dadurch startet die Windows-Version per Doppelklick ohne Server, und das Hosting ist trivial.

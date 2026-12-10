@@ -13,6 +13,7 @@ Recherche: **10.12.2026** · Datenstand der App: **10.12.2026** · Währung: Eur
 | preise-subwaypreise-2026-05 | subwaypreise.de | Drittanbieter | 05/2026 | Preisrichtwerte Hauptprodukte |
 | preise-essenspreise-2026-10 | essenspreise.de | Drittanbieter | 10/2026 | Preisrichtwerte Extras, Cookies, Getränke, Menü |
 | eigene-einschaetzung | eigene Einschätzung | eigen | 12/2026 | Geschmack, Konsistenz, Vergleiche, Schärfe, Geschmacksprofil, einzelne Preise |
+| preise-fastfoodsmenu-2026-08 | fastfoodsmenu.de (v1.1) | Drittanbieter | 08/2026 | zweite Preisquelle für Snacks, Cookies, Getränke → Preisspannen |
 
 Rohdaten der Recherche (PDFs und Textauszüge) liegen in den Projektdateien unter `mein-erster-sub-recherche/`.
 
@@ -24,7 +25,11 @@ Rohdaten der Recherche (PDFs und Textauszüge) liegen in den Projektdateien unte
 - **Preise:** Subway veröffentlicht ohne Filialauswahl keine Preise. Die App verwendet geschätzte Richtwerte aus zwei Drittanbieter-Übersichten und eigene Ableitungen. Widersprüche werden konservativ aufgelöst und überall als Richtwert gekennzeichnet. Preise sind in der Verwaltung anpassbar.
 - **Keine Produkte aus anderen Ländern:** Aufgenommen wurde nur, was auf deutschen Subway-Quellen erscheint. After-Dark-Produkte (Footlong Pizza, Mac & Cheese, Loaded Waffle Fries) sind in den PDFs enthalten, wurden aber nicht aufgenommen, da sie nur in einzelnen Filialen abends erhältlich sind (Ausnahme: Baked Potato, als „Nicht in jeder Filiale“).
 
-## Umfang
+## Umfang (v1.1)
+
+122 Datensätze (117 sichtbar + 5 interne Bestandteile): 21 Hauptzutaten-Einträge, 9 Signature, 9 Brote/Wrap, 6 Käse, 13 Gemüse, 14 Soßen, 2 Gewürze, 6 Extras, 11 Snacks, 15 Cookies, 16 Getränke (Kategoriezählung inkl. Bestandteile). Neu: Sauce Dip, Cookie-Pack 6er/12er. Verfügbarkeit: 91 regulär, 13 filialabhängig, 7 saisonal, 6 neu, 5 möglicherweise eingestellt. 23 eigene Kombinationen, 11 Kategorien, 8 Quellen.
+
+## Umfang (v1.0)
 
 119 Datensätze, davon 114 sichtbare Produkte/Zutaten: 18 Hauptzutaten, 9 Signature-Produkte, 8 Brote/Wrap, 6 Käse, 13 Gemüse/Toppings, 14 Soßen, 2 Gewürze, 5 Extras, 10 Snacks, 13 Cookies, 16 Getränke (+ 5 interne Bestandteile wie Salami-Portion, Kartoffel, Butter).
 Verfügbarkeit: 89 regulär, 15 filialabhängig, 9 saisonal, 1 neu.
