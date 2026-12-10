@@ -155,6 +155,21 @@ async function main() {
     console.log(`  Nährwert-Seite        ${bericht.naehrwertSeite.fehler}`)
   }
   await writeFile(ziel, JSON.stringify(bericht, null, 2), 'utf8')
+  // Kurzübersicht für GitHub Actions (nur wenn dort ausgeführt)
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    const { appendFile } = await import('node:fs/promises')
+    const zeilen = bericht.seiten.map((s) => `| ${s.titel ?? s.id} | ${s.ok ? `${s.produkte.length} Produkte` : `⚠ technischer Fehler: ${s.fehler}`} |`)
+    await appendFile(process.env.GITHUB_STEP_SUMMARY, [
+      '## Sortimentsprüfung',
+      '',
+      '| Seite | Ergebnis |', '|---|---|', ...zeilen,
+      '',
+      `Nährwert-Seite: ${bericht.naehrwertSeite?.ok ? `${bericht.naehrwertSeite.pdfs.length} PDF-Links` : `⚠ ${bericht.naehrwertSeite?.fehler}`}`,
+      '',
+      'Technische Fehler sind keine Sortimentsänderungen. Bericht (Artefakt „sortimentsbericht“) herunterladen und in der lokalen Verwaltung → Sortimentsprüfung importieren. Es wird nichts automatisch übernommen.',
+      '',
+    ].join('\n'))
+  }
   console.log(`\nBericht gespeichert: ${ziel}`)
   console.log('Nächster Schritt: Verwaltungsbereich öffnen → „Sortimentsprüfung“ → Bericht importieren.')
 }

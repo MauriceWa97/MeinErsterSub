@@ -206,8 +206,8 @@ export function absicht(text: string, p: Phase, k: SubKonfig, opts: Option[], ka
 /** Freitext → Options-IDs (einfache Schlüsselwort-Erkennung) */
 export function erkenne(text: string, p: Phase, opts: Option[]): string[] | 'hilfe' | 'empfehlung' | 'nochmal' | 'fertig' | null {
   const t = norm(text)
-  if (/(was heisst|was ist|erklar|hilfe|\?$|versteh)/.test(t) && !opts.some((o) => t.includes(norm(o.label)))) return 'hilfe'
   if (/(empfehl|was nehm|tipp|vorschlag)/.test(t)) return 'empfehlung'
+  if (/(was heisst|was ist|erklar|hilfe|\?$|versteh)/.test(t) && !opts.some((o) => t.includes(norm(o.label)))) return 'hilfe'
   if (/(nochmal|wie bitte|bitte\?|wiederhol)/.test(t)) return 'nochmal'
   if (MULTI.includes(p) && /^(fertig|das wars|das war.?s|reicht|genug)/.test(t)) return 'fertig'
   if (p === 'gemuese' && /alles/.test(t)) {
