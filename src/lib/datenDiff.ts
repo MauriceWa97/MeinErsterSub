@@ -12,6 +12,9 @@ export interface DatenDiff {
   geaendert: { id: string; name: string; felder: FeldAenderung[] }[]
   quellen: FeldAenderung[]
   menue: FeldAenderung[]
+  /** v1.1: geänderte Kategorien bzw. Kombinationen (Anzahl Einträge) */
+  kategorien: number
+  kombinationen: number
   anzahlAenderungen: number
 }
 
@@ -47,7 +50,7 @@ export function vergleicheArtikel(a: Artikel, b: Artikel): FeldAenderung[] {
 export function vergleicheDaten(alt: Datenbestand, neu: Datenbestand): DatenDiff {
   const am = new Map(alt.artikel.map((a) => [a.id, a]))
   const nm = new Map(neu.artikel.map((a) => [a.id, a]))
-  const d: DatenDiff = { neu: [], entfernt: [], geaendert: [], quellen: [], menue: [], anzahlAenderungen: 0 }
+  const d: DatenDiff = { neu: [], entfernt: [], geaendert: [], quellen: [], menue: [], kategorien: 0, kombinationen: 0, anzahlAenderungen: 0 }
   for (const a of neu.artikel) {
     const vorher = am.get(a.id)
     if (!vorher) d.neu.push(a)
@@ -65,6 +68,16 @@ export function vergleicheDaten(alt: Datenbestand, neu: Datenbestand): DatenDiff
   const mn = flach(neu.menue)
   for (const f of new Set([...Object.keys(ma), ...Object.keys(mn)])) if (JSON.stringify(ma[f]) !== JSON.stringify(mn[f])) d.menue.push({ feld: f, alt: kurz(ma[f]), neu: kurz(mn[f]) })
 
-  d.anzahlAenderungen = d.neu.length + d.entfernt.length + d.geaendert.length + d.quellen.length + d.menue.length
+  const zaehle = <T extends { id: string }>(a: T[] = [], b: T[] = []) => {
+    const ma = new Map(a.map((x) => [x.id, JSON.stringify(x)]))
+    const mb = new Map(b.map((x) => [x.id, JSON.stringify(x)]))
+    let n = 0
+    for (const [id, j] of mb) if (ma.get(id) !== j) n++
+    for (const id of ma.keys()) if (!mb.has(id)) n++
+    return n
+  }
+  d.kategorien = zaehle(alt.kategorien, neu.kategorien)
+  d.kombinationen = zaehle(alt.kombinationen, neu.kombinationen)
+  d.anzahlAenderungen = d.neu.length + d.entfernt.length + d.geaendert.length + d.quellen.length + d.menue.length + d.kategorien + d.kombinationen
   return d
 }

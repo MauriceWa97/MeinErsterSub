@@ -9,3 +9,4 @@ playwright-report
 berichte/
 sortimentsbericht-*.json
 !tests/fixtures/sortimentsbericht-*.json
+daten-sicherungen/

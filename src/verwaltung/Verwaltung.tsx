@@ -11,12 +11,16 @@ import { datumDe } from '../lib/text'
 import { KATEGORIEN, leseJsonDatei, validiereDatenbestand, type ValidierungsErgebnis } from '../lib/validierung'
 import { ArtikelEditor, neuerArtikel } from './ArtikelEditor'
 import { Abschnitt, AuswahlFeld, TextFeld, ZahlFeld } from './felder'
+import { KategorienTab, KombinationenTab, QualitaetTab } from './KategorienKombis'
 import { Sortiment } from './Sortiment'
 
-type Tab = 'uebersicht' | 'artikel' | 'preise' | 'quellen' | 'daten' | 'sortiment'
+type Tab = 'uebersicht' | 'artikel' | 'kategorien' | 'kombinationen' | 'qualitaet' | 'preise' | 'quellen' | 'daten' | 'sortiment'
 const TABS: [Tab, string][] = [
   ['uebersicht', 'Übersicht'],
   ['artikel', 'Produkte & Zutaten'],
+  ['kategorien', 'Kategorien'],
+  ['kombinationen', 'Kombinationen'],
+  ['qualitaet', 'Datenqualität'],
   ['preise', 'Preise'],
   ['quellen', 'Quellen'],
   ['daten', 'Import / Export'],
@@ -47,6 +51,8 @@ function DiffAnzeige({ diff }: { diff: DatenDiff }) {
           </ul>
         </details>
       )}
+      {diff.kategorien > 0 && <p><b>Kategorien geändert:</b> {diff.kategorien}</p>}
+      {diff.kombinationen > 0 && <p><b>Kombinationen geändert:</b> {diff.kombinationen}</p>}
       {diff.quellen.length > 0 && <p><b>Quellen geändert:</b> {diff.quellen.length} Felder</p>}
       {diff.menue.length > 0 && <p><b>Menü-Regel geändert:</b> {diff.menue.map((m) => `${m.feld}: ${m.alt} → ${m.neu}`).join('; ')}</p>}
     </div>
@@ -143,6 +149,11 @@ export default function Verwaltung() {
             <div className="karte p-4"><p className="text-sm text-stone-500">Quellen</p><p className="text-2xl font-black">{entwurf.quellen.length}</p></div>
             <div className="karte p-4"><p className="text-sm text-stone-500">Datenstand</p><p className="text-2xl font-black">{datumDe(entwurf.stand)}</p></div>
           </div>
+          {lokalGeaendert && aktuell.version < STANDARD_DATEN.version && (
+            <Hinweis art="warnung" titel="Lokaler Datenbestand ist älter als die App">
+              Die App bringt eine neuere Datenversion mit (Stand {datumDe(STANDARD_DATEN.stand)}). Deine lokalen Änderungen überdecken diese. Tipp: Datenbestand exportieren (Sicherung), dann unter „Import / Export“ den ursprünglichen Bestand wiederherstellen und die eigenen Änderungen erneut eintragen.
+            </Hinweis>
+          )}
           {ungespeichert && <Abschnitt titel="Änderungen im Entwurf (gegenüber aktivem Bestand)"><DiffAnzeige diff={diff} /></Abschnitt>}
           <Hinweis titel="Ablauf für Aktualisierungen">
             <p>1. Hier Produkte, Preise, Nährwerte usw. bearbeiten (Entwurf).</p>
@@ -182,6 +193,16 @@ export default function Verwaltung() {
           </ul>
           <p className="text-xs text-stone-500">Artikel werden nicht gelöscht, sondern deaktiviert – so bleiben Favoriten und Historie lesbar.</p>
         </div>
+      )}
+
+      {tab === 'kategorien' && <KategorienTab entwurf={entwurf} setEntwurf={setEntwurf} />}
+      {tab === 'kombinationen' && <KombinationenTab entwurf={entwurf} setEntwurf={setEntwurf} />}
+      {tab === 'qualitaet' && (
+        <QualitaetTab entwurf={entwurf} onOeffnen={(id) => {
+          const a = entwurf.artikel.find((x) => x.id === id)
+          if (a) setBearbeiten({ artikel: a, neu: false })
+          else setTab('kombinationen')
+        }} />
       )}
 
       {tab === 'preise' && <PreisTabelle entwurf={entwurf} setEntwurf={setEntwurf} />}

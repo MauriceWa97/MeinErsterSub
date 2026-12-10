@@ -1,7 +1,10 @@
-import { ImagePlus, Trash2 } from 'lucide-react'
+import { ImagePlus, RotateCcw, Trash2 } from 'lucide-react'
 import { useState } from 'react'
 import { ZutatBild } from '../components/illustration/ZutatBild'
 import { Hinweis } from '../components/ui'
+import { STANDARD_DATEN } from '../data/standard'
+import { Katalog } from '../lib/katalog'
+import { nichtVerfuegbar, RezeptEditor } from './RezeptEditor'
 import {
   ALLERGEN_LABEL,
   ALLERGENE,
@@ -85,6 +88,8 @@ export function ArtikelEditor({ start, daten, istNeu, onSpeichern, onAbbrechen }
   const [passtKat, setPasstKat] = useState<Kategorie>('sauce')
   const set = <K extends keyof Artikel>(k: K, v: Artikel[K]) => setA((x) => ({ ...x, [k]: v }))
   const nw = a.naehrwerte
+  const eigeneKats = new Katalog(daten).kategorien().filter((k) => !k.system)
+  const original = STANDARD_DATEN.artikel.find((x) => x.id === start.id)
 
   const speichern = () => {
     const andere = daten.artikel.filter((x) => x.id !== start.id || istNeu)
@@ -125,6 +130,9 @@ export function ArtikelEditor({ start, daten, istNeu, onSpeichern, onAbbrechen }
           <TextFeld label="Sortimentsprüfung: Quelle" wert={a.pruefung?.quelle ?? ''} onChange={(v) => set('pruefung', { datum: a.pruefung?.datum ?? '', ergebnis: a.pruefung?.ergebnis ?? '', quelle: v })} max={300} />
           <TextFeld className="sm:col-span-2" label="Sortimentsprüfung: Ergebnis" wert={a.pruefung?.ergebnis ?? ''} onChange={(v) => set('pruefung', { datum: a.pruefung?.datum ?? '', ergebnis: v, quelle: a.pruefung?.quelle ?? '' })} hilfe="Wird im Lexikon beim Produkt angezeigt, z. B. „Möglicherweise eingestellt: nicht mehr auf der Speisekarte“." max={600} />
         </div>
+        {eigeneKats.length > 0 && (
+          <AuswahlFeld label="Eigene Kategorie (nur Lexikon)" wert={a.eigeneKategorie ?? ''} optionen={[['', '– keine –'] as const, ...eigeneKats.map((k) => [k.id, k.label] as const)]} onChange={(v) => set('eigeneKategorie', v || undefined)} />
+        )}
         {istHaupt && (
           <Feld label="Erhältlich als">
             <div className="flex flex-wrap gap-3">
@@ -233,12 +241,24 @@ export function ArtikelEditor({ start, daten, istNeu, onSpeichern, onAbbrechen }
                 }} />
               </label>
               {a.bild.dataUrl && <button type="button" className="btn-leise" onClick={() => set('bild', { ...a.bild, dataUrl: undefined })}><Trash2 className="h-4 w-4" />Eigenes Bild entfernen</button>}
+              {original && JSON.stringify(original.bild) !== JSON.stringify(a.bild) && (
+                <button type="button" className="btn-leise" onClick={() => set('bild', structuredClone(original.bild))}><RotateCcw className="h-4 w-4" />Originalbild wiederherstellen</button>
+              )}
             </div>
+            {a.bild.dataUrl && <p className="text-xs text-stone-600">Eigenes Bild: {a.bild.dataUrl.slice(5, a.bild.dataUrl.indexOf(';'))}, ca. {Math.round((a.bild.dataUrl.length * 0.75) / 1024)} KB (max. {Math.round(MAX_BILD_BYTES / 1024)} KB).</p>}
             {bildFehler && <p className="text-sm font-semibold text-red-700">{bildFehler}</p>}
             <p className="text-xs text-stone-500">Nur Bilder verwenden, an denen du die Nutzungsrechte hast (z. B. eigene Fotos). Keine Produktfotos von Subway oder Dritten. Das Bild wird verkleinert (max. 360 px) und im Datenbestand gespeichert.</p>
           </div>
         </div>
       </Abschnitt>
+
+      {a.kategorie === 'signature' && (
+        <Abschnitt titel="Rezept (Zutaten & Größe)">
+          <p className="text-sm text-stone-600">Damit kann das Signature-Produkt im Konfigurator übernommen und angepasst werden.</p>
+          <RezeptEditor wert={a.rezept ?? { produktart: 'sub', groesse: 15 }} daten={daten} onChange={(k) => set('rezept', k)} />
+          {a.rezept && nichtVerfuegbar(a.rezept, daten).length > 0 && <Hinweis art="warnung">Nicht sicher verfügbar: {nichtVerfuegbar(a.rezept, daten).map((x) => x.name).join(', ')}</Hinweis>}
+        </Abschnitt>
+      )}
 
       <Abschnitt titel="Kombinationsempfehlungen („passt gut zu“)">
         <div className="flex flex-wrap gap-1.5">

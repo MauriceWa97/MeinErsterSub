@@ -1,5 +1,5 @@
 import { KOMBINATIONEN } from '../data/kombinationen'
-import { ABSCHALTBARE_KATEGORIEN, KATEGORIE_LABEL, type Artikel, type Datenbestand, type Kategorie, type KategorieDef, type Kombination } from '../data/typen'
+import { ABSCHALTBARE_KATEGORIEN, KATEGORIE_LABEL, type Artikel, type Datenbestand, type Kategorie, type KategorieDef, type Kombination, UNSICHER_VERFUEGBAR } from '../data/typen'
 
 /** Standard-Reihenfolge der System-Kategorien (wie im Lexikon v1.0) */
 export const SYSTEM_KATEGORIEN: Kategorie[] = ['signature', 'hauptzutat', 'brot', 'kaese', 'gemuese', 'sauce', 'gewuerz', 'extra', 'snack', 'cookie', 'getraenk']
@@ -60,7 +60,17 @@ export class Katalog {
   /** Eigene Kombinationsempfehlungen (aus dem Datenbestand, sonst die mitgelieferten) */
   kombinationen(inklInaktiv = false): Kombination[] {
     const alle = this.daten.kombinationen ?? KOMBINATIONEN
-    return inklInaktiv ? alle : alle.filter((k) => k.aktiv !== false)
+    return inklInaktiv ? alle : alle.filter((k) => k.aktiv !== false && this.kombiVerfuegbar(k))
+  }
+
+  /** Automatische Verfügbarkeitsprüfung: alle Zutaten aktiv und sicher erhältlich? */
+  kombiVerfuegbar(k: Kombination): boolean {
+    const c = k.konfig
+    const ids = [c.brotId, c.hauptzutatId, ...c.kaeseIds, ...c.gemueseIds, ...c.saucenIds, ...c.gewuerzIds, ...c.extraIds].filter((x): x is string => Boolean(x))
+    return ids.every((id) => {
+      const a = this.map.get(id)
+      return a !== undefined && a.aktiv && a.verfuegbarkeit !== 'nicht_mehr' && !UNSICHER_VERFUEGBAR.includes(a.verfuegbarkeit) && this.kategorieAktiv(a.kategorie)
+    })
   }
 
   quelle(id: string) {
