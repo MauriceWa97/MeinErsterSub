@@ -1,6 +1,8 @@
 # Bereitstellung
 
-Es wurde **nichts veröffentlicht** und kein Repository angelegt. Alles ist vorbereitet; die folgenden Schritte brauchen deine Konten bzw. deine Freigabe.
+**Stand v1.1 (10.12.2026):** Version 1.0.0 ist live unter https://mauricewa97.github.io/MeinErsterSub/ (Repository `MauriceWa97/MeinErsterSub`, GitHub Pages über Actions; jeder Push auf `main` veröffentlicht). Version 1.1.0 liegt auf dem Branch `entwicklung/v1.1.0` und wird **erst nach Freigabe** nach `main` übernommen – Ablauf siehe [RELEASE-CHECKLISTE-V1.1.md](RELEASE-CHECKLISTE-V1.1.md).
+
+Die folgenden Abschnitte beschreiben die Bereitstellung allgemein (Stand v1.0).
 
 ## A) Lokale Windows-Version (fertig)
 

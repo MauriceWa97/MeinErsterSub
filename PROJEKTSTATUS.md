@@ -1,6 +1,17 @@
 # Projektstatus
 
-**Version 1.0.0 – Stand 10.12.2026** · Status: funktionsfähig, getestet (Chrome), nicht veröffentlicht.
+**Version 1.1.0 – Stand 10.12.2026** · Status: auf Branch `entwicklung/v1.1.0` fertig und getestet (Chrome: 81 Unit-, 108 Browser-Tests bestanden), **noch nicht veröffentlicht** – wartet auf Freigabe. Live ist weiterhin 1.0.0.
+
+## Neu in 1.1.0 (Details: AENDERUNGSPROTOKOLL-V1.1.md)
+- Detailliertere Illustrationen für Brot, Hauptzutaten, Soßen; Sub-Aufbau mit Kruste, Toast-Farbe, Lineal.
+- Startseite mit 3 Hauptwegen; Konfigurator mit „Schritt X von Y“ und Auswahlübersicht; verständlichere Texte.
+- 7 Sortimentsbefunde einzeln entschieden; neue Stufen „möglicherweise eingestellt“ / „unklar“; 3 neue Produkte (122 Artikel).
+- Preisspannen nur bei abweichenden Quellen; Simulator versteht Anfängersätze; neue Urkunde; Teilen auf dem iPhone.
+- Verwaltung: Kategorien, Kombinationen, Signature-Rezepte, Originalbild, Datenqualität, Übernahme-Skript.
+- Sortimentsprüfung trennt technische Fehler von Befunden, erkennt Umbenennungen.
+- Safe Areas, Kontrast (Lighthouse Barrierefreiheit 100).
+
+## Stand 1.0.0
 
 ## Fertiggestellt
 - Startseite mit 10 gruppierten Bereichen; Navigation oben (PC) und unten (Smartphone).
@@ -13,9 +24,9 @@
 - Windows-Paket mit Batch-Start; GitHub-Pages-Workflow vorbereitet; 12 Dokumente.
 
 ## Offen / bewusst nicht umgesetzt
-- Veröffentlichung online (wartet auf deine Freigabe/Konten, siehe BEREITSTELLUNG.md).
+- ~~Veröffentlichung online~~ → 1.0.0 seit 10.12.2026 live; 1.1.0 wartet auf Freigabe.
 - Tests in Safari/WebKit, Edge, Firefox und auf echten Geräten (vorbereitet).
-- Verwaltung: neue *Kategorien* anlegen (Kategorien sind fest), Signature-Rezepturen und die 22 Kombinationsvorschläge bearbeiten (liegen im Code: `src/data/kombinationen.ts`, `scripts/gen_daten.py`).
+- ~~Verwaltung: Kategorien, Signature-Rezepte, Kombinationen~~ → in 1.1 umgesetzt.
 - Echte Produktfotos: bewusst durch eigene Illustrationen ersetzt (Nutzungsrechte). Eigene Fotos können in der Verwaltung hinterlegt werden.
 - Offizielle Preise: nicht verfügbar, nur Richtwerte.
 
