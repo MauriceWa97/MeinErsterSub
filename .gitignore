@@ -8,3 +8,4 @@ playwright-report
 .DS_Store
 berichte/
 sortimentsbericht-*.json
+!tests/fixtures/sortimentsbericht-*.json

@@ -1,0 +1,682 @@
+{
+  "format": "mein-erster-sub/sortimentsbericht",
+  "version": 1,
+  "erstellt": "2026-12-10T19:27:00.336Z",
+  "seiten": [
+    {
+      "kategorieId": "934",
+      "titel": "Subs",
+      "url": "https://www.subway.com/de-de/menu/category/934",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Pulled Chicken Breast Baked Potato",
+          "beschreibung": "Baked Potato nach deiner Kreation. Mit Butter, einer doppelten Portion Käse, Rotisserie-style Chicken, frischen Gemüse und bis zu zwei Saucen, die du magst!",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Teriyaki",
+          "beschreibung": "Create your own Chicken Teriyaki Sub: würzige Hähnchenbruststreifen in Teriyaki-Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Fajita",
+          "beschreibung": "Create your own Chicken Fajita Sub: mexikanisch gewürzten Hähnchenbruststreifen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Rotisserie-Style Chicken",
+          "beschreibung": "Create your own Rotisserie-Style Chicken Sub: zarten Hähnchenbruststücken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Tandoori",
+          "beschreibung": "Create your own Chicken Tandoori Sub: zarte Hähnchenbruststreifen mariniert mit indischen Gewürzen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Smoky Beast",
+          "beschreibung": "Unsere Empfehlung: Rotisserie-Style Chicken Panini mit Bacon, doppelt Scheibenkäse und Frischkäse, dazu rote Paprika, rote Zwiebeln und BBQ Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Fiesta Fajita",
+          "beschreibung": "Unsere Empfehlung: Chicken Fajita Sub mit doppelt Scheibenkäse, Guacamole und Doritos Nacho Cheese, dazu Salat, rote Paprika, rote Zwiebeln, Mais und Chipotle Southwest Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Furious Chicken",
+          "beschreibung": "Unsere Empfehlung: Rotisserie-Style Chicken Sub mit Waffle Fries und doppelt Scheibenkäse, dazu Salat, Gurke, rote Paprika, rote Zwiebeln, Jalapenos mit Garlic & Herb Sauce und X-spicy Chipotle Southwest.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Nacho Chicken Classic",
+          "beschreibung": "Create your own Nacho Chicken Sub: Nacho Chicken Bites mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chick'n'Garlic",
+          "beschreibung": "Unsere Empfehlung: Rotisserie-Style Chicken Panini mit dreifach Scheibenkäse, dazu Onions und rote Paprika und Garlic & Herb.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Tasty Tandoori",
+          "beschreibung": "Unsere Empfehlung: Chicken Tandoori Sub mit doppelt Scheibenkäse, dazu Salat, Paprika und rote Zwiebeln mit Garlic & Herb und Sweet Onion Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Dölicious Chicken",
+          "beschreibung": "Mit einer doppelten Portion Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Döner Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Tuna",
+          "beschreibung": "Create your own Tuna Sub: Thunfischcreme mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Tuna"
+        },
+        {
+          "name": "Beef Chili Baked Potato",
+          "beschreibung": "Unsere neue Baked Potato nach deiner Kreation mit Butter, einer doppelten Portion Käse, Beef Chili, frischem Gemüse und bis zu zwei Saucen deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Beef Chilli",
+          "beschreibung": "Unser neues Sub mit Beef Chilli, serviert mit deinem Lieblingsbrot, Käse, frischem Gemüse und Sauce.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Ham",
+          "beschreibung": "Create your own Ham Sub: Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Italian B.M.T.®",
+          "beschreibung": "Create your own Italian B.M.T.® Sub: feine Scheiben Salami, Peperonisalami und Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Philly Beef & Cheese",
+          "beschreibung": "Create your own Philly Beef & Cheese Sub: zarte, saftige Rinder-Streifen mit grüner Paprika** mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Salami",
+          "beschreibung": "Create your own Salami Sub: Salami mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "BBQ Rib",
+          "beschreibung": "Create your own BBQ Rib Sub: BBQ Rib Patty in BBQ Sauce mariniert* mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "The Philly Boss",
+          "beschreibung": "Unsere Empfehlung: Philly Beef Sub mit doppelt Cheddarkäse, dazu Rucola, Tomaten, rote Paprika, rote Zwiebeln und Chipotle Southwest Sauce.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Philly Supreme",
+          "beschreibung": "Unsere Empfehlung: Philly Beef Panini mit dreifach Scheibenkäse, dazu rote Paprika und rote Zwiebeln mit Chipotle Southwest Sauce.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Beef Texicana",
+          "beschreibung": "Unsere Empfehlung: Philly Beef Sub mit Cheddar- und Scheibenkäse auf Italian Weißbrot, dazu Salat, Tomaten, Paprika, rote Zwiebeln und Jalapenos mit Chipotle Southwest und BBQ Sauce.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Veggie Delite®",
+          "beschreibung": "Create your own Veggie Delite® Sub: frisches, knackiges Gemüse mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Spicy Vegan Patty",
+          "beschreibung": "Create your own Spicy Vegan Patty Sub: würziges Patty aus 100% natürlichen Zutaten mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Chicken Teriyaki",
+          "beschreibung": "Create your own Plant-based Chicken Teriyaki Sub: vegane Soja-Streifen in würziger, veganer Teriyaki Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Dölicious Chicken (V)",
+          "beschreibung": "Mit einer doppelten Portion Plant-based Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Garlic & Herb Sauce.",
+          "gruppe": "Veggie"
+        }
+      ]
+    },
+    {
+      "kategorieId": "840",
+      "titel": "Wraps",
+      "url": "https://www.subway.com/de-de/menu/category/840",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Rotisserie-Style Chicken",
+          "beschreibung": "Create your own Rotisserie-Style Chicken Wrap: zarten Hähnchenbruststücken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Teriyaki",
+          "beschreibung": "Create your own Chicken Teriyaki Wrap: würzige Hähnchenbruststreifen in Teriyaki-Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Fajita",
+          "beschreibung": "Create your own Chicken Fajita Wrap: mexikanisch gewürzten Hähnchenbruststreifen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Nacho Chicken",
+          "beschreibung": "Create your own Nacho Chicken Wrap: Nacho Chicken Bites mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Tandoori",
+          "beschreibung": "Create your own Chicken Tandoori Wrap: zarte Hähnchenbruststreifen mariniert mit indischen Gewürzen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Dölicious Chicken",
+          "beschreibung": "Mit einer doppelten Portion Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Döner Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Tuna",
+          "beschreibung": "Create your own Tuna Wrap: Thunfischcreme mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Tuna"
+        },
+        {
+          "name": "Beef Chilli",
+          "beschreibung": "Unser neuer Wrap mit Beef Chilli, Käse nach deiner Wahl, frischem Gemüse und unserer Sauce in einer Tortilla.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Italian B.M.T.®",
+          "beschreibung": "Create your own Italian B.M.T.® Wrap: feine Scheiben Salami, Peperonisalami und Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "BBQ Rib",
+          "beschreibung": "Create your own BBQ Rib Wrap: BBQ Rib Patty in BBQ Sauce mariniert* mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Ham",
+          "beschreibung": "Create your own Ham Wrap: Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Salami",
+          "beschreibung": "Create your own Salami Wrap: Salami mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Philly Beef & Cheese",
+          "beschreibung": "Create your own Philly Beef & Cheese Wrap: zarte, saftige Rinder-Streifen mit grüner Paprika** mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Spicy Vegan Patty",
+          "beschreibung": "Create your own Spicy Vegan Patty Wrap: würziges Patty aus 100% natürlichen Zutaten mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Veggie Delite®",
+          "beschreibung": "Create your own Veggie Delite® Wrap: frisches, knackiges Gemüse mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Chicken Teriyaki",
+          "beschreibung": "Create your own Plant-based Chicken Teriyaki Wrap: vegane Soja-Streifen in würziger, veganer Teriyaki Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Dölicious Chicken (V)",
+          "beschreibung": "Mit einer doppelten Portion Plant-based Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Garlic & Herb Sauce.",
+          "gruppe": "Veggie"
+        }
+      ]
+    },
+    {
+      "kategorieId": "839",
+      "titel": "Salate",
+      "url": "https://www.subway.com/de-de/menu/category/839",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Chicken Teriyaki",
+          "beschreibung": "Create your own Chicken Teriyaki Salad: würzige Hähnchenbruststreifen in Teriyaki-Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Fajita",
+          "beschreibung": "Create your own Chicken Fajita Salad: mexikanisch gewürzten Hähnchenbruststreifen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Rotisserie-Style Chicken",
+          "beschreibung": "Create your own Rotisserie-Style Chicken Salad: zarten Hähnchenbruststücken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Nacho Chicken",
+          "beschreibung": "Create your own Nacho Chicken Salad: Nacho Chicken Bites mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Chicken Tandoori",
+          "beschreibung": "Create your own Chicken Tandoori Salad: zarte Hähnchenbruststreifen mariniert mit indischen Gewürzen mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Dölicious Chicken",
+          "beschreibung": "Mit einer doppelten Portion Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Döner Sauce.",
+          "gruppe": "Chicken"
+        },
+        {
+          "name": "Tuna",
+          "beschreibung": "Create your own Tuna Salad: Thunfischcreme mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Tuna"
+        },
+        {
+          "name": "Beef Chilli",
+          "beschreibung": "Unser neuer Salat mit Beef Chilli, Käse nach deiner Wahl, frischem Gemüse und verfeinert mit unserer Sauce.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Ham",
+          "beschreibung": "Create your own Ham Salad: Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Italian B.M.T.®",
+          "beschreibung": "Create your own Italian B.M.T.® Salad: feine Scheiben Salami, Peperonisalami und Kochschinken mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Salami",
+          "beschreibung": "Create your own Salami Salad: Salami mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "BBQ Rib",
+          "beschreibung": "Create your own BBQ Rib Salad: BBQ Rib Patty in BBQ Sauce mariniert* mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Philly Beef & Cheese",
+          "beschreibung": "Create your own Philly Beef & Cheese Salad: zarte, saftige Rinder-Streifen mit grüner Paprika** mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Beef & Pork"
+        },
+        {
+          "name": "Veggie Delite®",
+          "beschreibung": "Create your own Veggie Delite® Salad: frisches, knackiges Gemüse mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Chicken Teriyaki",
+          "beschreibung": "Create your own Plant-based Chicken Teriyaki Salad: vegane Soja-Streifen in würziger, veganer Teriyaki Marinade mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Spicy Vegan Patty",
+          "beschreibung": "Create your own Spicy Vegan Patty Salad: würziges Patty aus 100% natürlichen Zutaten mit Käse, Veggies, Saucen und Toppings nach deiner Wahl.",
+          "gruppe": "Veggie"
+        },
+        {
+          "name": "Plant-based Dölicious Chicken (V)",
+          "beschreibung": "Mit einer doppelten Portion Plant-based Döner-Style Chicken, Salat, Tomaten, Gewürzgurken, Zwiebeln, Jalapeños und Garlic & Herb Sauce.",
+          "gruppe": "Veggie"
+        }
+      ]
+    },
+    {
+      "kategorieId": "1065",
+      "titel": "Beilagen & Snacks",
+      "url": "https://www.subway.com/de-de/menu/category/1065",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Triple Cheese Footlong Dipper",
+          "beschreibung": "Geriebener Mozzarella-Emmental-Mix und Scheibenkäse in einem Tortilla Weizenwrap gegrillt mit Saucen-Dipp nach Wahl",
+          "gruppe": "Footlong Sidekicks"
+        },
+        {
+          "name": "Peperoni-Salami & Cheese Footlong Dipper",
+          "beschreibung": "Peperoni-Salami und Scheibenkäse in einem Tortilla Weizenwrap gegrillt mit Saucen-Dipp nach Wahl",
+          "gruppe": "Footlong Sidekicks"
+        },
+        {
+          "name": "Nacho Chicken Bites - 4 Stück",
+          "beschreibung": "4 mal knusprig ummanteltes, zartes Hühnchen mit einer superleckeren Nacho-Panade, würzig und einfach zum Wegsnacken gemacht. Unsere Empfehlung: Gönn dir dazu einen Saucen-Dipp für das perfekte Premium-Snack-Erlebnis! (Saucen-Dipp gegen Aufpreis)",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Nacho Chicken Bites - 6 Stück",
+          "beschreibung": "6 mal knusprig ummanteltes, zartes Hühnchen mit einer superleckeren Nacho-Panade, würzig und einfach zum Wegsnacken gemacht. Unsere Empfehlung: Gönn dir dazu einen Saucen-Dipp für das perfekte Premium-Snack-Erlebnis! (Saucen-Dipp gegen Aufpreis)",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Nacho Chicken Bites - 9 Stück",
+          "beschreibung": "9 mal knusprig ummanteltes, zartes Hühnchen mit einer superleckeren Nacho-Panade, würzig und einfach zum Wegsnacken gemacht. Unsere Empfehlung: Gönn dir dazu einen Saucen-Dipp für das perfekte Premium-Snack-Erlebnis! (Saucen-Dipp gegen Aufpreis)",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Waffle Fries Medium",
+          "beschreibung": "Gewürzte Waffle Fries.",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Waffle Fries Large",
+          "beschreibung": "Gewürzte Waffle Fries.",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Mozarella and Cheddar bites 5pcs and dip",
+          "beschreibung": "5 Stück Mozzarella- und gereifter Cheddar-Käse, knusprig paniert und warm serviert mit einem Dip nach Wahl.",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Mozarella and Cheddar bites 12pcs and dip",
+          "beschreibung": "12 Stück Mozzarella- und gereifter Cheddar-Käse, knusprig paniert und warm serviert mit einem Dip nach Wahl.",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Beef Chili Baked Potato",
+          "beschreibung": "Unsere neue Baked Potato nach deiner Kreation mit Butter, einer doppelten Portion Käse, Beef Chili, frischem Gemüse und bis zu zwei Saucen deiner Wahl.",
+          "gruppe": "Heiße Beilagen"
+        },
+        {
+          "name": "Doritos Sweet Chili Pepper",
+          "beschreibung": "Maischips mit süß-scharfem Paprika-Geschmack",
+          "gruppe": "Chips"
+        },
+        {
+          "name": "Doritos Nachos Cheese",
+          "beschreibung": "Maischips mit Käsegeschmack",
+          "gruppe": "Chips"
+        },
+        {
+          "name": "Lay’s Chips Paprika",
+          "beschreibung": "Kartoffelchips mit Paprika-Geschmack",
+          "gruppe": "Chips"
+        },
+        {
+          "name": "Lay's Chips Salted",
+          "beschreibung": "Kartoffelchips mit Salz",
+          "gruppe": "Chips"
+        },
+        {
+          "name": "Sauce Dips",
+          "beschreibung": "Sauce nach Wahl im Schälchen",
+          "gruppe": "Dips"
+        }
+      ]
+    },
+    {
+      "kategorieId": "1319",
+      "titel": "Cookies & Süßes",
+      "url": "https://www.subway.com/de-de/menu/category/1319",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Brookie Cookie Cup",
+          "beschreibung": "Ein saftiger Schokoladen-Brownie umhüllt von einem Cookie mit Schokoladenstückchen – innen weich und fudgy, außen herrlich knusprig. Warm oder kalt ein Genuss.",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "2pcs Brookie Cookie Cup",
+          "beschreibung": "Ein saftiger Schokoladen-Brownie umhüllt von einem Cookie mit Schokoladenstückchen – innen weich und fudgy, außen herrlich knusprig. Warm oder kalt ein Genuss X2",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Pumpkin Spiced Cookie",
+          "beschreibung": "Unser klassischer Cookie verfeinert mit Pumpkin Spice und Schokoladenstückchen – für einen köstlich-würzigen Geschmack nach Herbst.",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3pcs Pumpkin Spiced Cookie",
+          "beschreibung": "Unser klassischer Cookie verfeinert mit Pumpkin Spice und Schokoladenstückchen – für einen köstlich-würzigen Geschmack nach Herbst x3",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "6pcs Pumpkin Spiced Cookie",
+          "beschreibung": "Unser klassischer Cookie verfeinert mit Pumpkin Spice und Schokoladenstückchen – für einen köstlich-würzigen Geschmack nach Herbst x6",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Matcha & White Chip Cookie",
+          "beschreibung": "Unser klassischer Cookie mit feinem Matcha-Geschmack, einem Hauch Vanille und der cremigen Süße von weißen Schokoladenstückchen.",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3pcs Matcha & White Chip Cookie",
+          "beschreibung": "Unser klassischer Cookie mit feinem Matcha-Geschmack, einem Hauch Vanille und der cremigen Süße von weißen Schokoladenstückchen x3",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "6pcs Matcha & White Chip Cookie",
+          "beschreibung": "Unser klassischer Cookie mit feinem Matcha-Geschmack, einem Hauch Vanille und der cremigen Süße von weißen Schokoladenstückchen x6",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "White Chip Macadamia Nut",
+          "beschreibung": "Auswahl aus vielen leckeren Sorten",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Chocolate Chunk",
+          "beschreibung": "Auswahl aus vielen leckeren Sorten",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Chocolate Chip Rainbow Candy",
+          "beschreibung": "Auswahl aus vielen leckeren Sorten",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Mini Chocolate Chip Cookies and caramel dip",
+          "beschreibung": "8x Mini Chocolate Chip cookies, serviert mit Karamell-Dip",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3 x Chocolate Chunk",
+          "beschreibung": "3x Chocolate Chunk Cookies",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3x Chip Rainbow Candy Cookies",
+          "beschreibung": "3x Chip Rainbow Candy Cookies",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3x Raspberry Cheesecake Cookie",
+          "beschreibung": "3x Raspberry Cheesecake Cookie",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Raspberry Cheesecake Cookie",
+          "beschreibung": "Raspberry Cheesecake Cookie",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Salted Caramel Brownie Cookie",
+          "beschreibung": "Unsere schokoladige Brownie‑Cookie‑Sensation mit köstlichen Karamellstückchen.",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3pcs Salted Caramel Brownie Cookie",
+          "beschreibung": "Unsere schokoladige Brownie‑Cookie‑Sensation mit köstlichen Karamellstückchen.",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Double Chocolate (vegan)",
+          "beschreibung": "Auswahl aus vielen leckeren Sorten",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "3 x Double Chocolate (Vegan)",
+          "beschreibung": "3x Double Chocolate Cookies (Vegan)",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "6er Cookie Pack",
+          "beschreibung": "1 x Double chocolate (vegan), 2 x White Chocolate & Macadamia Nut, 1 x Chocolate Chunk, 2 x Rainbow Cookie",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "12er Cookie Pack",
+          "beschreibung": "3 x Double chocolate (vegan), 3 x White Chocolate & Macadamia Nut, 3 x Chocolate Chunk, 3 x Rainbow Cookie",
+          "gruppe": "Cookies"
+        },
+        {
+          "name": "Oreo® Cookie Cup",
+          "beschreibung": "Kakao‑Keksbecher, Vanillecreme, zerstoßene Oreo®‑Keksstücke",
+          "gruppe": "Cookies"
+        }
+      ]
+    },
+    {
+      "kategorieId": "1061",
+      "titel": "Getränke",
+      "url": "https://www.subway.com/de-de/menu/category/1061",
+      "ok": true,
+      "produkte": [
+        {
+          "name": "Capri-Sun Fruit Crush 200ml Einweg",
+          "beschreibung": "Fruchtsaftgetränk mit Wasser",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "BuddyFruits Fruchtmousse 90g Einweg",
+          "beschreibung": "Fruchtpüree aus verschiedenen Früchten (genaue Zusammensetzung prüfen)",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Pepsi® Regular 0,5L Einweg",
+          "beschreibung": "Kohlensäurehaltiges Erfrischungsgetränk mit Cola-Geschmack, mit Zucker und Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Schwip Schwap® 0,5L Einweg",
+          "beschreibung": "Kohlensäurehaltiges Erfrischungsgetränk Cola-Orange, mit Zucker und Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "7UP Zero® 0,5L Einweg",
+          "beschreibung": "Kalorienfreies kohlensäurehaltiges Erfrischungsgetränk mit Zitronen- und Limettengeschmack, mit Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Lipton® Icetea Peach 0,5L Einweg",
+          "beschreibung": "Teegetränk mit Pfirsichgeschmack, mit Zucker und Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Lipton® Icetea Lemon 0,5L Einweg",
+          "beschreibung": "Teegetränk mit Zitronengeschmack, mit Zucker und Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Mountain Dew® 0,5L Einweg",
+          "beschreibung": "Kohlensäurehaltiges Erfrischungsgetränk mit Citrusgeschmack, mit Zucker und Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Schwip Schwap® Zero Zucker 0,5l Einweg",
+          "beschreibung": "Kalorienfreies kohlensäurehaltiges Erfrischungsgetränk Cola-Orange, mit Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Pepsi® Zero Zucker 0,5L Einweg",
+          "beschreibung": "Kalorienfreies kohlensäurehaltiges Erfrischungsgetränk mit Cola-Geschmack, mit Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Adelholzener Wasser Still 0,5L Einweg",
+          "beschreibung": "Natürliches Mineralwasser ohne Kohlensäure",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Adelholzener Wasser Classic 0,5L Einweg",
+          "beschreibung": "Natürliches Mineralwasser mit Kohlensäure",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Schwip Schwap® Zero Orange 0,5L Einweg",
+          "beschreibung": "Kalorienfreies kohlensäurehaltiges Erfrischungsgetränk Cola-Orange, mit Süßungsmitteln",
+          "gruppe": "Flaschengetränke"
+        },
+        {
+          "name": "Tee large",
+          "beschreibung": "Tea Large",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Cappuccino medium",
+          "beschreibung": "Cappuccino Medium",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Cappuccino large",
+          "beschreibung": "Cappuccino Large",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Kakao large",
+          "beschreibung": "Hot Chocolate Large",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Kaffee medium",
+          "beschreibung": "Coffee Medium",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Latte Macchiato medium",
+          "beschreibung": "Latte Macchiato Medium",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Kaffee large",
+          "beschreibung": "Coffee Large",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Latte Macchiato large",
+          "beschreibung": "Latte Macchiato Large",
+          "gruppe": "Heißgetränke"
+        },
+        {
+          "name": "Tee medium",
+          "beschreibung": "Tea Medium",
+          "gruppe": "Heißgetränke"
+        }
+      ]
+    }
+  ],
+  "naehrwertSeite": {
+    "url": "https://www.subway.com/de-de/menunutrition/nutrition",
+    "ok": true,
+    "pdfs": [
+      {
+        "url": "https://media.subway.com/dam/urn:aaid:aem:fb24e208-77da-4ec6-af3e-08a1088c489c/original/as/PO_A4_AZ_Komplett_2026_10_After_Dark_DE.indd.pdf",
+        "text": "https://media.subway.com/dam/urn:aaid:aem:fb24e208-77da-4ec6-af3e-08a1088c489c/original/as/PO_A4_AZ_Komplett_2026_10_After_Dark_DE.indd.pdf",
+        "lastModified": "Fri, 20 Nov 2026 08:37:43 GMT",
+        "groesse": 579677
+      },
+      {
+        "url": "https://media.subway.com/dam/urn:aaid:aem:3eb71f48-f637-454a-9f75-8e0c9a15cfa3/original/as/GermanyNutritionalInformationFullMenuC52026ADGER.pdf",
+        "text": "https://media.subway.com/dam/urn:aaid:aem:3eb71f48-f637-454a-9f75-8e0c9a15cfa3/original/as/GermanyNutritionalInformationFullMenuC52026ADGER.pdf",
+        "lastModified": "Fri, 20 Nov 2026 10:19:15 GMT",
+        "groesse": 311731
+      }
+    ]
+  },
+  "hinweise": [
+    "Automatisch erzeugter Rohbericht. Ergebnisse müssen im Verwaltungsbereich manuell geprüft werden.",
+    "Ändert Subway die Seitenstruktur, findet der Parser ggf. keine Produkte – dann erscheint ein Fehlerhinweis."
+  ]
+}
