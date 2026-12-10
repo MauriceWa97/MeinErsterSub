@@ -52,13 +52,13 @@ function Siegel() {
 
 export const Urkunde = forwardRef<HTMLDivElement, UrkundeDaten>(function Urkunde({ name, datum, punkte, von, titel }, ref) {
   return (
-    <div ref={ref} className="relative mx-auto aspect-[1.414] w-full max-w-3xl overflow-hidden rounded-xl bg-[#FFFDF6] p-[4%] text-center text-stone-800 shadow-lg ring-1 ring-stone-200 [container-type:inline-size]">
+    <div ref={ref} className="relative mx-auto w-full min-[560px]:aspect-[1.414] max-w-3xl overflow-hidden rounded-xl bg-[#FFFDF6] p-[4%] text-center text-stone-800 shadow-lg ring-1 ring-stone-200 [container-type:inline-size]">
       <div className="absolute inset-[2.5%] rounded-lg border-[6px] border-double border-gruen-600" aria-hidden />
       <div className="absolute inset-[4.2%] rounded border border-gelb-500/70" aria-hidden />
       <div className="absolute -left-10 -top-10 h-40 w-40 rounded-full bg-gelb-300/50" aria-hidden />
       <div className="absolute -bottom-12 -right-12 h-48 w-48 rounded-full bg-gruen-100" aria-hidden />
-      <div className="absolute bottom-[9%] right-[8%] h-[19%] w-auto aspect-square rotate-[-8deg]"><Siegel /></div>
-      <div className="relative flex h-full flex-col items-center justify-between py-[2%]">
+      <div className="absolute right-[7%] top-[5%] aspect-square h-[13%] w-auto rotate-[-8deg] min-[560px]:bottom-[9%] min-[560px]:right-[8%] min-[560px]:top-auto min-[560px]:h-[19%]"><Siegel /></div>
+      <div className="relative flex h-full flex-col items-center justify-between gap-2 py-[4%] min-[560px]:gap-0 min-[560px]:py-[2%]">
         <Logo klein />
         <div>
           <p className="text-[clamp(9px,2.2cqw,15px)] font-bold uppercase tracking-[0.3em] text-gruen-700">Urkunde</p>

@@ -137,7 +137,7 @@ export function Expertenansicht({ onFertig }: { onFertig: () => void }) {
       </div>
       <aside className="order-first lg:order-none">
         <div className="karte sticky top-20 p-3">
-          <SubVisual konfig={konfig} className="w-full" />
+          <SubVisual konfig={konfig} className="w-full [@media(max-height:500px)]:!h-28" />
           <div className="mt-2 flex items-baseline justify-between px-1 text-sm">
             <span className="text-xl"><PreisAnzeige konfig={konfig} kompakt /></span>
             <span className="font-bold text-stone-600">{n.vollstaendig ? '' : 'mind. '}{Math.round(n.summe.kcal)} kcal</span>

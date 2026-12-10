@@ -119,7 +119,7 @@ export default function Konfigurator() {
       <aside className="order-first lg:order-none">
         <div className="karte sticky top-20 overflow-hidden">
           <div className="bg-gradient-to-b from-gruen-50 to-white p-3">
-            <SubVisual konfig={konfig} className="mx-auto h-32 w-full max-w-sm sm:h-auto" />
+            <SubVisual konfig={konfig} className="mx-auto h-32 w-full max-w-sm sm:h-auto [@media(max-height:500px)]:!h-28" />
             <BisherGewaehlt />
           </div>
           <div className="hidden space-y-1 p-4 text-sm lg:block">

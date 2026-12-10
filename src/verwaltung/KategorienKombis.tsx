@@ -86,7 +86,7 @@ export function KombinationenTab({ entwurf, setEntwurf }: { entwurf: Datenbestan
               <TextFeld label="Titel" wert={edit.titel} onChange={(v) => setEdit({ ...edit, titel: v })} max={80} />
               <TextFeld label="Warum passt das? (kurz)" wert={edit.begruendung} onChange={(v) => setEdit({ ...edit, begruendung: v })} mehrzeilig max={400} />
             </div>
-            <div className="grid place-items-center rounded-2xl bg-creme p-2"><SubVisual konfig={edit.konfig} kompakt dekorativ /></div>
+            <div className="grid place-items-center rounded-2xl bg-creme p-2"><SubVisual konfig={edit.konfig} kompakt dekorativ className="h-36 w-full" /></div>
           </div>
           <fieldset>
             <legend className="label">Kategorien</legend>
