@@ -112,7 +112,7 @@ export default function Entdecken() {
                 return (
                   <li key={a.id}>
                     <Link to={`/entdecken/${a.id}`} className="karte flex h-full items-center gap-3 p-3 transition hover:ring-2 hover:ring-gruen-300">
-                      <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-creme"><ZutatBild dekorativ artikel={a} className="h-12 w-12" /></span>
+                      <span className="grid h-16 w-16 sm:h-20 sm:w-20 shrink-0 place-items-center rounded-xl bg-creme"><ZutatBild dekorativ artikel={a} className="h-14 w-14 sm:h-[72px] sm:w-[72px]" /></span>
                       <span className="min-w-0 flex-1">
                         <span className="flex flex-wrap items-center gap-1">
                           <span className="font-extrabold leading-tight">{a.name}</span>

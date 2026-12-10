@@ -15,16 +15,27 @@ export function seeded(seed: string) {
   }
 }
 
-export function dunkler(hex: string, f = 0.75): string {
-  const n = parseInt(hex.replace('#', ''), 16)
-  const r = Math.round(((n >> 16) & 255) * f)
-  const g = Math.round(((n >> 8) & 255) * f)
-  const b = Math.round((n & 255) * f)
+/** Liest „#rrggbb“ oder „rgb(r,g,b)“ (Ergebnis von dunkler/heller) */
+function rgb(farbe: string): [number, number, number] {
+  const m = farbe.match(/rgb\((\d+),\s*(\d+),\s*(\d+)\)/)
+  if (m) return [Number(m[1]), Number(m[2]), Number(m[3])]
+  const n = parseInt(farbe.replace('#', ''), 16) || 0
+  return [(n >> 16) & 255, (n >> 8) & 255, n & 255]
+}
+
+export function dunkler(farbe: string, f = 0.75): string {
+  const [r, g, b] = rgb(farbe).map((c) => Math.round(c * f))
   return `rgb(${r},${g},${b})`
 }
 
-export function heller(hex: string, f = 0.3): string {
-  const n = parseInt(hex.replace('#', ''), 16)
-  const mix = (c: number) => Math.round(c + (255 - c) * f)
-  return `rgb(${mix((n >> 16) & 255)},${mix((n >> 8) & 255)},${mix(n & 255)})`
+export function heller(farbe: string, f = 0.3): string {
+  const [r, g, b] = rgb(farbe).map((c) => Math.round(c + (255 - c) * f))
+  return `rgb(${r},${g},${b})`
+}
+
+/** Mischt zwei Farben (anteil 0 = a, 1 = b) – z. B. für warmes Toastbraun */
+export function mische(a: string, b: string, anteil: number): string {
+  const x = rgb(a), y = rgb(b)
+  const [r, g, bl] = x.map((c, i) => Math.round(c + (y[i] - c) * anteil))
+  return `rgb(${r},${g},${bl})`
 }

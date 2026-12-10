@@ -1,6 +1,9 @@
-import type { JSX } from 'react'
+import { useId, type JSX } from 'react'
 import type { Artikel } from '../../data/typen'
+import { BelagTeller, BrotBild, SauceBild } from './nahaufnahme'
 import { belagSchicht } from './schichten'
+import { SubVisual } from './SubVisual'
+import { LEERE_KONFIG } from '../../data/typen'
 import { dunkler, heller, seeded } from './zufall'
 
 /** Quadratische Einzel-Illustration für Karten und Lexikon. */
@@ -9,14 +12,28 @@ export function ZutatBild({ artikel, className = '', groesse, dekorativ = false 
   if (artikel.bild.dataUrl) {
     return <img src={artikel.bild.dataUrl} alt={dekorativ ? '' : artikel.name} className={`object-contain ${className}`} style={groesse ? { width: groesse, height: groesse } : undefined} />
   }
+  const gid = useId().replace(/:/g, '')
+  const aria = dekorativ ? { 'aria-hidden': true } : { role: 'img', 'aria-label': `Illustration: ${artikel.name}` }
+  // Signature-Produkte mit bekannter Rezeptur: echter Mini-Sub aus den Zutaten
+  if (artikel.kategorie === 'signature' && artikel.rezept?.hauptzutatId) {
+    return (
+      <span className={`inline-flex items-center justify-center ${className}`} style={groesse ? { width: groesse, height: groesse } : undefined} {...aria}>
+        <SubVisual konfig={{ ...LEERE_KONFIG, ...artikel.rezept }} kompakt className="h-full w-full" dekorativ />
+      </span>
+    )
+  }
   return (
-    <svg viewBox="0 0 120 120" className={className} width={groesse} height={groesse} {...(dekorativ ? { 'aria-hidden': true } : { role: 'img', 'aria-label': `Illustration: ${artikel.name}` })}>
-      <Motiv a={artikel} />
+    <svg viewBox="0 0 120 120" className={className} width={groesse} height={groesse} {...aria}>
+      <Motiv a={artikel} gid={gid} />
     </svg>
   )
 }
 
-function Motiv({ a }: { a: Artikel }): JSX.Element {
+function Motiv({ a, gid }: { a: Artikel; gid: string }): JSX.Element {
+  if (a.bild.motiv === 'brot') return <BrotBild a={a} gid={gid} />
+  if (a.kategorie === 'sauce' && a.bild.motiv === 'sauce') return <SauceBild a={a} gid={gid} />
+  const teller = BelagTeller({ a })
+  if (teller && (a.kategorie === 'hauptzutat' || a.bild.motiv === 'bacon')) return teller
   const f = a.bild.farbe
   const f2 = a.bild.farbe2 ?? heller(f, 0.4)
   const r = seeded(a.id)
