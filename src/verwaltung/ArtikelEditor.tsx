@@ -121,6 +121,9 @@ export function ArtikelEditor({ start, daten, istNeu, onSpeichern, onAbbrechen }
           <Feld label="Status">
             <label className="flex min-h-11 items-center gap-2 font-semibold"><input type="checkbox" className="h-5 w-5 accent-gruen-600" checked={a.aktiv} onChange={(e) => set('aktiv', e.target.checked)} />Aktiv (in der App sichtbar)</label>
           </Feld>
+          <TextFeld label="Sortimentsprüfung: Datum (JJJJ-MM-TT)" wert={a.pruefung?.datum ?? ''} onChange={(v) => set('pruefung', { datum: v, ergebnis: a.pruefung?.ergebnis ?? '', quelle: a.pruefung?.quelle ?? '' })} max={30} />
+          <TextFeld label="Sortimentsprüfung: Quelle" wert={a.pruefung?.quelle ?? ''} onChange={(v) => set('pruefung', { datum: a.pruefung?.datum ?? '', ergebnis: a.pruefung?.ergebnis ?? '', quelle: v })} max={300} />
+          <TextFeld className="sm:col-span-2" label="Sortimentsprüfung: Ergebnis" wert={a.pruefung?.ergebnis ?? ''} onChange={(v) => set('pruefung', { datum: a.pruefung?.datum ?? '', ergebnis: v, quelle: a.pruefung?.quelle ?? '' })} hilfe="Wird im Lexikon beim Produkt angezeigt, z. B. „Möglicherweise eingestellt: nicht mehr auf der Speisekarte“." max={600} />
         </div>
         {istHaupt && (
           <Feld label="Erhältlich als">

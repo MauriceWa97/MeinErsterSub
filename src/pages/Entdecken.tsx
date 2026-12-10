@@ -190,6 +190,11 @@ export function ArtikelDetail() {
               <dt className="font-bold">Verfügbarkeit</dt><dd>{VERFUEGBARKEIT_LABEL[a.verfuegbarkeit]}</dd>
             </dl>
             {a.hinweis && <Hinweis>{a.hinweis}</Hinweis>}
+            {a.pruefung && (
+              <Hinweis titel={`Sortimentsprüfung vom ${datumDe(a.pruefung.datum)}`}>
+                {a.pruefung.ergebnis} <span className="text-stone-500">Quelle: {a.pruefung.quelle}</span>
+              </Hinweis>
+            )}
             <p className="text-xs text-stone-500">Geschmack, Konsistenz und Vergleich sind subjektive Einschätzungen dieser App, keine Herstellerangaben. Preise sind geschätzte Richtwerte und können je nach Filiale abweichen.</p>
           </section>
 

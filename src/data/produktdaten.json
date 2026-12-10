@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "stand": "2026-12-10",
  "name": "Subway Deutschland – recherchiert am 10.12.2026",
  "artikel": [
@@ -386,7 +386,7 @@
     "kh": 53,
     "zucker": 1.2,
     "eiweiss": 3.3,
-    "salz": 1.0
+    "salz": 1
    },
    "allergene": {
     "status": "bekannt",
@@ -435,7 +435,7 @@
     "fett": 2.4,
     "gesFett": 0.4,
     "kh": 42,
-    "zucker": 4.0,
+    "zucker": 4,
     "eiweiss": 7.1,
     "salz": 0.7
    },
@@ -496,8 +496,8 @@
     "kcal": 81,
     "fett": 1.3,
     "gesFett": 0.4,
-    "kh": 4.0,
-    "zucker": 3.0,
+    "kh": 4,
+    "zucker": 3,
     "eiweiss": 13,
     "salz": 0.7
    },
@@ -538,7 +538,7 @@
      "fett": 24,
      "gesFett": 11,
      "kh": 56,
-     "zucker": 6.0,
+     "zucker": 6,
      "eiweiss": 32,
      "salz": 1.6
     }
@@ -665,7 +665,7 @@
      "fett": 25,
      "gesFett": 11,
      "kh": 60,
-     "zucker": 5.0,
+     "zucker": 5,
      "eiweiss": 25,
      "salz": 2.3
     }
@@ -775,7 +775,7 @@
      "portionG": 232,
      "kcal": 352,
      "fett": 6.4,
-     "gesFett": 1.0,
+     "gesFett": 1,
      "kh": 52,
      "zucker": 5.5,
      "eiweiss": 20,
@@ -879,7 +879,7 @@
    "naehrwerte": {
     "portionG": 56,
     "kcal": 71,
-    "fett": 2.0,
+    "fett": 2,
     "gesFett": 0.3,
     "kh": 0.1,
     "zucker": 0.1,
@@ -1412,7 +1412,7 @@
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
-   "verfuegbarkeit": "filialabhaengig",
+   "verfuegbarkeit": "moeglicherweise_eingestellt",
    "schaerfe": 0,
    "vergleich": "Wie ein Hähnchen-Käse-Toast",
    "konsistenz": "Zart und schmelzend",
@@ -1515,7 +1515,12 @@
     "potato"
    ],
    "hinweis": "Nur in der Nährwertliste 11/2026 gefunden, nicht auf der Online-Speisekarte und nicht in der Allergenliste. Allergene daher unbekannt.",
-   "einzelwertUnbekannt": true
+   "einzelwertUnbekannt": true,
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Möglicherweise eingestellt: nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF 11/2026.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026); Nährwert-PDF 11/2026 (subway.com)"
+   }
   },
   {
    "passtZu": [
@@ -1557,7 +1562,7 @@
     "fett": 10,
     "gesFett": 0.9,
     "kh": 2.5,
-    "zucker": 1.0,
+    "zucker": 1,
     "eiweiss": 12,
     "salz": 0.9
    },
@@ -1590,7 +1595,7 @@
      "kh": 8.5,
      "zucker": 5.7,
      "eiweiss": 14,
-     "salz": 1.0
+     "salz": 1
     },
     "potato": {
      "portionG": 412,
@@ -1808,7 +1813,7 @@
     "kh": 1.4,
     "zucker": 0.7,
     "eiweiss": 12,
-    "salz": 1.0
+    "salz": 1
    },
    "referenz": {
     "sub15": {
@@ -1829,7 +1834,7 @@
      "kh": 53,
      "zucker": 5.3,
      "eiweiss": 21,
-     "salz": 3.0
+     "salz": 3
     },
     "salat": {
      "portionG": 234,
@@ -1935,7 +1940,7 @@
     "kcal": 86,
     "fett": 1.4,
     "gesFett": 0.4,
-    "kh": 8.0,
+    "kh": 8,
     "zucker": 3.9,
     "eiweiss": 11,
     "salz": 0.7
@@ -2879,8 +2884,8 @@
     "kcal": 46,
     "fett": 3.8,
     "gesFett": 2.3,
-    "kh": 0.0,
-    "zucker": 0.0,
+    "kh": 0,
+    "zucker": 0,
     "eiweiss": 2.8,
     "salz": 0.2
    },
@@ -3046,8 +3051,8 @@
     "fett": 2.4,
     "gesFett": 2.1,
     "kh": 1.9,
-    "zucker": 0.0,
-    "eiweiss": 0.0,
+    "zucker": 0,
+    "eiweiss": 0,
     "salz": 0.1
    },
    "allergene": {
@@ -3073,7 +3078,7 @@
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
-   "verfuegbarkeit": "filialabhaengig",
+   "verfuegbarkeit": "moeglicherweise_eingestellt",
    "schaerfe": 0,
    "vergleich": "Wie junger Gouda vom Käsebrot",
    "konsistenz": "Weich, schmelzend",
@@ -3096,8 +3101,8 @@
     "kcal": 103,
     "fett": 8.4,
     "gesFett": 5.4,
-    "kh": 0.0,
-    "zucker": 0.0,
+    "kh": 0,
+    "zucker": 0,
     "eiweiss": 6.9,
     "salz": 0.5
    },
@@ -3116,7 +3121,12 @@
     "farbe": "#F7D25C",
     "farbe2": "#E0B030"
    },
-   "hinweis": "Portion laut Nährwertliste 30 g. Nicht überall als freie Käsewahl angeboten."
+   "hinweis": "Portion laut Nährwertliste 30 g. Nicht überall als freie Käsewahl angeboten.",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Möglicherweise eingestellt: gehörte zum Cheesy Gouda Chicken, nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026); Nährwert-PDF 11/2026 (subway.com)"
+   }
   },
   {
    "passtZu": [],
@@ -3296,7 +3306,7 @@
    },
    "naehrwerte": {
     "portionG": 12,
-    "kcal": 3.0,
+    "kcal": 3,
     "fett": 0,
     "gesFett": 0,
     "kh": 0.5,
@@ -3396,7 +3406,7 @@
    },
    "naehrwerte": {
     "portionG": 7,
-    "kcal": 2.0,
+    "kcal": 2,
     "fett": 0,
     "gesFett": 0,
     "kh": 0.1,
@@ -3452,7 +3462,7 @@
     "gesFett": 0,
     "kh": 0.1,
     "zucker": 0.1,
-    "eiweiss": 0.0,
+    "eiweiss": 0,
     "salz": 0.3
    },
    "allergene": {
@@ -3502,9 +3512,9 @@
     "kcal": 2.9,
     "fett": 0.3,
     "gesFett": 0,
-    "kh": 0.0,
-    "zucker": 0.0,
-    "eiweiss": 0.0,
+    "kh": 0,
+    "zucker": 0,
+    "eiweiss": 0,
     "salz": 0.1
    },
    "allergene": {
@@ -3554,8 +3564,8 @@
     "fett": 0,
     "gesFett": 0,
     "kh": 0.1,
-    "zucker": 0.0,
-    "eiweiss": 0.0,
+    "zucker": 0,
+    "eiweiss": 0,
     "salz": 0.2
    },
    "allergene": {
@@ -3735,8 +3745,8 @@
    "naehrwerte": {
     "portionG": 7,
     "kcal": 41,
-    "fett": 3.0,
-    "gesFett": 1.0,
+    "fett": 3,
+    "gesFett": 1,
     "kh": 2.9,
     "zucker": 0.6,
     "eiweiss": 0.3,
@@ -4622,7 +4632,7 @@
    "vegan": "unbekannt",
    "aufpreis": {
     "p15": 2.5,
-    "p30": 5.0,
+    "p30": 5,
     "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
    },
    "bild": {
@@ -4667,8 +4677,8 @@
    "vegetarisch": "unbekannt",
    "vegan": "unbekannt",
    "aufpreis": {
-    "p15": 1.0,
-    "p30": 2.0,
+    "p15": 1,
+    "p30": 2,
     "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
    },
    "bild": {
@@ -4709,10 +4719,10 @@
     "portionG": 9,
     "kcal": 37,
     "fett": 2.8,
-    "gesFett": 1.0,
+    "gesFett": 1,
     "kh": 0.2,
     "zucker": 0.3,
-    "eiweiss": 3.0,
+    "eiweiss": 3,
     "salz": 0.3
    },
    "allergene": {
@@ -4725,7 +4735,7 @@
    "vegan": "nein",
    "aufpreis": {
     "p15": 1.5,
-    "p30": 3.0,
+    "p30": 3,
     "hinweis": "Richtwert; 30 cm eigene Hochrechnung"
    },
    "bild": {
@@ -4767,7 +4777,7 @@
    "naehrwerte": {
     "portionG": 35,
     "kcal": 24,
-    "fett": 6.0,
+    "fett": 6,
     "gesFett": 0.3,
     "kh": 0.9,
     "zucker": 0.4,
@@ -4784,7 +4794,7 @@
    "vegan": "ja",
    "aufpreis": {
     "p15": 1.5,
-    "p30": 3.0,
+    "p30": 3,
     "hinweis": "Richtwert (Quelle: „Avocado“); 30 cm eigene Hochrechnung"
    },
    "bild": {
@@ -5270,7 +5280,12 @@
     "farbe": "#F5C24B",
     "farbe2": "#E09A1F"
    },
-   "hinweis": "Nährwert ohne Dip."
+   "hinweis": "Nährwert ohne Dip.",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Bestätigt verfügbar: auf der Speisekarte als „Mozarella and Cheddar bites“ (Schreibweise) – der Parser hatte den Namen nicht erkannt.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   }
   },
   {
    "passtZu": [],
@@ -5410,8 +5425,8 @@
    "naehrwerte": {
     "portionG": 90,
     "kcal": 56,
-    "fett": 0.0,
-    "gesFett": 0.0,
+    "fett": 0,
+    "gesFett": 0,
     "kh": 12,
     "zucker": 11,
     "eiweiss": 0,
@@ -6006,7 +6021,7 @@
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
-   "verfuegbarkeit": "saisonal",
+   "verfuegbarkeit": "moeglicherweise_eingestellt",
    "schaerfe": 0,
    "vergleich": "Wie ein amerikanischer Soft-Cookie",
    "konsistenz": "Außen leicht knusprig, innen weich",
@@ -6057,6 +6072,11 @@
     "motiv": "cookie",
     "farbe": "#6D4122",
     "farbe2": "#C9A26B"
+   },
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Möglicherweise eingestellt (vermutlich saisonal beendet): nicht auf der Speisekarte, aber im Nährwert- und Allergen-PDF.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026); Nährwert-PDF 11/2026 (subway.com)"
    }
   },
   {
@@ -6069,7 +6089,7 @@
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
-   "verfuegbarkeit": "saisonal",
+   "verfuegbarkeit": "moeglicherweise_eingestellt",
    "schaerfe": 0,
    "vergleich": "Wie ein amerikanischer Soft-Cookie",
    "konsistenz": "Außen leicht knusprig, innen weich",
@@ -6120,6 +6140,11 @@
     "motiv": "cookie",
     "farbe": "#C98B4A",
     "farbe2": "#3B1F0D"
+   },
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Möglicherweise eingestellt (vermutlich saisonal beendet): nicht auf der Speisekarte, aber im Nährwert- und Allergen-PDF.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026); Nährwert-PDF 11/2026 (subway.com)"
    }
   },
   {
@@ -6246,15 +6271,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Klassische Cola",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Süß, Cola",
    "id": "drink-pepsi",
    "name": "Pepsi® Regular 0,5 l",
    "kategorie": "getraenk",
@@ -6302,15 +6328,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Wie Cola light",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Cola ohne Zucker",
    "id": "drink-pepsi-zero",
    "name": "Pepsi® Zero Zucker 0,5 l",
    "kategorie": "getraenk",
@@ -6357,15 +6384,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Wie Spezi bzw. Mezzo Mix",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Cola + Orange",
    "id": "drink-schwip-schwap",
    "name": "Schwip Schwap® 0,5 l",
    "kategorie": "getraenk",
@@ -6413,15 +6441,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Wie Spezi zuckerfrei",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Cola + Orange ohne Zucker",
    "id": "drink-schwip-schwap-zero",
    "name": "Schwip Schwap® Zero Zucker 0,5 l",
    "kategorie": "getraenk",
@@ -6469,15 +6498,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Wie Sprite Zero",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Zitrone-Limette ohne Zucker",
    "id": "drink-7up-zero",
    "name": "7UP Zero® 0,5 l",
    "kategorie": "getraenk",
@@ -6516,15 +6546,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Klassischer Eistee Pfirsich",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Süß, Pfirsich",
    "id": "drink-eistee-pfirsich",
    "name": "Lipton® Ice Tea Peach 0,5 l",
    "kategorie": "getraenk",
@@ -6572,15 +6603,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Klassischer Eistee Zitrone",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Süß-säuerlich, Zitrone",
    "id": "drink-eistee-zitrone",
    "name": "Lipton® Ice Tea Lemon 0,5 l",
    "kategorie": "getraenk",
@@ -6627,15 +6659,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Wie eine knallige Zitronenlimo",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Sehr süß, Zitrus",
    "id": "drink-mountain-dew",
    "name": "Mountain Dew® 0,5 l",
    "kategorie": "getraenk",
@@ -6683,15 +6716,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Sprudelwasser",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Neutral",
    "id": "drink-wasser-classic",
    "name": "Adelholzener Classic 0,5 l",
    "kategorie": "getraenk",
@@ -6738,15 +6772,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Stilles Wasser",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Neutral",
    "id": "drink-wasser-still",
    "name": "Adelholzener Still 0,5 l",
    "kategorie": "getraenk",
@@ -6793,15 +6828,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Der Trinkbeutel aus der Schulzeit",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Süß, fruchtig",
    "id": "drink-capri-sun",
    "name": "Capri-Sun Fruit Crush Tropical 0,2 l",
    "kategorie": "getraenk",
@@ -6850,15 +6886,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Filterkaffee",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Kräftig, bitter",
    "id": "drink-kaffee",
    "name": "Kaffee (medium)",
    "kategorie": "getraenk",
@@ -6898,15 +6935,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Cappuccino wie im Café",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Mild, milchig",
    "id": "drink-cappuccino",
    "name": "Cappuccino (medium)",
    "kategorie": "getraenk",
@@ -6947,15 +6985,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Latte Macchiato wie im Café",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Sehr mild, milchig",
    "id": "drink-latte",
    "name": "Latte Macchiato (medium)",
    "kategorie": "getraenk",
@@ -6996,15 +7035,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Heiße Schokolade",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Süß, schokoladig",
    "id": "drink-kakao",
    "name": "Kakao (large)",
    "kategorie": "getraenk",
@@ -7045,15 +7085,16 @@
     "subway-naehrwerte-2026-11",
     "subway-allergene-2026-10",
     "subway-speisekarte-2026-12",
-    "preise-essenspreise-2026-10"
+    "preise-essenspreise-2026-10",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
+   "vergleich": "Teebeutel mit heißem Wasser",
    "konsistenz": "Flüssig",
-   "geschmack": "",
+   "geschmack": "Je nach Sorte",
    "id": "drink-tee",
    "name": "Tee (medium)",
    "kategorie": "getraenk",
@@ -7093,15 +7134,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 1,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein mexikanischer Burrito im Brot",
+   "konsistenz": "Saftig mit knusprigen Nachos",
+   "geschmack": "Würzig, käsig, leicht scharf",
    "id": "sig-fiesta-fajita",
    "name": "Fiesta Fajita",
    "kategorie": "signature",
@@ -7177,15 +7219,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 3,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Hähnchen-Sandwich mit Pommes und ordentlich Schärfe",
+   "konsistenz": "Saftig mit Pommes im Brot",
+   "geschmack": "Scharf, knoblauchig",
    "id": "sig-furious-chicken",
    "name": "Furious Chicken",
    "kategorie": "signature",
@@ -7208,7 +7251,7 @@
     "kh": 50,
     "zucker": 7,
     "eiweiss": 27,
-    "salz": 3.0
+    "salz": 3
    },
    "allergene": {
     "status": "unbekannt",
@@ -7261,15 +7304,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 1,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein Curry-Hähnchen-Sandwich",
+   "konsistenz": "Saftig, cremig",
+   "geschmack": "Würzig nach Curry, süßlich",
    "id": "sig-tasty-tandoori",
    "name": "Tasty Tandoori",
    "kategorie": "signature",
@@ -7326,7 +7370,7 @@
    },
    "preise": {
     "sub15": {
-     "wert": 9.0
+     "wert": 9
     },
     "sub30": {
      "wert": 14.6
@@ -7342,15 +7386,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 2,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein Tex-Mex-Cheesesteak",
+   "konsistenz": "Saftig, herzhaft",
+   "geschmack": "Rauchig, scharf, käsig",
    "id": "sig-beef-texicana",
    "name": "Beef Texicana",
    "kategorie": "signature",
@@ -7423,15 +7468,16 @@
    "passtZu": [],
    "quellen": [
     "subway-speisekarte-2026-12",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 1,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein amerikanisches Cheesesteak",
+   "konsistenz": "Saftig mit frischem Rucola",
+   "geschmack": "Herzhaft, käsig, leicht rauchig",
    "id": "sig-philly-boss",
    "name": "The Philly Boss",
    "kategorie": "signature",
@@ -7495,15 +7541,16 @@
    "passtZu": [],
    "quellen": [
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
-   "verfuegbarkeit": "regulaer",
+   "verfuegbarkeit": "moeglicherweise_eingestellt",
    "schaerfe": 0,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "BBQ-Sandwich",
+   "konsistenz": "Unbekannt",
+   "geschmack": "Rauchig-süß (Rezept unbekannt)",
    "id": "sig-bbq-master",
    "name": "The BBQ Master",
    "kategorie": "signature",
@@ -7549,22 +7596,28 @@
     "motiv": "sub",
     "farbe": "#E9B872"
    },
-   "hinweis": "Nur in der Nährwertliste gefunden – Rezeptur unbekannt, daher nicht in den Konfigurator übernehmbar."
+   "hinweis": "Nur in der Nährwertliste gefunden – Rezeptur unbekannt, daher nicht in den Konfigurator übernehmbar.",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Möglicherweise eingestellt: nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF 11/2026.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026); Nährwert-PDF 11/2026 (subway.com)"
+   }
   },
   {
    "passtZu": [],
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein Hähnchen-Käse-Toast mit Knoblauch",
+   "konsistenz": "Gepresst und knusprig (Panini)",
+   "geschmack": "Knoblauchig, käsig",
    "id": "sig-chick-n-garlic",
    "name": "Chick'n'Garlic",
    "kategorie": "signature",
@@ -7614,15 +7667,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 1,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein Cheesesteak-Toast",
+   "konsistenz": "Gepresst und knusprig (Panini)",
+   "geschmack": "Herzhaft, sehr käsig, leicht scharf",
    "id": "sig-philly-supreme",
    "name": "Philly Supreme",
    "kategorie": "signature",
@@ -7672,15 +7726,16 @@
    "quellen": [
     "subway-speisekarte-2026-12",
     "subway-naehrwerte-2026-11",
-    "preise-subwaypreise-2026-05"
+    "preise-subwaypreise-2026-05",
+    "eigene-einschaetzung"
    ],
    "aktualisiert": "2026-12-10",
    "aktiv": true,
    "verfuegbarkeit": "regulaer",
    "schaerfe": 0,
-   "vergleich": "",
-   "konsistenz": "",
-   "geschmack": "",
+   "vergleich": "Wie ein BBQ-Hähnchen-Toast mit Bacon",
+   "konsistenz": "Gepresst und knusprig (Panini), cremig",
+   "geschmack": "Rauchig, süßlich, herzhaft",
    "id": "sig-smoky-beast",
    "name": "Smoky Beast",
    "kategorie": "signature",
@@ -7748,7 +7803,7 @@
     "portionG": 286,
     "kcal": 246,
     "fett": 1.43,
-    "gesFett": 0.0,
+    "gesFett": 0,
     "kh": 49.7,
     "zucker": 1.7,
     "eiweiss": 7.7,
@@ -7804,7 +7859,7 @@
     "kh": 0.1,
     "zucker": 0.1,
     "eiweiss": 0.1,
-    "salz": 0.0
+    "salz": 0
    },
    "allergene": {
     "status": "bekannt",
@@ -7826,6 +7881,179 @@
    "bild": {
     "motiv": "kaese-creme",
     "farbe": "#FFF3B0"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "neu",
+   "schaerfe": 0,
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 0,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "unbekannt",
+   "id": "snack-sauce-dip",
+   "name": "Sauce Dip (Schälchen)",
+   "kategorie": "snack",
+   "beschreibung": "Eine Soße deiner Wahl im kleinen Schälchen – zum Dippen von Waffle Fries, Bites oder Dippern.",
+   "geschmack": "Je nach Soße",
+   "konsistenz": "Dickflüssig",
+   "vergleich": "Wie ein Ketchup- oder Mayo-Schälchen bei Pommes",
+   "naehrwerte": null,
+   "allergene": {
+    "status": "unbekannt",
+    "enthalten": [],
+    "spuren": [],
+    "details": "Hängt von der gewählten Soße ab – siehe Soßen"
+   },
+   "bild": {
+    "motiv": "sauce",
+    "farbe": "#E8A23A"
+   },
+   "hinweis": "Nährwerte und Allergene wie die gewählte Soße (Portionsgröße unbekannt).",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Beilagen & Snacks“.",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "neu",
+   "schaerfe": 0,
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "id": "cookie-pack-6",
+   "name": "6er Cookie Pack",
+   "kategorie": "cookie",
+   "beschreibung": "Sechs Cookies im Paket: 1× Double Chocolate (vegan), 2× White Chip Macadamia, 1× Chocolate Chunk, 2× Rainbow Candy.",
+   "geschmack": "Süß, gemischt",
+   "konsistenz": "Weich mit Stückchen",
+   "vergleich": "Wie eine gemischte Keksdose für die Runde",
+   "naehrwerte": {
+    "portionG": 270,
+    "kcal": 1281,
+    "fett": 59.1,
+    "gesFett": 30.7,
+    "kh": 165,
+    "zucker": 102,
+    "eiweiss": 13.6,
+    "salz": 1.7
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja",
+     "eier",
+     "milch",
+     "schalenfruechte"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Aus den enthaltenen Cookie-Sorten zusammengefasst"
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#D9A35E",
+    "farbe2": "#4E2A12"
+   },
+   "hinweis": "Nährwerte = Summe der sechs enthaltenen Cookies (offizielle Einzelwerte).",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
+   }
+  },
+  {
+   "passtZu": [],
+   "quellen": [
+    "subway-speisekarte-2026-12",
+    "subway-naehrwerte-2026-11",
+    "subway-allergene-2026-10"
+   ],
+   "aktualisiert": "2026-12-10",
+   "aktiv": true,
+   "verfuegbarkeit": "neu",
+   "schaerfe": 0,
+   "geschmacksprofil": {
+    "wuerzig": 0,
+    "suess": 3,
+    "cremig": 0,
+    "frisch": 0,
+    "herzhaft": 0,
+    "scharf": 0,
+    "rauchig": 0
+   },
+   "vegetarisch": "unbekannt",
+   "vegan": "nein",
+   "id": "cookie-pack-12",
+   "name": "12er Cookie Pack",
+   "kategorie": "cookie",
+   "beschreibung": "Zwölf Cookies im Paket: je 3× Double Chocolate (vegan), White Chip Macadamia, Chocolate Chunk und Rainbow Candy.",
+   "geschmack": "Süß, gemischt",
+   "konsistenz": "Weich mit Stückchen",
+   "vergleich": "Wie eine Keksdose fürs ganze Büro",
+   "naehrwerte": {
+    "portionG": 540,
+    "kcal": 2556,
+    "fett": 117.9,
+    "gesFett": 61.8,
+    "kh": 330,
+    "zucker": 204,
+    "eiweiss": 27.3,
+    "salz": 3.6
+   },
+   "allergene": {
+    "status": "bekannt",
+    "enthalten": [
+     "gluten",
+     "soja",
+     "eier",
+     "milch",
+     "schalenfruechte"
+    ],
+    "spuren": [],
+    "quelle": "subway-allergene-2026-10",
+    "details": "Aus den enthaltenen Cookie-Sorten zusammengefasst"
+   },
+   "bild": {
+    "motiv": "cookie",
+    "farbe": "#C98F4E",
+    "farbe2": "#3B1F0C"
+   },
+   "hinweis": "Nährwerte = Summe der zwölf enthaltenen Cookies (offizielle Einzelwerte).",
+   "pruefung": {
+    "datum": "2026-12-10",
+    "ergebnis": "Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).",
+    "quelle": "Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)"
    }
   }
  ],

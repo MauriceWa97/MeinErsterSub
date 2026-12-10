@@ -1,6 +1,7 @@
 import {
   GESCHMACK_ACHSEN,
   LEERE_KONFIG,
+  UNSICHER_VERFUEGBAR,
   type Artikel,
   type Geschmacksprofil,
   type Produktart,
@@ -80,7 +81,7 @@ export function kandidaten(kat: Katalog, e: Einschraenkungen, produktart: Produk
     if (!p.geeignet) ausgeschlossen.push({ artikel: a, gruende: p.gruende })
     return p.geeignet
   }
-  const reg = (a: Artikel) => !nurRegulaer || NUR_REGULAER(a)
+  const reg = (a: Artikel) => !UNSICHER_VERFUEGBAR.includes(a.verfuegbarkeit) && (!nurRegulaer || NUR_REGULAER(a))
   const scharfOk = (a: Artikel) => (a.schaerfe ?? 0) <= maxSchaerfe
   return {
     haupt: kat.liste('hauptzutat').filter((a) => a.produktarten?.includes(produktart) && reg(a) && ok(a) && scharfOk(a)),

@@ -1,0 +1,119 @@
+// Einmalige Datenpflege für v1.1.0 (Sortimentsprüfung 10.12.2026). Idempotent.
+import { readFileSync, writeFileSync } from 'node:fs'
+const pfad = new URL('../src/data/produktdaten.json', import.meta.url)
+const d = JSON.parse(readFileSync(pfad, 'utf8'))
+const HEUTE = '2026-12-10'
+const get = (id) => d.artikel.find((a) => a.id === id)
+const KARTE = 'Online-Speisekarte subway.com/de-de (abgerufen 10.12.2026)'
+const NW = 'Nährwert-PDF 11/2026 (subway.com)'
+
+// 1) Entscheidungen zu den offenen Befunden
+const entscheid = {
+  'snack-mozz-bites-5': ['filialabhaengig', 'Bestätigt verfügbar: auf der Speisekarte als „Mozarella and Cheddar bites“ (Schreibweise) – der Parser hatte den Namen nicht erkannt.', KARTE],
+  'haupt-cheesy-gouda': ['moeglicherweise_eingestellt', 'Möglicherweise eingestellt: nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF 11/2026.', `${KARTE}; ${NW}`],
+  'kaese-gouda': ['moeglicherweise_eingestellt', 'Möglicherweise eingestellt: gehörte zum Cheesy Gouda Chicken, nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF.', `${KARTE}; ${NW}`],
+  'sig-bbq-master': ['moeglicherweise_eingestellt', 'Möglicherweise eingestellt: nicht mehr auf der Speisekarte, aber noch im Nährwert-PDF 11/2026.', `${KARTE}; ${NW}`],
+  'cookie-hazelnut': ['moeglicherweise_eingestellt', 'Möglicherweise eingestellt (vermutlich saisonal beendet): nicht auf der Speisekarte, aber im Nährwert- und Allergen-PDF.', `${KARTE}; ${NW}`],
+  'cookie-filled': ['moeglicherweise_eingestellt', 'Möglicherweise eingestellt (vermutlich saisonal beendet): nicht auf der Speisekarte, aber im Nährwert- und Allergen-PDF.', `${KARTE}; ${NW}`],
+}
+for (const [id, [v, ergebnis, quelle]] of Object.entries(entscheid)) {
+  const a = get(id)
+  if (!a) throw new Error(id)
+  a.verfuegbarkeit = v
+  a.pruefung = { datum: HEUTE, ergebnis, quelle }
+  a.aktualisiert = HEUTE
+}
+
+// 2) Neue Produkte (bestätigt neu)
+const basis = (o) => ({
+  passtZu: [], quellen: ['subway-speisekarte-2026-12'], aktualisiert: HEUTE, aktiv: true, verfuegbarkeit: 'neu', schaerfe: 0,
+  geschmacksprofil: { wuerzig: 0, suess: 0, cremig: 0, frisch: 0, herzhaft: 0, scharf: 0, rauchig: 0 },
+  vegetarisch: 'unbekannt', vegan: 'unbekannt', ...o,
+})
+const plus = (teile) => {
+  const s = {}
+  for (const id of teile) for (const [k, v] of Object.entries(get(id).naehrwerte)) s[k] = Math.round(((s[k] ?? 0) + v) * 10) / 10
+  return s
+}
+const allergenUnion = (teile) => {
+  const e = new Set(), sp = new Set()
+  for (const id of teile) { const a = get(id).allergene; a.enthalten.forEach((x) => e.add(x)); a.spuren.forEach((x) => sp.add(x)) }
+  return { status: 'bekannt', enthalten: [...e], spuren: [...sp].filter((x) => !e.has(x)), quelle: 'subway-allergene-2026-10', details: 'Aus den enthaltenen Cookie-Sorten zusammengefasst' }
+}
+const pack6 = ['cookie-double-chocolate', 'cookie-macadamia', 'cookie-macadamia', 'cookie-chocolate-chunk', 'cookie-rainbow', 'cookie-rainbow']
+const pack12 = [...Array(3).fill('cookie-double-chocolate'), ...Array(3).fill('cookie-macadamia'), ...Array(3).fill('cookie-chocolate-chunk'), ...Array(3).fill('cookie-rainbow')]
+const neu = [
+  basis({
+    id: 'snack-sauce-dip', name: 'Sauce Dip (Schälchen)', kategorie: 'snack',
+    beschreibung: 'Eine Soße deiner Wahl im kleinen Schälchen – zum Dippen von Waffle Fries, Bites oder Dippern.',
+    geschmack: 'Je nach Soße', konsistenz: 'Dickflüssig', vergleich: 'Wie ein Ketchup- oder Mayo-Schälchen bei Pommes',
+    naehrwerte: null, allergene: { status: 'unbekannt', enthalten: [], spuren: [], details: 'Hängt von der gewählten Soße ab – siehe Soßen' },
+    bild: { motiv: 'sauce', farbe: '#E8A23A' }, hinweis: 'Nährwerte und Allergene wie die gewählte Soße (Portionsgröße unbekannt).',
+    pruefung: { datum: HEUTE, ergebnis: 'Bestätigt neu: auf der Speisekarte unter „Beilagen & Snacks“.', quelle: KARTE },
+  }),
+  basis({
+    id: 'cookie-pack-6', name: '6er Cookie Pack', kategorie: 'cookie',
+    beschreibung: 'Sechs Cookies im Paket: 1× Double Chocolate (vegan), 2× White Chip Macadamia, 1× Chocolate Chunk, 2× Rainbow Candy.',
+    geschmack: 'Süß, gemischt', konsistenz: 'Weich mit Stückchen', vergleich: 'Wie eine gemischte Keksdose für die Runde',
+    geschmacksprofil: { wuerzig: 0, suess: 3, cremig: 0, frisch: 0, herzhaft: 0, scharf: 0, rauchig: 0 },
+    naehrwerte: plus(pack6), allergene: allergenUnion(pack6), vegan: 'nein', quellen: ['subway-speisekarte-2026-12', 'subway-naehrwerte-2026-11', 'subway-allergene-2026-10'],
+    bild: { motiv: 'cookie', farbe: '#D9A35E', farbe2: '#4E2A12' }, hinweis: 'Nährwerte = Summe der sechs enthaltenen Cookies (offizielle Einzelwerte).',
+    pruefung: { datum: HEUTE, ergebnis: 'Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).', quelle: KARTE },
+  }),
+  basis({
+    id: 'cookie-pack-12', name: '12er Cookie Pack', kategorie: 'cookie',
+    beschreibung: 'Zwölf Cookies im Paket: je 3× Double Chocolate (vegan), White Chip Macadamia, Chocolate Chunk und Rainbow Candy.',
+    geschmack: 'Süß, gemischt', konsistenz: 'Weich mit Stückchen', vergleich: 'Wie eine Keksdose fürs ganze Büro',
+    geschmacksprofil: { wuerzig: 0, suess: 3, cremig: 0, frisch: 0, herzhaft: 0, scharf: 0, rauchig: 0 },
+    naehrwerte: plus(pack12), allergene: allergenUnion(pack12), vegan: 'nein', quellen: ['subway-speisekarte-2026-12', 'subway-naehrwerte-2026-11', 'subway-allergene-2026-10'],
+    bild: { motiv: 'cookie', farbe: '#C98F4E', farbe2: '#3B1F0C' }, hinweis: 'Nährwerte = Summe der zwölf enthaltenen Cookies (offizielle Einzelwerte).',
+    pruefung: { datum: HEUTE, ergebnis: 'Bestätigt neu: auf der Speisekarte unter „Cookies & Süßes“ (inkl. Zusammensetzung).', quelle: KARTE },
+  }),
+]
+for (const n of neu) {
+  const i = d.artikel.findIndex((a) => a.id === n.id)
+  if (i >= 0) d.artikel[i] = n
+  else d.artikel.push(n)
+}
+
+// 3) Fehlende Geschmacksbeschreibungen (eigene Einschätzung, für Anfänger)
+const texte = {
+  'drink-pepsi': ['Süß, Cola', 'Kohlensäurehaltig', 'Klassische Cola'],
+  'drink-pepsi-zero': ['Cola ohne Zucker', 'Kohlensäurehaltig', 'Wie Cola light'],
+  'drink-schwip-schwap': ['Cola + Orange', 'Kohlensäurehaltig', 'Wie Spezi bzw. Mezzo Mix'],
+  'drink-schwip-schwap-zero': ['Cola + Orange ohne Zucker', 'Kohlensäurehaltig', 'Wie Spezi zuckerfrei'],
+  'drink-7up-zero': ['Zitrone-Limette ohne Zucker', 'Kohlensäurehaltig', 'Wie Sprite Zero'],
+  'drink-eistee-pfirsich': ['Süß, Pfirsich', 'Still', 'Klassischer Eistee Pfirsich'],
+  'drink-eistee-zitrone': ['Süß-säuerlich, Zitrone', 'Still', 'Klassischer Eistee Zitrone'],
+  'drink-mountain-dew': ['Sehr süß, Zitrus', 'Kohlensäurehaltig', 'Wie eine knallige Zitronenlimo'],
+  'drink-wasser-classic': ['Neutral', 'Mit Kohlensäure', 'Sprudelwasser'],
+  'drink-wasser-still': ['Neutral', 'Still', 'Stilles Wasser'],
+  'drink-capri-sun': ['Süß, fruchtig', 'Still', 'Der Trinkbeutel aus der Schulzeit'],
+  'drink-kaffee': ['Kräftig, bitter', 'Heiß', 'Filterkaffee'],
+  'drink-cappuccino': ['Mild, milchig', 'Heiß mit Milchschaum', 'Cappuccino wie im Café'],
+  'drink-latte': ['Sehr mild, milchig', 'Heiß, viel Milch', 'Latte Macchiato wie im Café'],
+  'drink-kakao': ['Süß, schokoladig', 'Heiß', 'Heiße Schokolade'],
+  'drink-tee': ['Je nach Sorte', 'Heiß', 'Teebeutel mit heißem Wasser'],
+  'sig-fiesta-fajita': ['Würzig, käsig, leicht scharf', 'Saftig mit knusprigen Nachos', 'Wie ein mexikanischer Burrito im Brot'],
+  'sig-furious-chicken': ['Scharf, knoblauchig', 'Saftig mit Pommes im Brot', 'Hähnchen-Sandwich mit Pommes und ordentlich Schärfe'],
+  'sig-tasty-tandoori': ['Würzig nach Curry, süßlich', 'Saftig, cremig', 'Wie ein Curry-Hähnchen-Sandwich'],
+  'sig-beef-texicana': ['Rauchig, scharf, käsig', 'Saftig, herzhaft', 'Wie ein Tex-Mex-Cheesesteak'],
+  'sig-philly-boss': ['Herzhaft, käsig, leicht rauchig', 'Saftig mit frischem Rucola', 'Wie ein amerikanisches Cheesesteak'],
+  'sig-bbq-master': ['Rauchig-süß (Rezept unbekannt)', 'Unbekannt', 'BBQ-Sandwich'],
+  'sig-chick-n-garlic': ['Knoblauchig, käsig', 'Gepresst und knusprig (Panini)', 'Wie ein Hähnchen-Käse-Toast mit Knoblauch'],
+  'sig-philly-supreme': ['Herzhaft, sehr käsig, leicht scharf', 'Gepresst und knusprig (Panini)', 'Wie ein Cheesesteak-Toast'],
+  'sig-smoky-beast': ['Rauchig, süßlich, herzhaft', 'Gepresst und knusprig (Panini), cremig', 'Wie ein BBQ-Hähnchen-Toast mit Bacon'],
+}
+for (const [id, [g, k, v]] of Object.entries(texte)) {
+  const a = get(id)
+  if (!a) throw new Error(id)
+  if (!a.geschmack) a.geschmack = g
+  if (!a.konsistenz) a.konsistenz = k
+  if (!a.vergleich) a.vergleich = v
+  if (!a.quellen.includes('eigene-einschaetzung')) a.quellen.push('eigene-einschaetzung')
+}
+
+d.version = Math.max(d.version, 2)
+d.stand = HEUTE
+writeFileSync(pfad, JSON.stringify(d, null, 1) + '\n')
+console.log('Artikel:', d.artikel.length)

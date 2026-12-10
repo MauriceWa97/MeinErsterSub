@@ -32,7 +32,7 @@ export const MAX_IMPORT_BYTES = 8 * 1024 * 1024
 export const MAX_BILD_BYTES = 300 * 1024
 
 export const KATEGORIEN: Kategorie[] = ['brot', 'hauptzutat', 'kaese', 'gemuese', 'sauce', 'gewuerz', 'extra', 'snack', 'cookie', 'getraenk', 'signature']
-const VERFUEGBARKEITEN: Verfuegbarkeit[] = ['regulaer', 'neu', 'saisonal', 'filialabhaengig', 'nicht_mehr']
+const VERFUEGBARKEITEN: Verfuegbarkeit[] = ['regulaer', 'neu', 'saisonal', 'filialabhaengig', 'nicht_mehr', 'moeglicherweise_eingestellt', 'unbekannt']
 const PRODUKTARTEN: Produktart[] = ['sub', 'wrap', 'salat', 'potato']
 const JNU: JaNeinUnbekannt[] = ['ja', 'nein', 'unbekannt']
 const ID_MUSTER = /^[a-z0-9][a-z0-9-]{1,60}$/
@@ -291,6 +291,11 @@ class Pruefer {
     if (rezept) a.rezept = rezept
     const st = this.text(x.signatureTyp, `${o}.signatureTyp`, 40)
     if (st) a.signatureTyp = st
+    if (istObj(x.pruefung)) {
+      const p = { datum: this.text(x.pruefung.datum, `${o}.pruefung.datum`, 30), ergebnis: this.text(x.pruefung.ergebnis, `${o}.pruefung.ergebnis`, 600), quelle: this.text(x.pruefung.quelle, `${o}.pruefung.quelle`, 300) }
+      if (p.datum && !DATUM_MUSTER.test(p.datum)) this.f(`${o}.pruefung.datum`, 'Datum im Format JJJJ-MM-TT angeben')
+      if (p.datum || p.ergebnis) a.pruefung = p
+    }
 
     // fachliche Plausibilität
     if (a.vegan === 'ja' && a.vegetarisch === 'nein') this.f(o, 'vegan „ja“, aber vegetarisch „nein“ ist widersprüchlich')

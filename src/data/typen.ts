@@ -88,6 +88,8 @@ export type Verfuegbarkeit =
   | 'saisonal'
   | 'filialabhaengig'
   | 'nicht_mehr'
+  | 'moeglicherweise_eingestellt'
+  | 'unbekannt'
 
 export const VERFUEGBARKEIT_LABEL: Record<Verfuegbarkeit, string> = {
   regulaer: 'Reguläres Sortiment',
@@ -95,6 +97,8 @@ export const VERFUEGBARKEIT_LABEL: Record<Verfuegbarkeit, string> = {
   saisonal: 'Saisonal / Aktion',
   filialabhaengig: 'Nicht in jeder Filiale',
   nicht_mehr: 'Nicht mehr im Sortiment',
+  moeglicherweise_eingestellt: 'Möglicherweise nicht mehr erhältlich',
+  unbekannt: 'Verfügbarkeit unklar',
 }
 
 export type Kategorie =
@@ -215,7 +219,12 @@ export interface Artikel {
   rezept?: Partial<SubKonfig>
   /** Signature: Panini, Sub … */
   signatureTyp?: string
+  /** Ergebnis der letzten manuellen Sortimentsprüfung */
+  pruefung?: { datum: string; ergebnis: string; quelle: string }
 }
+
+/** Werden in Empfehlungen, Berater und Zufalls-Sub nicht vorgeschlagen. */
+export const UNSICHER_VERFUEGBAR: Verfuegbarkeit[] = ['moeglicherweise_eingestellt', 'unbekannt']
 
 export interface Quelle {
   id: string

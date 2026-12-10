@@ -94,7 +94,7 @@ export function DiaetBadges({ vegetarisch, vegan }: { vegetarisch: JaNeinUnbekan
 
 export function VerfuegbarkeitBadge({ a }: { a: Artikel }) {
   if (a.verfuegbarkeit === 'regulaer') return null
-  const stil = a.verfuegbarkeit === 'neu' ? 'bg-gelb-400 text-gruen-900' : a.verfuegbarkeit === 'saisonal' ? 'bg-orange-100 text-orange-800' : 'bg-stone-200 text-stone-700'
+  const stil = a.verfuegbarkeit === 'neu' ? 'bg-gelb-400 text-gruen-900' : a.verfuegbarkeit === 'saisonal' ? 'bg-orange-100 text-orange-800' : a.verfuegbarkeit === 'moeglicherweise_eingestellt' || a.verfuegbarkeit === 'unbekannt' ? 'bg-red-50 text-red-800' : 'bg-stone-200 text-stone-700'
   return <span className={`chip ${stil}`}>{a.verfuegbarkeit === 'neu' ? 'Neu' : VERFUEGBARKEIT_LABEL[a.verfuegbarkeit]}</span>
 }
 
